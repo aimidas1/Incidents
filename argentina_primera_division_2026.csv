@@ -10601,3 +10601,48 @@ argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavi
 argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavia,2,0,90,,period,,,,,,,FT,,2,0
 argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavia,2,0,90,2,card,L. Bucca,False,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavia,2,0,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,30,,card,N. Banegas,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,38,,card,M. Lanzini,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,45,,period,,,,,,,HT,,0,0
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,45,,card,F. Tempone,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,45,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,74,,substitution,,False,,,F. Zabala,N. Banegas,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,74,,substitution,,False,,,H. Junco,F. Tempone,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,74,,substitution,,True,,,D. Godoy,D. Valdés,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,81,,card,F. Zabala,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,83,,substitution,,True,,,M. Arias,M. Pellegrini,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,86,,substitution,,False,,,M. Abaldo,J. Palais,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,86,,substitution,,False,,,F. Cruz,M. Pérez,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,90,,period,,,,,,,FT,,0,0
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,90,,injuryTime,,,,,,,,3,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,92,,goal,S. Valdez,False,,,,,,,0,1
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,102,,substitution,,True,,,J. Gordon,C. Baeza,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,102,,substitution,,True,,,T. Aguirre,M. Lanzini,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,103,,substitution,,True,,,L. Feler,J. García,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,104,,goal,R. Martinez,True,,,,,,,1,1
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,106,,substitution,,False,,,F. Calderón,L. Godoy,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,110,,substitution,,True,,,T. Nosei,R. Martinez,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,period,,,,,,,ET,,1,1
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,substitution,,False,,,L. Millán,J. M. Arrayago,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,999,,period,,,,,,,PEN,,1,3
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,4,,card,F. Alarcón,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,13,,goal,G. Montiel,False,,,,,,,0,1
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,17,,penalty_missed,S. Driussi,False,,post,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,45,,period,,,,,,,HT,,0,1
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,45,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,46,,substitution,,False,,,L. Beltrán,S. Driussi,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,50,,card,T. Almada,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,57,,substitution,,True,,,J. Lázaro,J. Acevedo,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,69,,card,L. Mosevich,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,72,,substitution,,True,,,L. Sanseviero,F. Suárez,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,72,,substitution,,True,,,N. Guerra,J. Córdoba,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,79,,substitution,,True,,,M. Tissera,J. Galván,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,79,,substitution,,True,,,J. Meli,H. De La Fuente,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,79,,substitution,,False,,,M. Acuña,F. Ortega,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,82,,penalty_missed,T. Almada,False,,saved,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,89,,substitution,,False,,,L. Silva,T. Andrada,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,89,,substitution,,False,,,J. C. Meza,T. Galván,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,90,,period,,,,,,,FT,,0,1
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,90,,injuryTime,,,,,,,,4,,

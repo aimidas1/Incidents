@@ -2483,3 +2483,63 @@ italia_serie_a_2026_2027,2026-11-27,13,Venezia,Bologna,0,0,78,,card,A. Rrahmani,
 italia_serie_a_2026_2027,2026-11-27,13,Venezia,Bologna,0,0,88,,substitution,,False,,,M. Libra,T. Pobega,,,,
 italia_serie_a_2026_2027,2026-11-27,13,Venezia,Bologna,0,0,90,,period,,,,,,,FT,,0,0
 italia_serie_a_2026_2027,2026-11-27,13,Venezia,Bologna,0,0,90,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,28,,card,E. Delprato,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,33,,card,I. Monterisi,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,41,,card,H. Caviglia,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,45,,period,,,,,,,HT,,0,0
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,46,,substitution,,True,,,G. Cittadini,I. Monterisi,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,55,,goal,T. Bobček,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,59,,substitution,,False,,,S. Britschgi,F. Carboni,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,59,,substitution,,False,,,P. Almqvist,G. Fabbian,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,60,,substitution,,False,,,A. Bernabé,H. Caviglia,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,61,,goal,T. Bobček,True,,,,,,,2,0
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,71,,card,N. Elphege,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,71,,substitution,,False,,,M. Frigan,B. Cremaschi,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,74,,substitution,,True,,,A. Zerbin,G. Kvernadze,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,78,,substitution,,True,,,M. Cichella,G. Calò,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,79,,goal,T. Bobček,True,,,,,,,3,0
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,79,,substitution,,True,,,A. Terzić,G. Bracaglia,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,82,,substitution,,True,,,S. Fini,T. Bobček,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,90,,period,,,,,,,FT,,3,0
+italia_serie_a_2026_2027,2026-11-28,13,Frosinone,Parma,3,0,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,17,,card,N. Barella,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,28,,card,C. Augusto,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,29,,goal,L. Martínez,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,40,,goal,M. Thuram,True,,,,,,,2,0
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,44,,varDecision,F. Dimarco,True,,,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,45,,period,,,,,,,HT,,3,0
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,45,3,goal,P. Sučić,True,,,,,,,3,0
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,54,,goal,M. Thuram,True,,,,,,,4,0
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,56,,substitution,,False,,,M. Frendrup,H. J. Traorè,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,56,,substitution,,False,,,Vitinha,J. Messias,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,58,,substitution,,True,,,P. Zieliński,N. Barella,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,59,,substitution,,True,,,F. P. Esposito,L. Martínez,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,59,,substitution,,True,,,J. Stones,C. Augusto,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,66,,substitution,,False,,,L. Venturino,M. Osmajić,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,66,,substitution,,False,,,F. Meichtry,M. Mitaj,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,73,,card,A. Marcandalli,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,82,,substitution,,False,,,E. Havel,M. Ellertsson,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,83,,substitution,,True,,,L. Henrique,F. Dimarco,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,83,,substitution,,True,,,M. Lavelli,M. Thuram,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,90,,period,,,,,,,FT,,4,0
+italia_serie_a_2026_2027,2026-11-28,13,Inter,Genoa,4,0,90,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,42,,goal,O. Provstgaard,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,44,,goal,G. Isaksen,False,,,,,,,0,2
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,45,,period,,,,,,,HT,,0,2
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,58,,substitution,,True,,,G. Oristanio,N. Vlašić,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,58,,substitution,,True,,,D. Zapata,G. Simeone,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,62,,goal,C. Adams,True,,,,,,,1,2
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,70,,substitution,,False,,,A. Pinamonti,T. Noslin,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,70,,substitution,,False,,,A. Guðmundsson,M. Zaccagni,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,74,,substitution,,True,,,N. Fortini,A. Cacciamani,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,76,,substitution,,False,,,N. Rovella,F. Dele-Bashiru,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,80,,substitution,,True,,,D. Bragança,R. Mandragora,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,80,,substitution,,True,,,P. Pellegri,C. Adams,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,82,,substitution,,False,,,M. Cancellieri,G. Isaksen,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,82,,substitution,,False,,,M. Lazzari,R. F. Mussolini,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,87,,card,S. Coco,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,90,,period,,,,,,,FT,,1,2
+italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,90,,injuryTime,,,,,,,,4,,

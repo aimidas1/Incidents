@@ -1910,3 +1910,107 @@ alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach
 alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach,3,3,90,,period,,,,,,,FT,,3,3
 alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach,3,3,90,2,goal,N. Füllkrug,True,,,,,,,3,3
 alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach,3,3,90,,injuryTime,,,,,,,,5,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,8,,goal,M. Bülter,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,16,,goal,S. El Mala,True,,,,,,,2,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,39,,goal,M. Bülter,True,,,,,,,3,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,45,,period,,,,,,,HT,,3,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,45,,injuryTime,,,,,,,,2,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,60,,substitution,,False,,,C. Campbell,M. Krattenmacher,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,60,,substitution,,False,,,A. Condé,J. Gyamerah,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,63,,goal,M. Bülter,True,,,,,,,4,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,64,,card,L. Maina,True,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,65,,substitution,,True,,,Í. B. Jóhannesson,M. Moore,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,68,,card,M. Rohr,False,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,68,,goal,S. El Mala,True,,,,,,,5,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,69,,substitution,,False,,,L. Sirch,F. Keidel,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,69,,substitution,,False,,,F. Schmahl,F. Onyeka,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,73,,substitution,,True,,,R. Ache,M. Bülter,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,73,,substitution,,True,,,J. Thielmann,S. Sebulonsen,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,78,,substitution,,True,,,L. Lochoshvili,T. Krauß,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,78,,substitution,,True,,,R. Heskey,S. El Mala,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,89,,substitution,,False,,,R. Adam,L. Günther,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,90,,period,,,,,,,FT,,5,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,90,,injuryTime,,,,,,,,2,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,37,,goal,J. Haberer,False,,,,,,,0,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,39,,card,A. Caci,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,45,,period,,,,,,,HT,,0,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,45,2,substitution,,True,,,D. Costa,K. Potulski,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,45,,card,R. Y. Königsdörffer,True,yellow,Other reason,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,45,,injuryTime,,,,,,,,1,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,65,,card,F. Rønnow,False,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,66,,substitution,,True,,,B. Hollerbach,S. Becker,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,66,,substitution,,True,,,P. Tietz,E. Martel,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,76,,substitution,,False,,,A. Kemlein,K. Imeri,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,76,,substitution,,False,,,C. Trimmel,O. Burke,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,79,,substitution,,True,,,P. Nebel,S. Widmer,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,79,,substitution,,True,,,J. Lee,R. Y. Königsdörffer,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,83,,substitution,,False,,,M. Gray,A. Ilić,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,83,,substitution,,False,,,T. Skarke,W. Jeong,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,85,,goal,P. Tietz,True,,,,,,,1,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,90,,period,,,,,,,FT,,2,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,90,3,substitution,,False,,,M. Ljubičić,J. Haberer,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,90,2,goal,A. Caci,True,,,,,,,2,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FSV Mainz 05,1. FC Union Berlin,2,1,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,44,,card,J. Kimmich,False,red,Violent conduct,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,45,,period,,,,,,,HT,,0,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,45,,card,D. M. Wolfe,True,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,45,,injuryTime,,,,,,,,1,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,46,,substitution,,False,,,L. Díaz,B. S. Ndiaye,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,52,,substitution,,False,,,K. Laimer,L. Karl,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,55,,card,Z. E. Ouahdi,True,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,64,,substitution,,True,,,F. Vieira,L. Lemke,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,64,,substitution,,True,,,B. Jatta,Z. E. Ouahdi,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,65,,substitution,,True,,,O. Stange,A. Røssing-Lelesiit,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,76,,substitution,,True,,,T. Moffi,P. Daka,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,77,,card,B. Jatta,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,87,,substitution,,False,,,N. Brown,K. Laimer,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,90,,period,,,,,,,FT,,0,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,Hamburger SV,FC Bayern München,0,0,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,20,,substitution,,False,,,M. Ayhan,E. Ebimbe,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,21,,goal,J. Ter-Horst,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,39,,goal,S. Marino,True,,,,,,,2,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,45,,period,,,,,,,HT,,3,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,45,4,card,L. Karius,False,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,45,4,goal,S. Marino,True,,,,,,,3,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,45,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,55,,goal,S. Tigges,True,,,,,,,4,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,57,,goal,S. Marino,True,,,,,,,5,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,59,,goal,A. Aouchiche,False,,,,,,,5,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,59,,substitution,,True,,,G. Vidović,R. Müller,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,59,,substitution,,True,,,D. Zeitler,S. Marino,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,69,,substitution,,False,,,M. Sylla,J. Adamu,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,69,,substitution,,False,,,H. Hee-chan,K. Karaman,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,73,,goal,D. Zeitler,True,,,,,,,6,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,75,,substitution,,False,,,R. Gosens,V. Becker,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,75,,substitution,,False,,,S. Tanaka,E. Džeko,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,76,,substitution,,True,,,J. Sticker,R. Obermair,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,76,,substitution,,True,,,F. Götze,T. Baack,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,81,,substitution,,True,,,S. Michel,S. Tigges,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,83,,varDecision,S. Michel,True,,,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,85,,goal,G. Vidović,True,,,,,,,7,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,85,,card,M. Ayhan,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,90,,period,,,,,,,FT,,8,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,90,5,goal,F. Götze,True,,,,,,,8,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,SC Paderborn 07,FC Schalke 04,8,1,90,,injuryTime,,,,,,,,6,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,21,,varDecision,R. Koch,False,,,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,42,,goal,G. Prömel,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,45,,period,,,,,,,HT,,1,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,45,2,goal,A. Knauff,False,,,,,,,1,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,45,,card,L. Jaquez,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,45,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,49,,card,A. Karazor,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,53,,goal,L. Jaquez,True,,,,,,,2,1
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,57,,substitution,,True,,,A. Stiller,N. Nartey,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,62,,goal,Y. Ebnoutalib,False,,,,,,,2,2
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,64,,card,R. Koch,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,67,,substitution,,True,,,C. Führich,A. Karazor,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,67,,substitution,,True,,,B. E. Khannouss,R. Hendriks,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,73,,substitution,,False,,,N. Aséko,M. Götze,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,78,,substitution,,False,,,N. Iličević,R. Doan,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,78,,substitution,,False,,,A. Amaimouni Echghouyab,Y. Ebnoutalib,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,84,,substitution,,True,,,T. Tomás,E. Demirović,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,85,,substitution,,True,,,D. Pejčinović,D. Undav,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,87,,card,J. Chabot,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,90,,period,,,,,,,FT,,2,2
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,90,1,card,M. Mittelstädt,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,90,,injuryTime,,,,,,,,3,,

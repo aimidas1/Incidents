@@ -2711,10 +2711,10 @@ polonia_ekstraklasa_2026_2027,2026-11-23,15,Wieczysta Kraków,Motor Lublin,2,1,7
 polonia_ekstraklasa_2026_2027,2026-11-23,15,Wieczysta Kraków,Motor Lublin,2,1,85,,substitution,,True,,,N. Knežević,T. Christensen,,,,
 polonia_ekstraklasa_2026_2027,2026-11-23,15,Wieczysta Kraków,Motor Lublin,2,1,90,,period,,,,,,,FT,,2,1
 polonia_ekstraklasa_2026_2027,2026-11-23,15,Wieczysta Kraków,Motor Lublin,2,1,90,,injuryTime,,,,,,,,4,,
-polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,2,,goal,R. Janicki,True,,,,,,,1,0
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,10,,varDecision,M. Khlan,True,,,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,14,,card,O. Kobacki,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,17,,goal,M. Khlan,True,,,,,,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,2,,goal,R. Janicki,True,,,,,,,1,0
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,43,,card,A. Radwanski,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,45,,period,,,,,,,HT,,2,0
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Górnik Zabrze,Wisła Płock,3,2,45,,injuryTime,,,,,,,,3,,
@@ -2758,3 +2758,61 @@ polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,2,90,,period,,,,,,,FT,,1,2
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,2,90,5,card,J. Félix,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,2,90,,injuryTime,,,,,,,,4,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,2,,goal,F. Álvarez,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,12,,card,J. Kolan,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,13,,substitution,,True,,,I. Vermesan,D. Maleš,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,35,,goal,J. Shehu,True,,,,,,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,45,,period,,,,,,,HT,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,45,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,46,,substitution,,False,,,M. Dziewiatowski,J. Kolan,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,46,,substitution,,False,,,S. Łyczko,S. Kerk,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,46,,substitution,,False,,,R. Yakuba,D. Dąbrowski,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,50,,card,J. Sypek,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,68,,substitution,,True,,,Paulinho Bóia,S. Biuk,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,68,,substitution,,True,,,D. Silva,F. Álvarez,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,69,,substitution,,False,,,M. Kosidis,D. Čolina,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,75,,substitution,,False,,,F. Szymczak,L. Szabó,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,84,,substitution,,True,,,E. Kornvig,J. Shehu,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,84,,substitution,,True,,,M. Żyro,M. Krajewski,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,90,,period,,,,,,,FT,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,90,,injuryTime,,,,,,,,4,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,24,,card,T. Plavotić,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,37,,card,F. Luberecki,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,45,,period,,,,,,,HT,,0,0
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,45,,injuryTime,,,,,,,,1,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,46,,substitution,,False,,,P. Meyer,T. Plavotić,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,54,,card,M. K. Bartoš,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,57,,substitution,,True,,,E. Youan,J. Ertlthaler,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,71,,substitution,,False,,,T. Santos,F. Luberecki,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,72,,substitution,,False,,,M. Łęgowski,K. Czubak,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,73,,varDecision,R. Lopes,False,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,79,,goal,E. Youan,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,80,,substitution,,True,,,M. Kuziemka,M. Božić,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,83,,goal,P. Meyer,False,,,,,,,1,1
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,85,,card,M. Ndiaye,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,86,,substitution,,False,,,M. Aïko,F. Ronaldo,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,,period,,,,,,,FT,,1,1
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,6,card,M. K. Bartoš,False,red,Argument,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,3,substitution,,False,,,M. Posmyk,R. Lopes,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,,injuryTime,,,,,,,,5,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,5,,card,I. Shkurin,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,17,,goal,E. Marković,False,,,,,,,0,1
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,45,,period,,,,,,,HT,,0,1
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,45,,injuryTime,,,,,,,,1,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,46,,substitution,,True,,,A. Ciucka,E. Shabani,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,46,,substitution,,True,,,J. Jurčec,A. T. Andersson,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,65,,goal,P. Resta,False,,,,,,,0,2
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,65,,substitution,,False,,,A. Zreľák,I. Shkurin,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,65,,substitution,,False,,,S. Milewski,K. Lukasiak,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,68,,goal,A. Jędrych,False,,,,,,,0,3
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,69,,substitution,,True,,,L. Marjanac,K. Linetty,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,74,,substitution,,False,,,B. Galán,A. Czerwiński,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,80,,substitution,,True,,,P. Banaszak,M. Dembélé,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,80,,substitution,,True,,,J. Yriarte,G. Tomasiewicz,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,84,,substitution,,False,,,B. Wolski,M. Kowalczyk,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,84,,substitution,,False,,,S. Bartlewicz,B. Nowak,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,86,,card,P. Samiec-Talar,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,88,,card,P. Banaszak,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,90,,period,,,,,,,FT,,0,3
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,90,2,card,B. Galán,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,90,,injuryTime,,,,,,,,2,,

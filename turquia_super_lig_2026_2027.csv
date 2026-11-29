@@ -2329,3 +2329,46 @@ turquia_super_lig_2026_2027,2026-11-27,13,Çaykur Rizespor,Kasımpaşa,3,2,89,,c
 turquia_super_lig_2026_2027,2026-11-27,13,Çaykur Rizespor,Kasımpaşa,3,2,90,,period,,,,,,,FT,,3,2
 turquia_super_lig_2026_2027,2026-11-27,13,Çaykur Rizespor,Kasımpaşa,3,2,90,1,goal,G. Borrelli,True,,,,,,,3,2
 turquia_super_lig_2026_2027,2026-11-27,13,Çaykur Rizespor,Kasımpaşa,3,2,90,,injuryTime,,,,,,,,3,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,45,,period,,,,,,,HT,,0,0
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,46,,goal,G. Orban,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,48,,card,G. Orban,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,50,,goal,G. Orban,False,,,,,,,0,2
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,57,,substitution,,True,,,S. Dursun,O. Özçiçek,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,63,,substitution,,True,,,A. Maxim,K. Kozłowski,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,63,,substitution,,True,,,L. Pérez,G. Ntino-Emo,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,72,,card,R. Lutin,False,yellow,Time wasting,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,76,,card,U. Meleke,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,82,,substitution,,True,,,S. Hansen,D. Camara,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,82,,substitution,,True,,,K. Çalhanoğlu,E. Sarıkaya,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,82,,substitution,,False,,,C. Üstündag,Y. C. Sor,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,82,,substitution,,False,,,M. Khalil,R. Lutin,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,85,,substitution,,False,,,M. Acer,M. Yeşil,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,,period,,,,,,,FT,,1,2
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,3,goal,S. Dursun,True,,,,,,,1,2
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,,substitution,,False,,,G. Gül,F. Soyalp,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,,injuryTime,,,,,,,,5,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,7,,goal,M. Bayo,True,,,,,,,1,0
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,13,,card,E. Watt,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,26,,goal,T. Coulibaly,True,,,,,,,2,0
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,30,,card,C. Niasse,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,34,,card,İ. C. Eğribayat,False,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,36,,card,S. Eraković,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,39,,goal,T. Coulibaly,True,,,,,,,3,0
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,43,,card,B. Bayazit,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,43,,card,O. Ülgün,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,45,,period,,,,,,,HT,,3,0
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,45,,injuryTime,,,,,,,,1,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,46,,substitution,,False,,,S. Uçan,R. Luís,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,58,,goal,P. Mendes,False,,,,,,,3,1
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,60,,substitution,,False,,,F. Üzüm,P. Pereira,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,67,,substitution,,True,,,O. Öhlenschlaeger,A. Sekongo,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,68,,substitution,,True,,,E. Kılınç,A. Sousa,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,72,,substitution,,False,,,S. Koita,T. Gouveia,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,80,,substitution,,True,,,Y. Kayan,T. Coulibaly,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,81,,substitution,,True,,,F. Kaya,M. Bayo,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,88,,substitution,,False,,,V. Orakpo,Y. H. Aydar,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,88,,substitution,,False,,,E. A. Aslan,C. Niasse,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,88,,card,A. M. Traoré,False,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,90,,period,,,,,,,FT,,3,1
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,90,1,substitution,,True,,,H. M. Tan,S. Onur,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,90,,injuryTime,,,,,,,,3,,

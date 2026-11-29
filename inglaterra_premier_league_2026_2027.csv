@@ -2237,11 +2237,11 @@ inglaterra_premier_league_2026_2027,2026-11-23,11,Brentford,Everton,4,0,85,,subs
 inglaterra_premier_league_2026_2027,2026-11-23,11,Brentford,Everton,4,0,90,,period,,,,,,,FT,,4,0
 inglaterra_premier_league_2026_2027,2026-11-23,11,Brentford,Everton,4,0,90,,goal,F. Carvalho,True,,,,,,,4,0
 inglaterra_premier_league_2026_2027,2026-11-23,11,Brentford,Everton,4,0,90,,injuryTime,,,,,,,,3,,
-inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,5,,goal,I. Jesus,True,,,,,,,1,0
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,45,,period,,,,,,,HT,,1,0
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,45,,injuryTime,,,,,,,,1,,
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,46,,substitution,,False,,,E. Emegha,D. Welbeck,,,,
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,49,,card,W. Fofana,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,5,,goal,I. Jesus,True,,,,,,,1,0
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,51,,goal,M. Gibbs-White,True,,,,,,,2,0
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,54,,goal,E. Emegha,False,,,,,,,2,1
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,56,,substitution,,False,,,L. Colwill,W. Fofana,,,,
@@ -2260,3 +2260,66 @@ inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,90,3,substitution,,True,,,R. Yates,J. McAtee,,,,
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,90,3,card,I. Sangaré,True,yellow,Time wasting,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-27,12,Nottingham Forest,Chelsea,3,2,90,,injuryTime,,,,,,,,5,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,1,,card,B. Kamara,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,9,,card,Alysson,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,16,,goal,Alysson,False,,,,,,,0,1
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,18,,goal,Emersonn,True,,,,,,,1,1
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,26,,goal,J. Gomes,False,,,,,,,1,2
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,38,,card,J. Gomes,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,45,,period,,,,,,,HT,,1,2
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,45,,injuryTime,,,,,,,,2,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,55,,card,J. McGinn,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,56,,goal,L. Davis,True,,,,,,,2,2
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,68,,substitution,,False,,,M. Cash,T. Harwood-Bellis,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,68,,substitution,,False,,,I. Mbaye,Alysson,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,68,,substitution,,True,,,F. Luís,E. Palacios,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,69,,card,Emersonn,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,74,,substitution,,True,,,Z. Flemming,Emersonn,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,74,,substitution,,True,,,J. Philogene-Bidace,J. Clarke,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,78,,substitution,,False,,,R. Barkley,J. Gomes,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,78,,substitution,,False,,,L. Goretzka,J. McGinn,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,83,,substitution,,False,,,B. Madjo,N. Jackson,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,84,,card,M. Cash,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,90,,period,,,,,,,FT,,2,2
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,90,,card,S. Lukić,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Ipswich Town,Aston Villa,2,2,90,,injuryTime,,,,,,,,3,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,40,,goal,D. Calvert-Lewin,True,,,,,,,1,0
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,45,,period,,,,,,,HT,,2,0
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,45,,goal,S. Longstaff,True,,,,,,,2,0
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,45,,injuryTime,,,,,,,,1,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,46,,card,J. DaSilva,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,56,,card,J. Bogle,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,63,,substitution,,False,,,Y. Gboho,J. Rudoni,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,63,,substitution,,False,,,M. Grimes,F. Onyeka,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,63,,substitution,,False,,,E. Simms,S. Cherif,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,64,,substitution,,False,,,B. Thomas-Asante,T. Sakamoto,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,66,,goal,S. Longstaff,True,,,,,,,3,0
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,70,,substitution,,True,,,A. Stach,A. Tanaka,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,70,,substitution,,True,,,B. Aaronson,N. Okafor,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,70,,substitution,,True,,,H. Wilson,S. Longstaff,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,77,,substitution,,True,,,L. Nmecha,D. Calvert-Lewin,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,77,,substitution,,False,,,V. Torp,G. Hamer,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,83,,substitution,,True,,,M. Bard,G. Gudmundsson,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,90,,period,,,,,,,FT,,3,0
+inglaterra_premier_league_2026_2027,2026-11-28,12,Leeds United,Coventry City,3,0,90,,injuryTime,,,,,,,,3,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,19,,goal,C. Wilson,False,,,,,,,0,1
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,32,,goal,C. Wilson,False,,,,,,,0,2
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,35,,card,L. Martínez,True,yellow,Argument,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,45,,period,,,,,,,HT,,0,2
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,45,,injuryTime,,,,,,,,2,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,46,,substitution,,True,,,B. Mbeumo,A. Diallo,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,46,,substitution,,True,,,L. Shaw,L. Martínez,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,49,,card,L. Yoro,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,53,,substitution,,False,,,K. Schade,C. Wilson,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,63,,substitution,,True,,,M. Cunha,J. Zirkzee,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,70,,substitution,,True,,,S. Lacey,P. Dorgu,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,70,,substitution,,False,,,M. Jensen,M. Damsgaard,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,82,,goal,K. Ajer,False,,,,,,,0,3
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,83,,substitution,,True,,,M. Mount,Y. Tielemans,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,86,,card,H. Maguire,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,87,,substitution,,False,,,F. Carvalho,D. Ouattara,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,87,,substitution,,False,,,E. H. M. Diouf,J. Anthony,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,90,,period,,,,,,,FT,,0,4
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,90,3,card,F. Carvalho,False,yellow,,,,,,,
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,90,1,goal,K. Schade,False,,,,,,,0,4
+inglaterra_premier_league_2026_2027,2026-11-28,12,Manchester United,Brentford,0,4,90,,injuryTime,,,,,,,,4,,

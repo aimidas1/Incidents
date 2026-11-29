@@ -3334,3 +3334,45 @@ liga_mx_apertura_2026,2026-11-27,27,Club León,Cruz Azul,0,4,78,,substitution,,F
 liga_mx_apertura_2026,2026-11-27,27,Club León,Cruz Azul,0,4,8,,goal,J. Paradela,False,,,,,,,0,1
 liga_mx_apertura_2026,2026-11-27,27,Club León,Cruz Azul,0,4,90,,period,,,,,,,FT,,0,4
 liga_mx_apertura_2026,2026-11-27,27,Club León,Cruz Azul,0,4,90,,injuryTime,,,,,,,,3,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,10,,card,M. Capasso,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,15,,card,D. Barbosa,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,15,,varDecision,K. Zenón,True,,,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,17,,goal,A. Rocha,True,,,,,,,1,0
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,27,,substitution,,False,,,A. Vega,E. López,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,45,,period,,,,,,,HT,,2,0
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,45,1,goal,K. Zenón,True,,,,,,,2,0
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,45,,injuryTime,,,,,,,,6,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,46,,substitution,,False,,,Paulinho,S. Simón,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,46,,substitution,,False,,,B. García,D. Barbosa,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,57,,substitution,,True,,,E. Zaldívar,R. Mmaee,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,73,,varDecision,N. Castro,False,,,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,77,,goal,A. Vega,False,,,,,,,2,1
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,83,,substitution,,True,,,J. Martín,G. Aguirre,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,84,,substitution,,False,,,Luan,N. Castro,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,84,,substitution,,True,,,L. Esteves,A. Rocha,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,85,,substitution,,False,,,F. Arce Jr.,F. Viñas,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,86,,substitution,,True,,,A. González,J. Sánchez,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,90,,period,,,,,,,FT,,2,2
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,90,6,card,Helinho,False,yellow,,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,90,5,goal,Helinho,False,,,,,,,2,2
+liga_mx_apertura_2026,2026-11-29,27,Atlas FC,CD Toluca,2,2,90,,injuryTime,,,,,,,,7,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,19,,substitution,,False,,,S. Medina,O. Pineda,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,32,,card,F. Ambríz,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,45,,period,,,,,,,HT,,0,0
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,45,,injuryTime,,,,,,,,2,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,49,,card,J. Rodríguez,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,54,,substitution,,True,,,Ó. Perea,I. Violante,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,64,,substitution,,True,,,E. Cerrillo,A. Cervantes,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,64,,substitution,,True,,,M. Borja,H. Martín,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,68,,card,E. Cerrillo,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,68,,varDecision,Ó. Torres,False,,,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,70,,goal,L. Orellano,False,,,,,,,0,1
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,77,,substitution,,True,,,C. Álvarez,A. Zendejas,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,77,,substitution,,True,,,A. Cardenas,K. Álvarez,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,80,,substitution,,False,,,Uroš Đurđević,R. de la Rosa,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,82,,goal,Uroš Đurđević,False,,,,,,,0,2
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,84,,substitution,,False,,,C. Salcedo,F. Ambríz,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,84,,substitution,,False,,,C. Garza,L. Orellano,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,86,,card,E. Sánchez,True,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,90,,period,,,,,,,FT,,0,2
+liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,90,,injuryTime,,,,,,,,6,,

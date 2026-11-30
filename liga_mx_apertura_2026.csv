@@ -3376,3 +3376,50 @@ liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,84,,substitut
 liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,86,,card,E. Sánchez,True,yellow,Argument,,,,,,
 liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,90,,period,,,,,,,FT,,0,2
 liga_mx_apertura_2026,2026-11-29,27,Club América,CF Monterrey,0,2,90,,injuryTime,,,,,,,,6,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,28,,goal,L. Romo,True,,,,,,,1,0
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,34,,card,F. González,True,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,34,,card,R. Pizarro,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,39,,goal,R. Marín,True,,,,,,,2,0
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,45,,period,,,,,,,HT,,2,0
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,45,,injuryTime,,,,,,,,4,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,46,,substitution,,True,,,M. Gómez,B. González,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,63,,substitution,,True,,,R. Ledezma,R. Alvarado,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,65,,card,S. Sandoval,True,yellow,Off the ball foul,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,68,,card,D. Aguirre,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,68,,varDecision,J. Berlanga,False,,,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,69,,card,R. Rangel,True,yellow,Time wasting,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,70,,substitution,,False,,,A. Alcaraz,A. Bautista,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,70,,substitution,,False,,,S. Santos,Kenedy,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,70,,goal,S. Rondón,False,,,,,,,2,1
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,71,,goal,Á. Sepúlveda,True,,,,,,,3,1
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,77,,substitution,,True,,,J. Castillo,L. Romo,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,77,,substitution,,True,,,H. Camberos,R. Marín,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,80,,substitution,,False,,,M. Isais,F. Venegas,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,80,,substitution,,False,,,I. J. Z. Osorio,J. Berlanga,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,83,,substitution,,True,,,J. Hernández,Á. Sepúlveda,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,90,,period,,,,,,,FT,,4,1
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,90,8,goal,J. Hernández,True,,,,,,,4,1
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,90,7,penalty_missed,S. Rondón,False,,saved,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,90,4,card,R. Ledezma,True,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,90,4,card,S. Barreto,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,CD Guadalajara,CF Pachuca,4,1,90,,injuryTime,,,,,,,,9,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,22,,goal,D. Cambindo,False,,,,,,,0,1
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,45,,period,,,,,,,HT,,0,1
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,45,,injuryTime,,,,,,,,1,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,48,,card,P. Bellón,False,red,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,54,,card,L. Valadez,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,False,,,I. Moreno,J. Lara,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,True,,,C. Rotondi,O. Campos,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,True,,,J. Paradela,C. Rodríguez,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,False,,,S. Fierro,L. Valadez,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,True,,,A. Palavecino,E. Lira,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,False,,,I. Díaz,A. Alvarado,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,61,,substitution,,True,,,G. Fernández,N. Ibáñez,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,70,,substitution,,True,,,L. Romero,O. Ebere,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,71,,goal,D. Cambindo,False,,,,,,,0,2
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,72,,substitution,,False,,,J. Domínguez,D. Arcila,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,73,,card,G. Piovi,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,77,,goal,G. Fernández,True,,,,,,,1,2
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,84,,goal,G. Piovi,True,,,,,,,2,2
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,86,,substitution,,False,,,B. Colula,D. Cambindo,,,,
+liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,90,,period,,,,,,,FT,,2,2

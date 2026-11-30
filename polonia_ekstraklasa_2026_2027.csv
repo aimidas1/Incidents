@@ -2758,9 +2758,9 @@ polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,2,90,,period,,,,,,,FT,,1,2
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,2,90,5,card,J. Félix,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-27,16,Raków Częstochowa,Piast Gliwice,1,2,90,,injuryTime,,,,,,,,4,,
-polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,2,,goal,F. Álvarez,True,,,,,,,1,0
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,12,,card,J. Kolan,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,13,,substitution,,True,,,I. Vermesan,D. Maleš,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,2,,goal,F. Álvarez,True,,,,,,,1,0
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,35,,goal,J. Shehu,True,,,,,,,2,0
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,45,,period,,,,,,,HT,,2,0
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Widzew Łódź,Zagłębie Lubin,2,0,45,,injuryTime,,,,,,,,2,,
@@ -2795,12 +2795,12 @@ polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,6,card,M. K. Bartoš,False,red,Argument,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,3,substitution,,False,,,M. Posmyk,R. Lopes,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Wisła Kraków,Motor Lublin,1,1,90,,injuryTime,,,,,,,,5,,
-polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,5,,card,I. Shkurin,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,17,,goal,E. Marković,False,,,,,,,0,1
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,45,,period,,,,,,,HT,,0,1
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,45,,injuryTime,,,,,,,,1,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,46,,substitution,,True,,,A. Ciucka,E. Shabani,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,46,,substitution,,True,,,J. Jurčec,A. T. Andersson,,,,
+polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,5,,card,I. Shkurin,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,65,,goal,P. Resta,False,,,,,,,0,2
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,65,,substitution,,False,,,A. Zreľák,I. Shkurin,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,65,,substitution,,False,,,S. Milewski,K. Lukasiak,,,,
@@ -2816,3 +2816,57 @@ polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,88
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,90,,period,,,,,,,FT,,0,3
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,90,2,card,B. Galán,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-11-28,16,Śląsk Wrocław,GKS Katowice,0,3,90,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,15,,goal,O. Sow,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,25,,goal,R. Lumungo,False,,,,,,,1,1
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,45,,period,,,,,,,HT,,1,1
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,45,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,56,,card,E. Kozlowski,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,59,,substitution,,True,,,T. Romanczuk,E. Kozlowski,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,59,,substitution,,True,,,K. Szmyt,K. Jóźwiak,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,70,,substitution,,False,,,A. Donis,E. Baldé,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,71,,substitution,,True,,,J. Agbonifo,O. Sow,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,71,,substitution,,True,,,R. Conceição,N. Wojtuszek,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,74,,substitution,,False,,,K. Karasek,R. Baró,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,74,,substitution,,False,,,F. Gouré,A. Tapsoba,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,79,,varDecision,N. Prelec,True,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,81,,goal,J. Imaz,True,,,,,,,2,1
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,82,,substitution,,False,,,C. Nunnely,R. Lumungo,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,83,,substitution,,True,,,S. Lozano,J. Imaz,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,90,,period,,,,,,,FT,,2,1
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Jagiellonia Białystok,Radomiak Radom,2,1,90,,injuryTime,,,,,,,,3,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,15,,substitution,,True,,,T. Yegbe,W. Mońka,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,21,,card,J. Biegański,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,37,,goal,J. Sánchez,False,,,,,,,0,1
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,45,,period,,,,,,,HT,,0,2
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,45,,goal,J. Sánchez,False,,,,,,,0,2
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,45,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,46,,substitution,,True,,,D. Håkans,L. Bengtsson,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,54,,card,R. Murawski,True,yellow,Argument,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,61,,substitution,,True,,,R. Gumny,A. Sayyad,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,61,,substitution,,True,,,W. Szymczak,Y. Agnero,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,63,,card,A. Szalai,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,67,,substitution,,False,,,K. Acosta,J. Biegański,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,67,,substitution,,False,,,F. Čuić,D. Churlinov,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,71,,substitution,,True,,,G. Berggren,R. Murawski,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,83,,goal,J. Sánchez,False,,,,,,,0,3
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,90,,period,,,,,,,FT,,0,3
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Lech Poznań,Pogoń Szczecin,0,3,90,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,20,,card,B. Kapustka,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,34,,goal,M. Ševčík,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,43,,goal,M. Ševčík,True,,,,,,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,45,,period,,,,,,,HT,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,45,,injuryTime,,,,,,,,1,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,46,,substitution,,False,,,J. A. d. l. Rosa,Miki,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,69,,substitution,,False,,,B. Białek,E. Koulouris,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,69,,substitution,,True,,,A. Reca,R. Vinagre,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,69,,substitution,,True,,,J. Żewłakow,R. Adamski,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,69,,substitution,,True,,,V. Bichakhchyan,M. Ševčík,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,73,,substitution,,False,,,T. Mras,L. Semedo,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,73,,substitution,,False,,,L. Piazón,B. Lederman,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,78,,substitution,,True,,,B. Viunnyk,Ł. Zjawiński,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,81,,substitution,,False,,,P. Pušić,T. Christensen,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,86,,substitution,,True,,,S. Fukuda,P. Wszołek,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,86,,card,J. A. d. l. Rosa,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,90,,period,,,,,,,FT,,2,0
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,90,3,card,V. Bichakhchyan,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-11-29,16,Legia Warszawa,Wieczysta Kraków,2,0,90,,injuryTime,,,,,,,,3,,

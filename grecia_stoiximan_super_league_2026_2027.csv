@@ -1674,7 +1674,6 @@ grecia_stoiximan_super_league_2026_2027,2026-11-23,11,Asteras Aktor,Aris Thessal
 grecia_stoiximan_super_league_2026_2027,2026-11-23,11,Asteras Aktor,Aris Thessaloniki,0,1,90,,period,,,,,,,FT,,0,1
 grecia_stoiximan_super_league_2026_2027,2026-11-23,11,Asteras Aktor,Aris Thessaloniki,0,1,90,4,goal,K. Chrysopoulos,False,,,,,,,0,1
 grecia_stoiximan_super_league_2026_2027,2026-11-23,11,Asteras Aktor,Aris Thessaloniki,0,1,90,,injuryTime,,,,,,,,3,,
-grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,8,,card,L. Abanda,True,yellow,Foul,,,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,20,,goal,D. Kurminowski,False,,,,,,,0,1
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,26,,card,I. Chatzitheodoridis,False,yellow,Foul,,,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,33,,varDecision,T. Manso,True,,,,,,,,
@@ -1689,6 +1688,7 @@ grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,68,,substitution,,False,,,A. Liatsikouras,E. Hamza,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,68,,substitution,,False,,,J. Cataldi,G. Piñeiro,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,71,,card,J. Bolívar,False,yellow,Time wasting,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,8,,card,L. Abanda,True,yellow,Foul,,,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,85,,substitution,,True,,,G. Doiranlis,J. Pombo,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,87,,substitution,,False,,,J. Miranda,D. Diarra,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,AE Kifisia,PS Kalamata,2,2,87,,substitution,,False,,,B. Zidane,A. M. Moreira,,,,
@@ -1739,3 +1739,85 @@ grecia_stoiximan_super_league_2026_2027,2026-11-28,12,POT Iraklis,GFS Panetoliko
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,POT Iraklis,GFS Panetolikos,3,0,87,,substitution,,False,,,V. Nikolaou,A. Apostolopoulos,,,,
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,POT Iraklis,GFS Panetolikos,3,0,90,,period,,,,,,,FT,,3,0
 grecia_stoiximan_super_league_2026_2027,2026-11-28,12,POT Iraklis,GFS Panetolikos,3,0,90,,injuryTime,,,,,,,,3,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,24,,goal,L. Jović,True,,,,,,,1,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,45,,period,,,,,,,HT,,1,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,45,1,card,L. Majer,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,45,,injuryTime,,,,,,,,1,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,57,,card,O. Ugrešić,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,58,,substitution,,False,,,T. Louchet,O. Ugrešić,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,59,,card,K. Kairinen,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,60,,card,C. Zafeiris,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,62,,goal,A. Koita,True,,,,,,,2,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,67,,substitution,,True,,,Zini,B. Varga,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,68,,card,Zini,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,69,,substitution,,False,,,A. Mythou,S. Banza,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,69,,substitution,,False,,,K. Despodov,B. Santamaria,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,73,,goal,A. Živković,False,,,,,,,2,1
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,77,,goal,C. Ndiaye,False,,,,,,,2,2
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,79,,substitution,,False,,,R. Baba,D. Giannoulis,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,84,,substitution,,True,,,P. Mantalos,K. Kairinen,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,84,,substitution,,True,,,M. Gaćinović,L. Majer,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,90,,period,,,,,,,FT,,3,2
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,90,3,goal,Zini,True,,,,,,,3,2
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,90,2,card,P. Mantalos,True,yellow,Argument,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,AEK Athens,PAOK,3,2,90,,injuryTime,,,,,,,,4,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,11,,card,M. Mountes,True,yellow,,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,26,,varDecision,K. Kangwa,False,,,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,44,,goal,C. Dessers,False,,,,,,,0,1
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,45,,period,,,,,,,HT,,0,1
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,45,3,card,Serginho,True,yellow,Argument,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,45,,injuryTime,,,,,,,,3,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,46,,substitution,,True,,,L. Lyratzis,M. Mountes,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,46,,substitution,,True,,,K. Ofori,A. Karamanis,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,49,,goal,S. de Vrij,False,,,,,,,0,2
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,60,,goal,L. García,False,,,,,,,0,3
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,65,,substitution,,True,,,T. Tsingaras,S. Moutoussamy,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,65,,substitution,,False,,,A. Jagušić,L. García,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,65,,substitution,,False,,,E. Rastoder,C. Dessers,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,66,,substitution,,True,,,C. Núñez,Serginho,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,67,,goal,A. Tetteh,False,,,,,,,0,4
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,71,,substitution,,False,,,S. Kontouris,E. Camara,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,72,,substitution,,False,,,V. Kristiansen,V. Taborda,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,77,,substitution,,True,,,P. Tsantilas,J. Perea,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,77,,substitution,,False,,,P. Chirivella,K. Kangwa,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,90,,period,,,,,,,FT,,0,4
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,APS Atromitos Athinon,Panathinaikos FC,0,4,90,,injuryTime,,,,,,,,3,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,34,,card,L. Pirola,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,45,,period,,,,,,,HT,,0,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,45,,injuryTime,,,,,,,,5,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,46,,substitution,,False,,,A. González,M. Mouandilmadji,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,51,,card,T. Kadewere,True,yellow,Argument,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,55,,card,N. Tiknizyan,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,57,,substitution,,False,,,O. Bruno,N. Tiknizyan,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,61,,substitution,,True,,,Bruma,G. Gianniotas,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,64,,goal,J. Silva,False,,,,,,,0,1
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,78,,goal,J. Silva,False,,,,,,,0,2
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,79,,card,C. Kouamé,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,80,,substitution,,False,,,G. Martins,J. Roca,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,80,,substitution,,False,,,G. Sá,J. Silva,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,81,,substitution,,True,,,M. Gning,M. Hongla,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,82,,substitution,,True,,,L. Morón,T. Kadewere,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,82,,substitution,,True,,,R. Mir,B. Garré,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,82,,substitution,,True,,,K. Charoupas,N. Fadiga,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,90,,period,,,,,,,FT,,0,2
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,Aris Thessaloniki,Olympiacos FC,0,2,90,,injuryTime,,,,,,,,3,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,25,,card,T. Nuss,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,26,,card,K. Kostoulas,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,32,,card,M. Vichos,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,34,,card,N. Christogeorgos,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,45,,period,,,,,,,HT,,0,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,45,,injuryTime,,,,,,,,2,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,51,,substitution,,False,,,G. Vrakas,A. Urzi,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,55,,card,T. Filon,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,61,,goal,G. Theodosoulakis,True,,,,,,,1,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,65,,substitution,,True,,,A. Cantalapiedra,T. Chatzigiovanis,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,65,,substitution,,True,,,A. Androutsos,A. Bouchalakis,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,69,,substitution,,False,,,M. Ndiaye,A. Șut,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,69,,substitution,,False,,,A. Pantea,G. Manthatis,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,69,,substitution,,False,,,D. Emmanouilidis,T. Filon,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,72,,card,O. Popescu,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,78,,substitution,,True,,,G. Kanellopoulos,Z. Karachalios,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,80,,substitution,,False,,,K. Goumas,O. Popescu,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,89,,substitution,,True,,,T. Sitmalidis,T. Nuss,,,,
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,90,,period,,,,,,,FT,,1,0
+grecia_stoiximan_super_league_2026_2027,2026-11-29,12,OFI Crete,APO Levadiakos,1,0,90,,injuryTime,,,,,,,,4,,

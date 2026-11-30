@@ -2069,7 +2069,6 @@ france_ligue_1_2026_2027,2026-11-28,12,Angers,RC Lens,2,5,84,,substitution,,Fals
 france_ligue_1_2026_2027,2026-11-28,12,Angers,RC Lens,2,5,90,,period,,,,,,,FT,,2,5
 france_ligue_1_2026_2027,2026-11-28,12,Angers,RC Lens,2,5,90,,substitution,,True,,,J. Allevinah,P. Peter,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Angers,RC Lens,2,5,90,,injuryTime,,,,,,,,4,,
-france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,7,,goal,C. Harder,False,,,,,,,0,1
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,34,,substitution,,False,,,T. Noubissie,I. Doukouré,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,34,,card,I. Doukouré,False,yellow,Foul,,,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,45,,period,,,,,,,HT,,0,1
@@ -2084,6 +2083,7 @@ france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,69,,substituti
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,69,,substitution,,True,,,R. Ndiaye,A. Richardson,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,69,,substitution,,True,,,S. Nakamura,H. Dongopandji,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,69,,substitution,,True,,,R. Fofana,J. Maja,,,,
+france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,7,,goal,C. Harder,False,,,,,,,0,1
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,79,,substitution,,False,,,D. Lobao,M. Godo,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,79,,substitution,,False,,,S. Amo-Ameyaw,G. Yassine,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Havre,RC Strasbourg,1,3,86,,substitution,,True,,,G. Zohouri,J. Mwanga,,,,
@@ -2117,7 +2117,6 @@ france_ligue_1_2026_2027,2026-11-28,12,Le Mans,LOSC Lille,2,1,90,6,card,B. Önal
 france_ligue_1_2026_2027,2026-11-28,12,Le Mans,LOSC Lille,2,1,90,1,card,D. Bakwa,False,yellow,Argument,,,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Mans,LOSC Lille,2,1,90,,card,E. Colas,True,yellow,Time wasting,,,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Le Mans,LOSC Lille,2,1,90,,injuryTime,,,,,,,,6,,
-france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,8,,goal,Y. Ndayishimiye,True,,,,,,,1,0
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,24,,goal,M. Diop,False,,,,,,,1,1
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,36,,goal,E. Wahi,True,,,,,,,2,1
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,45,,period,,,,,,,HT,,2,1
@@ -2133,6 +2132,7 @@ france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,74,,substitution,,Tru
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,74,,substitution,,True,,,M. Sanson,S. Diop,,,,
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,78,,substitution,,False,,,I. Soukouna,K. Diawara,,,,
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,78,,substitution,,False,,,I. Gomis,M. Diop,,,,
+france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,8,,goal,Y. Ndayishimiye,True,,,,,,,1,0
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,82,,substitution,,True,,,N. Ngoumou,E. Wahi,,,,
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,87,,substitution,,False,,,A. Phliponeau,K. Dermane,,,,
 france_ligue_1_2026_2027,2026-11-28,12,OGC Nice,Troyes,4,1,90,,period,,,,,,,FT,,4,1
@@ -2155,3 +2155,66 @@ france_ligue_1_2026_2027,2026-11-28,12,Paris Saint-Germain,Lorient,2,0,84,,card,
 france_ligue_1_2026_2027,2026-11-28,12,Paris Saint-Germain,Lorient,2,0,85,,penalty_missed,I. Baldé,False,,miss,,,,,,
 france_ligue_1_2026_2027,2026-11-28,12,Paris Saint-Germain,Lorient,2,0,90,,period,,,,,,,FT,,2,0
 france_ligue_1_2026_2027,2026-11-28,12,Paris Saint-Germain,Lorient,2,0,90,,injuryTime,,,,,,,,3,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,5,,goal,A. Gouiri,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,45,,period,,,,,,,HT,,0,2
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,45,4,goal,I. Paixão,False,,,,,,,0,2
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,45,2,card,A. Tuanzebe,True,red,Professional foul last man,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,45,,injuryTime,,,,,,,,2,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,46,,substitution,,True,,,R. Mandengue,F. Oppegård,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,50,,card,R. Mandengue,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,55,,card,M. Senaya,True,yellow,Persistent fouling,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,55,,card,W. Still,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,59,,substitution,,True,,,R. Lascary,K. Danois,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,70,,substitution,,False,,,A. Gomes,H. Abdelli,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,70,,substitution,,True,,,L. Dioubaté,P. Ekwah,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,77,,substitution,,True,,,A. Piedfort,M. Senaya,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,87,,card,R. Lascary,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,88,,substitution,,False,,,K. Bezahaf,A. Harit,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,88,,substitution,,False,,,N. Kamissoko,T. Nnadi,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,90,,period,,,,,,,FT,,0,2
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,90,1,substitution,,False,,,K. Abdallah,T. Weah,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,90,1,substitution,,False,,,N. Maupay,A. Gouiri,,,,
+france_ligue_1_2026_2027,2026-11-29,12,AJ Auxerre,Olympique de Marseille,0,2,90,,injuryTime,,,,,,,,5,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,15,,goal,K. Nakamura,True,,,,,,,1,0
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,23,,goal,M. Abline,False,,,,,,,1,1
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,34,,card,Vanderson,False,yellow,Persistent fouling,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,45,,period,,,,,,,HT,,1,1
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,45,,injuryTime,,,,,,,,3,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,58,,card,E. Dier,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,64,,card,E. Nuamah,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,71,,goal,Vanderson,False,,,,,,,1,2
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,73,,substitution,,True,,,A. G. Rodriguez,K. Merah,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,73,,substitution,,True,,,K. Boudache,E. Nuamah,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,77,,substitution,,False,,,F. Nazinho,Vanderson,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,79,,substitution,,True,,,N. Tagliafico,F. Bacher,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,81,,substitution,,False,,,E. Diop,M. Abline,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,85,,substitution,,False,,,A. Soubeir,T. Minamino,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,86,,substitution,,True,,,N. Nartey,K. Nakamura,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,87,,card,K. Boudache,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,90,,period,,,,,,,FT,,1,3
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,90,10,goal,F. Balogun,False,,,,,,,1,3
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,90,1,varDecision,N. Tagliafico,True,,,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Olympique Lyonnais,AS Monaco,1,3,90,,injuryTime,,,,,,,,5,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,2,,goal,S. Oppong,True,,,,,,,1,0
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,20,,card,M. Nagida,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,21,,goal,C. Tengstedt,True,,,,,,,2,0
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,36,,card,Q. Merlin,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,45,,period,,,,,,,HT,,2,0
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,45,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,46,,substitution,,True,,,S. Koumbassa,R. Nicolaisen,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,56,,card,H. D. Marcolino,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,57,,card,A. Dønnum,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,63,,goal,T. Jørgensen,True,,,,,,,3,0
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,66,,substitution,,False,,,E. L. Quiñonez,B. Dia,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,66,,substitution,,False,,,A. Nordin,M. Tamari,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,71,,substitution,,True,,,S. Hidalgo,J. Russell Rowe,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,71,,substitution,,True,,,A. Vossah,I. Diallo,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,75,,substitution,,False,,,B. Reynolds,Q. Merlin,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,76,,substitution,,True,,,I. Azizi,S. Oppong,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,89,,substitution,,True,,,A. Dønnum,C. Tengstedt,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,89,,substitution,,False,,,E. Mayenda,H. D. Marcolino,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,,period,,,,,,,FT,,3,2
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,12,goal,E. Lepaul,False,,,,,,,3,2
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,8,varDecision,A. Rouault,False,,,,,,,,
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,5,goal,E. Lepaul,False,,,,,,,3,1
+france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,,injuryTime,,,,,,,,8,,

@@ -2347,7 +2347,6 @@ turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,,period,,
 turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,3,goal,S. Dursun,True,,,,,,,1,2
 turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,,substitution,,False,,,G. Gül,F. Soyalp,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Gaziantep FK,Amedspor,1,2,90,,injuryTime,,,,,,,,5,,
-turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,7,,goal,M. Bayo,True,,,,,,,1,0
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,13,,card,E. Watt,True,yellow,Foul,,,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,26,,goal,T. Coulibaly,True,,,,,,,2,0
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,30,,card,C. Niasse,False,yellow,Foul,,,,,,
@@ -2363,6 +2362,7 @@ turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,58,,go
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,60,,substitution,,False,,,F. Üzüm,P. Pereira,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,67,,substitution,,True,,,O. Öhlenschlaeger,A. Sekongo,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,68,,substitution,,True,,,E. Kılınç,A. Sousa,,,,
+turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,7,,goal,M. Bayo,True,,,,,,,1,0
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,72,,substitution,,False,,,S. Koita,T. Gouveia,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,80,,substitution,,True,,,Y. Kayan,T. Coulibaly,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,81,,substitution,,True,,,F. Kaya,M. Bayo,,,,
@@ -2372,3 +2372,64 @@ turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,88,,ca
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,90,,period,,,,,,,FT,,3,1
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,90,1,substitution,,True,,,H. M. Tan,S. Onur,,,,
 turquia_super_lig_2026_2027,2026-11-28,13,Samsunspor,Gençlerbirliği,3,1,90,,injuryTime,,,,,,,,3,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,16,,goal,B. Yıldırım,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,25,,goal,A. Skov Olsen,False,,,,,,,0,2
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,32,,goal,O. Bulut,False,,,,,,,0,3
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,38,,goal,Y. Barası,True,,,,,,,1,3
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,41,,card,J. Kałuziński,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,45,,period,,,,,,,HT,,1,3
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,45,,injuryTime,,,,,,,,1,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,54,,substitution,,False,,,Ö. A. Şahiner,M. Karbownik,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,54,,substitution,,False,,,E. Višća,A. Skov Olsen,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,65,,substitution,,False,,,U. Bozok,B. Yıldırım,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,69,,goal,U. Bozok,False,,,,,,,1,4
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,73,,substitution,,True,,,H. Balta,H. Akman,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,73,,substitution,,True,,,S. Giordano,M. Demir,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,73,,substitution,,True,,,K. Michalak,Y. Barası,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,81,,substitution,,False,,,D. Selke,E. Shomurodov,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,81,,substitution,,False,,,U. Güneş,O. Kemen,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,81,,substitution,,True,,,T. Ülvan,C. Sadia,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,82,,varDecision,C. Sadia,True,,,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,84,,goal,E. Višća,False,,,,,,,1,5
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,90,,period,,,,,,,FT,,1,5
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,90,,substitution,,True,,,A. Yavuz,T. Ilter,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Eyüpspor,Başakşehir FK,1,5,90,,injuryTime,,,,,,,,2,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,37,,substitution,,False,,,Y. Kırtay,N. Mujakić,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,45,,period,,,,,,,HT,,0,0
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,45,,injuryTime,,,,,,,,3,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,53,,goal,O. Aydın,True,,,,,,,1,0
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,57,,goal,M. Škriniar,True,,,,,,,2,0
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,63,,substitution,,True,,,M. Guendouzi,İ. Yüksek,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,63,,substitution,,True,,,İ. C. Kahveci,K. Aktürkoğlu,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,73,,substitution,,True,,,R. Lukaku,V. Muriqi,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,73,,substitution,,True,,,D. Nene,N. Kanté,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,74,,substitution,,False,,,E. Tozlu,I. Diabaté,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,74,,substitution,,False,,,L. Agyekum,E. Owusu,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,81,,substitution,,False,,,M. Fettahoglu,O. Ovacıklı,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,81,,substitution,,False,,,N. Akhundzade,M. Cardoso,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,84,,substitution,,True,,,M. Müldür,N. Semedo,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,85,,card,G. Giorbelidze,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,88,,goal,M. Greenwood,True,,,,,,,3,0
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,90,,period,,,,,,,FT,,3,0
+turquia_super_lig_2026_2027,2026-11-29,13,Fenerbahçe,Erzurumspor FK,3,0,90,,injuryTime,,,,,,,,3,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,12,,varDecision,M. Susoho,False,,,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,16,,goal,D. Agyei,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,25,,card,G. Sousa,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,35,,substitution,,False,,,M. Altunbaş,D. Agyei,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,37,,substitution,,True,,,Fredy,C. Ünder,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,45,,period,,,,,,,HT,,0,1
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,45,2,card,M. Diomande,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,45,,injuryTime,,,,,,,,4,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,45,,card,B. Yilmaz,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,46,,substitution,,True,,,G. Gürpüz,E. Mahmić,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,46,,substitution,,True,,,Y. Moukoko,A. Borza,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,61,,card,Ç. Söyüncü,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,64,,substitution,,False,,,E. Ortakaya,M. Baku,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,71,,substitution,,True,,,A. Sengul,S. Saatçı,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,77,,substitution,,False,,,T. Gulliksen,T. Bingöl,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,77,,substitution,,False,,,M. Cinan,R. Rivas,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,86,,substitution,,True,,,M. Thiam,M. Diomande,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,88,,card,M. Cinan,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,89,,card,M. Susoho,False,yellow,Time wasting,,,,,,
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,90,,period,,,,,,,FT,,0,1
+turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,90,,injuryTime,,,,,,,,4,,

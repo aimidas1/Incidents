@@ -1910,7 +1910,6 @@ alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach
 alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach,3,3,90,,period,,,,,,,FT,,3,3
 alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach,3,3,90,2,goal,N. Füllkrug,True,,,,,,,3,3
 alemanha_bundesliga_2026_2027,2026-11-27,11,SV Werder Bremen,Borussia M'gladbach,3,3,90,,injuryTime,,,,,,,,5,,
-alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,8,,goal,M. Bülter,True,,,,,,,1,0
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,16,,goal,S. El Mala,True,,,,,,,2,0
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,39,,goal,M. Bülter,True,,,,,,,3,0
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,45,,period,,,,,,,HT,,3,0
@@ -1928,6 +1927,7 @@ alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,73,
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,73,,substitution,,True,,,J. Thielmann,S. Sebulonsen,,,,
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,78,,substitution,,True,,,L. Lochoshvili,T. Krauß,,,,
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,78,,substitution,,True,,,R. Heskey,S. El Mala,,,,
+alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,8,,goal,M. Bülter,True,,,,,,,1,0
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,89,,substitution,,False,,,R. Adam,L. Günther,,,,
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,90,,period,,,,,,,FT,,5,0
 alemanha_bundesliga_2026_2027,2026-11-28,11,1. FC Köln,SV 07 Elversberg,5,0,90,,injuryTime,,,,,,,,2,,
@@ -2014,3 +2014,66 @@ alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,
 alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,90,,period,,,,,,,FT,,2,2
 alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,90,1,card,M. Mittelstädt,True,yellow,Foul,,,,,,
 alemanha_bundesliga_2026_2027,2026-11-28,11,VfB Stuttgart,Eintracht Frankfurt,2,2,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,8,,goal,F. Nmecha,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,9,,card,A. García,False,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,12,,card,W. Anton,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,39,,substitution,,True,,,F. Silva,K. Karetsas,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,45,,period,,,,,,,HT,,1,0
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,45,4,card,F. Nmecha,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,45,,injuryTime,,,,,,,,4,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,61,,substitution,,False,,,M. Diaby,N. Tella,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,62,,substitution,,True,,,J. Ryerson,S. Guirassy,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,69,,goal,P. Schick,False,,,,,,,1,1
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,70,,substitution,,True,,,C. Chukwuemeka,M. Beier,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,70,,substitution,,True,,,E. Nwaneri,J. Bellingham,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,70,,substitution,,True,,,R. Bensebaini,W. Anton,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,76,,substitution,,False,,,M. Tillman,A. Moreira,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,80,,goal,E. Fernández,False,,,,,,,1,2
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,88,,substitution,,False,,,G. Doué,I. Maza,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,88,,substitution,,False,,,C. Kofane,P. Schick,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,90,,period,,,,,,,FT,,1,2
+alemanha_bundesliga_2026_2027,2026-11-29,11,Borussia Dortmund,Bayer 04 Leverkusen,1,2,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,11,,goal,I. Matanović,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,23,,card,N. El Aynaoui,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,38,,card,E. Banzuzi,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,40,,varDecision,M. Eggestein,True,,,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,43,,goal,M. Eggestein,True,,,,,,,2,0
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,45,,period,,,,,,,HT,,2,0
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,45,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,46,,substitution,,False,,,N. Seiwald,N. El Aynaoui,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,49,,varDecision,B. Henrichs,False,,,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,53,,goal,C. Nkunku,False,,,,,,,2,1
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,61,,card,B. Gruda,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,66,,substitution,,False,,,C. Baumgartner,E. Banzuzi,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,70,,substitution,,True,,,L. Höler,I. Matanović,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,76,,substitution,,False,,,T. Gomis,B. Gruda,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,76,,substitution,,False,,,R. Reitz,C. Nkunku,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,78,,substitution,,True,,,M. Rosenfelder,L. Kübler,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,78,,substitution,,True,,,K. Goto,Y. Suzuki,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,84,,substitution,,True,,,C. Irié,J. Beste,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,85,,substitution,,False,,,R. Baku,B. Henrichs,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,90,,period,,,,,,,FT,,2,2
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,90,3,goal,C. Baumgartner,False,,,,,,,2,2
+alemanha_bundesliga_2026_2027,2026-11-29,11,SC Freiburg,RB Leipzig,2,2,90,,injuryTime,,,,,,,,4,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,12,,goal,Y. Keitel,False,,,,,,,0,1
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,18,,card,A. J. Bah,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,20,,card,M. Rots,True,red,Professional foul last man,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,23,,goal,F. Rieder,False,,,,,,,0,2
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,28,,varDecision,A. Kramarić,True,,,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,34,,goal,M. Wolf,False,,,,,,,0,3
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,45,,period,,,,,,,HT,,0,4
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,45,7,goal,A. J. Bah,False,,,,,,,0,4
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,45,,injuryTime,,,,,,,,7,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,46,,substitution,,False,,,T. Schnitzer,A. J. Bah,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,46,,substitution,,True,,,Bernardo,B. Conté,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,56,,card,H. Behrens,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,57,,substitution,,False,,,A. Ibrahimović,A. Claude-Maurice,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,57,,substitution,,False,,,R. Ribeiro,M. Gregoritsch,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,61,,substitution,,True,,,A. Hložek,T. Lemperle,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,61,,substitution,,True,,,F. Asllani,P. Wimmer,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,71,,substitution,,True,,,M. Moerstedt,A. Kramarić,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,75,,substitution,,False,,,L. Husic,H. Behrens,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,83,,substitution,,True,,,C. Lenz,L. Avdullahu,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,84,,substitution,,False,,,Y. W. Seol,C. Brackelmann,,,,
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,90,,period,,,,,,,FT,,0,4
+alemanha_bundesliga_2026_2027,2026-11-29,11,TSG Hoffenheim,FC Augsburg,0,4,90,,injuryTime,,,,,,,,1,,

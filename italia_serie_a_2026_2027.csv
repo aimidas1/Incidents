@@ -2543,3 +2543,77 @@ italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,82,,substitution,,False,
 italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,87,,card,S. Coco,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,90,,period,,,,,,,FT,,1,2
 italia_serie_a_2026_2027,2026-11-28,13,Torino,Lazio,1,2,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,12,,goal,D. Malen,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,24,,goal,M. Soulé,True,,,,,,,2,0
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,36,,goal,M. Soulé,True,,,,,,,3,0
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,43,,varDecision,S. Birindelli,False,,,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,45,,period,,,,,,,HT,,3,0
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,45,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,46,,substitution,,True,,,S. Castro,D. Malen,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,52,,substitution,,False,,,J. Ziółkowski,S. Goglichidze,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,58,,substitution,,True,,,P. Dybala,M. Soulé,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,66,,card,A. Carboni,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,68,,substitution,,False,,,L. Lucchesi,A. Carboni,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,69,,substitution,,False,,,E. Zeballos,J. Robinson,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,70,,substitution,,True,,,D. Ghilardi,Wesley,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,71,,substitution,,True,,,K. Koulierakis,M. Hermoso,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,74,,card,L. Balerdi,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,84,,substitution,,False,,,I. Touré,S. Birindelli,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,84,,substitution,,False,,,M. Foe Ondoa,L. Colombo,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,88,,substitution,,True,,,N. Pisilli,R. Mora,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,90,,period,,,,,,,FT,,4,0
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,90,4,card,N. Pisilli,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,90,1,goal,S. Castro,True,,,,,,,4,0
+italia_serie_a_2026_2027,2026-11-29,13,AS Roma,Monza,4,0,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,5,,card,Á. Valle,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,5,,card,R. Kolo Muani,False,red,Violent conduct,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,14,,card,L. Da Cunha,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,35,,substitution,,True,,,S. Ricci,L. Milla,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,36,,substitution,,True,,,Kaiki,Á. Valle,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,45,1,goal,N. Paz,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,63,,goal,A. Douvikas,True,,,,,,,2,0
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,70,,substitution,,False,,,J. Ekhator,N. Woltemade,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,70,,substitution,,False,,,F. Conceição,P. Sarr,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,70,,substitution,,False,,,K. Alajbegović,A. Cambiaso,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,70,,substitution,,True,,,M. Kempf,T. Chalobah,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,70,,substitution,,True,,,M. Liberali,L. Da Cunha,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,80,,goal,A. Douvikas,True,,,,,,,3,0
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,81,,substitution,,False,,,J. Cabal,P. Kalulu,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,84,,substitution,,True,,,M. Papaccioli,A. Douvikas,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,89,,substitution,,False,,,F. Gatti,Z. Çelik,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,90,,period,,,,,,,FT,,3,0
+italia_serie_a_2026_2027,2026-11-29,13,Como,Juventus,3,0,90,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,35,,card,J. Idzes,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,45,,period,,,,,,,HT,,0,0
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,57,,card,N. Matić,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,62,,substitution,,False,,,C. Favasuli,M. Olivera,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,62,,substitution,,False,,,D. Neres,M. Politano,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,64,,substitution,,True,,,S. Esposito,K. Bowie,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,65,,substitution,,True,,,R. Obrador,J. Doig,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,70,,substitution,,True,,,D. Bakola,I. Sulemana,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,77,,substitution,,True,,,B. Domínguez,A. Laurienté,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,77,,substitution,,False,,,Giovane,F. Anguissa,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,80,,card,D. Neres,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,83,,substitution,,False,,,L. Lucca,R. Højlund,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,90,,period,,,,,,,FT,,0,0
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,90,2,varDecision,L. Lucca,False,,,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Sassuolo,SSC Napoli,0,0,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,8,,goal,S. Lovrić,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,45,2,substitution,,False,,,O. Christensen,D. De Gea,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,46,,substitution,,False,,,V. Valdepeñas,J. Mário,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,46,,substitution,,False,,,P. Gonçalves,M. Brescianini,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,60,,card,L. Ranieri,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,61,,substitution,,True,,,A. Zanoli,M. Vojvoda,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,68,,substitution,,False,,,Beto,F. Mastantuono,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,71,,substitution,,True,,,V. Bayo,O. Zarraga,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,80,,substitution,,False,,,A. Atta,M. Pellegrino,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,89,,substitution,,True,,,J. Arizala,N. Zaniolo,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,89,,substitution,,True,,,L. Miller,S. Lovrić,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,,period,,,,,,,FT,,1,0
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,4,card,C. Ndour,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,3,card,J. Ekkelenkamp,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,,injuryTime,,,,,,,,5,,

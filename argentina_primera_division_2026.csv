@@ -10601,6 +10601,16 @@ argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavi
 argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavia,2,0,90,,period,,,,,,,FT,,2,0
 argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavia,2,0,90,2,card,L. Bucca,False,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-26,5,Boca Juniors,Independiente Rivadavia,2,0,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,102,,substitution,,True,,,J. Gordon,C. Baeza,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,102,,substitution,,True,,,T. Aguirre,M. Lanzini,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,103,,substitution,,True,,,L. Feler,J. García,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,104,,goal,R. Martinez,True,,,,,,,1,1
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,106,,substitution,,False,,,F. Calderón,L. Godoy,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,110,,substitution,,True,,,T. Nosei,R. Martinez,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,period,,,,,,,ET,,1,1
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,substitution,,False,,,L. Millán,J. M. Arrayago,,,,
+argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,injuryTime,,,,,,,,1,,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,30,,card,N. Banegas,False,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,38,,card,M. Lanzini,True,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,45,,period,,,,,,,HT,,0,0
@@ -10616,20 +10626,33 @@ argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,90,,period,,,,,,,FT,,0,0
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,90,,injuryTime,,,,,,,,3,,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,92,,goal,S. Valdez,False,,,,,,,0,1
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,102,,substitution,,True,,,J. Gordon,C. Baeza,,,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,102,,substitution,,True,,,T. Aguirre,M. Lanzini,,,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,103,,substitution,,True,,,L. Feler,J. García,,,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,104,,goal,R. Martinez,True,,,,,,,1,1
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,105,,injuryTime,,,,,,,,1,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,106,,substitution,,False,,,F. Calderón,L. Godoy,,,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,110,,substitution,,True,,,T. Nosei,R. Martinez,,,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,period,,,,,,,ET,,1,1
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,substitution,,False,,,L. Millán,J. M. Arrayago,,,,
-argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,120,,injuryTime,,,,,,,,1,,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,999,,period,,,,,,,PEN,,1,3
-argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,4,,card,F. Alarcón,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,13,,card,I. Fernández,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,45,,period,,,,,,,HT,,0,0
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,46,,substitution,,False,,,L. Janson,M. Torres,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,61,,substitution,,True,,,E. Valencia,M. Merentiel,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,68,,substitution,,True,,,L. Flores,T. Aranda,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,68,,substitution,,True,,,C. Palacios,L. Blanco,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,80,,card,L. Paredes,True,yellow,Argument,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,80,,card,L. Flores,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,80,,card,E. Martínez,False,yellow,Argument,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,88,,substitution,,False,,,A. Max,M. Seoane,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,90,,period,,,,,,,FT,,0,0
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,91,,substitution,,True,,,M. Braida,S. Villa,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,91,,substitution,,True,,,A. Bareiro,T. Belmonte,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,94,,substitution,,False,,,F. D. Biasi,I. Miramón,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,97,,goal,E. Valencia,True,,,,,,,1,0
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,103,,substitution,,False,,,F. Torres,A. Auzmendi,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,104,,substitution,,False,,,M. Melluso,E. Martínez,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,104,,substitution,,False,,,A. Colazo,P. S. Torrejón,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,106,,substitution,,True,,,A. Costa,F. Herrera,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,120,,period,,,,,,,ET,,1,0
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,120,,injuryTime,,,,,,,,1,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,13,,goal,G. Montiel,False,,,,,,,0,1
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,17,,penalty_missed,S. Driussi,False,,post,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,4,,card,F. Alarcón,True,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,45,,period,,,,,,,HT,,0,1
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,45,,injuryTime,,,,,,,,1,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,46,,substitution,,False,,,L. Beltrán,S. Driussi,,,,
@@ -10646,3 +10669,34 @@ argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,89,,substitution,,False,,,J. C. Meza,T. Galván,,,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,90,,period,,,,,,,FT,,0,1
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,15,,goal,N. Orsini,False,,,,,,,0,1
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,34,,card,R. Barrios,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,35,,goal,A. Sández,True,,,,,,,1,1
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,45,,period,,,,,,,HT,,1,1
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,45,,injuryTime,,,,,,,,3,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,57,,substitution,,True,,,J. Giménez,I. Ovando,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,60,,card,N. Briasco,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,67,,goal,G. Ávila,True,,,,,,,2,1
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,69,,substitution,,True,,,F. Mallo,G. Ávila,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,71,,substitution,,False,,,J. Candia,N. Orsini,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,71,,substitution,,False,,,T. Porra,R. Bogarín,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,79,,card,J. Campaz,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,81,,substitution,,False,,,K. Jappert,R. Insúa,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,81,,substitution,,False,,,E. Pereyra,E. Rolón,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,86,,substitution,,True,,,A. Soto,A. Sández,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,86,,substitution,,True,,,J. Fernández,Á. Rodríguez,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,86,,substitution,,True,,,F. Cervi,Á. Di María,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,86,,substitution,,False,,,N. Demartini,Y. Rak,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,86,,substitution,,False,,,F. Bruera,N. Briasco,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,89,,goal,I. Tapia,False,,,,,,,2,2
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,90,,period,,,,,,,FT,,2,2
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,93,,card,E. Pereyra,False,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,100,,substitution,,False,,,N. Demartini,Y. Rak,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,101,,card,N. Capraro,False,yellow,Argument,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,101,,card,F. Ibarra,True,yellow,Argument,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,105,1,card,V. Pizarro,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,107,,substitution,,True,,,M. Rubén,E. Copetti,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,120,,period,,,,,,,ET,,2,2
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,999,,period,,,,,,,PEN,,3,2

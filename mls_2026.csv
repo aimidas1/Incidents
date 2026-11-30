@@ -10397,7 +10397,6 @@ mls_2026,2026-11-25,,San Jose Earthquakes,Houston Dynamo,2,1,87,,card,J. Rickett
 mls_2026,2026-11-25,,San Jose Earthquakes,Houston Dynamo,2,1,90,,period,,,,,,,FT,,2,1
 mls_2026,2026-11-25,,San Jose Earthquakes,Houston Dynamo,2,1,90,1,substitution,,True,,,N. Fernandez,E. Löwen,,,,
 mls_2026,2026-11-25,,San Jose Earthquakes,Houston Dynamo,2,1,90,,injuryTime,,,,,,,,5,,
-mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,8,,goal,A. Saint-Maximin,True,,,,,,,1,0
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,34,,substitution,,True,,,A. Privett,H. Kessler,,,,
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,43,,card,A. Privett,True,yellow,Foul,,,,,,
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,45,,period,,,,,,,HT,,1,0
@@ -10407,6 +10406,7 @@ mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,57,,substitution,,True,,,D. S
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,62,,substitution,,False,,,R. Lod,P. Zinckernagel,,,,
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,75,,substitution,,True,,,R. Aloko,L. Abada,,,,
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,76,,substitution,,True,,,T. Smalls,A. Saint-Maximin,,,,
+mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,8,,goal,A. Saint-Maximin,True,,,,,,,1,0
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,81,,card,M. Haile-Selassie,False,yellow,Foul,,,,,,
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,85,,card,D. Schnegg,True,yellow,Foul,,,,,,
 mls_2026,2026-11-28,,Charlotte FC,Chicago Fire,2,1,90,,period,,,,,,,FT,,2,1
@@ -10448,7 +10448,6 @@ mls_2026,2026-11-28,,FC Cincinnati,Nashville SC,1,0,90,1,substitution,,True,,,A.
 mls_2026,2026-11-28,,FC Cincinnati,Nashville SC,1,0,90,,substitution,,False,,,B. Acosta,M. Corcoran,,,,
 mls_2026,2026-11-28,,FC Cincinnati,Nashville SC,1,0,90,,substitution,,False,,,W. Madrigal,R. Baker-Whiting,,,,
 mls_2026,2026-11-28,,FC Cincinnati,Nashville SC,1,0,90,,injuryTime,,,,,,,,9,,
-mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,6,,goal,M. Bogusz,True,,,,,,,1,0
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,13,,goal,L. Halter,True,,,,,,,2,0
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,45,,period,,,,,,,HT,,2,0
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,45,,injuryTime,,,,,,,,3,,
@@ -10456,6 +10455,7 @@ mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,46,,substitution,,F
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,46,,substitution,,False,,,J. Jasinski,B. Kikanović,,,,
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,46,,substitution,,False,,,B. Leroux,E. Löwen,,,,
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,58,,goal,O. Bouda,False,,,,,,,2,1
+mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,6,,goal,M. Bogusz,True,,,,,,,1,0
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,64,,card,J. Jasinski,False,yellow,Persistent fouling,,,,,,
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,66,,substitution,,True,,,L. Ennali,F. Negri,,,,
 mls_2026,2026-11-28,,Houston Dynamo,San Jose Earthquakes,3,2,66,,substitution,,True,,,L. Foster,D. McGuire,,,,
@@ -10499,8 +10499,6 @@ mls_2026,2026-11-28,,Real Salt Lake,Vancouver Whitecaps,0,1,90,,period,,,,,,,FT,
 mls_2026,2026-11-28,,Real Salt Lake,Vancouver Whitecaps,0,1,90,5,card,Y. Diaby,False,yellow,Time wasting,,,,,,
 mls_2026,2026-11-28,,Real Salt Lake,Vancouver Whitecaps,0,1,90,4,substitution,,False,,,R. Veselinović,É. Ocampo,,,,
 mls_2026,2026-11-28,,Real Salt Lake,Vancouver Whitecaps,0,1,90,,injuryTime,,,,,,,,5,,
-mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,5,,penalty_missed,D. Bouanga,True,,saved,,,,,,
-mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,7,,goal,S. Heung-min,True,,,,,,,1,0
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,20,,goal,D. Bouanga,True,,,,,,,2,0
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,22,,goal,S. Heung-min,True,,,,,,,3,0
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,30,,card,F. Fall,False,yellow,Foul,,,,,,
@@ -10509,11 +10507,13 @@ mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,45,,injuryTime,,,,,,,,4,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,46,,substitution,,False,,,T. Ostrák,J. Sang-bin,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,46,,substitution,,False,,,S. Becher,F. Fall,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,47,,card,T. Baumgartl,False,yellow,Foul,,,,,,
+mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,5,,penalty_missed,D. Bouanga,True,,saved,,,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,52,,card,S. Vásquez,True,yellow,Time wasting,,,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,66,,card,C. Durkin,False,yellow,Foul,,,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,69,,substitution,,False,,,R. Santos,C. Wallem,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,69,,substitution,,True,,,A. Sieb,S. Heung-min,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,69,,substitution,,True,,,T. Tillman,S. Vásquez,,,,
+mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,7,,goal,S. Heung-min,True,,,,,,,1,0
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,70,,substitution,,False,,,D. Downs,R. Navarro,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,72,,card,Y. Damet,False,yellow,Argument,,,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,80,,goal,D. Downs,False,,,,,,,3,1
@@ -10525,3 +10525,29 @@ mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,88,,substitution,,True,,,J
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,90,,period,,,,,,,FT,,4,1
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,90,3,card,C. Brunet,False,yellow,Foul,,,,,,
 mls_2026,2026-11-29,,Los Angeles FC,St.Louis City,4,1,90,,injuryTime,,,,,,,,4,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,12,,goal,P. Musa,False,,,,,,,0,1
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,25,,card,O. Urhoghide,False,yellow,Foul,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,44,,card,H. Johansson,False,yellow,Foul,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,45,,period,,,,,,,HT,,0,1
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,45,,injuryTime,,,,,,,,4,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,61,,substitution,,True,,,V. Janssen,E. Izoita,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,62,,substitution,,False,,,S. Moreno,D. Job,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,62,,substitution,,False,,,B. Kamungo,H. Johansson,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,63,,penalty_missed,K. Velde,True,,miss,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,65,,card,K. Velde,True,yellow,Foul,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,76,,goal,R. Binyamin,False,,,,,,,0,2
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,78,,substitution,,True,,,G. Guerra,R. Hernández,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,78,,substitution,,True,,,D. Chará,C. Bassett,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,78,,substitution,,True,,,A. Aravena,O. Fernandez,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,79,,goal,J. Caicedo,True,,,,,,,1,2
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,82,,substitution,,False,,,L. Farrington,P. Musa,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,82,,substitution,,False,,,C. Cappis,Kaick,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,85,,goal,G. Guerra,True,,,,,,,2,2
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,89,,card,C. Cappis,False,yellow,Foul,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,,period,,,,,,,FT,,2,2
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,8,substitution,,False,,,S. Sarver,B. Kamungo,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,2,card,G. Guerra,True,yellow,Foul,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,2,substitution,,True,,,K. Miller,J. Waterman,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,,injuryTime,,,,,,,,8,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,92,,card,J. Pantemis,True,yellow,Other reason,,,,,,
+mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,999,,period,,,,,,,PEN,,3,5

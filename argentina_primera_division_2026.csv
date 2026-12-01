@@ -10627,6 +10627,13 @@ argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,90,,injuryTime,,,,,,,,3,,
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,92,,goal,S. Valdez,False,,,,,,,0,1
 argentina_primera_division_2026,2026-11-28,27,Vélez Sarsfield,CA Independiente,0,0,999,,period,,,,,,,PEN,,1,3
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,103,,substitution,,False,,,F. Torres,A. Auzmendi,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,104,,substitution,,False,,,M. Melluso,E. Martínez,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,104,,substitution,,False,,,A. Colazo,P. S. Torrejón,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,106,,substitution,,True,,,A. Costa,F. Herrera,,,,
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,120,,period,,,,,,,ET,,1,0
+argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,120,,injuryTime,,,,,,,,1,,
 argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,13,,card,I. Fernández,False,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,45,,period,,,,,,,HT,,0,0
 argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,46,,substitution,,False,,,L. Janson,M. Torres,,,,
@@ -10643,13 +10650,6 @@ argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,
 argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,91,,substitution,,True,,,A. Bareiro,T. Belmonte,,,,
 argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,94,,substitution,,False,,,F. D. Biasi,I. Miramón,,,,
 argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,97,,goal,E. Valencia,True,,,,,,,1,0
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,103,,substitution,,False,,,F. Torres,A. Auzmendi,,,,
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,104,,substitution,,False,,,M. Melluso,E. Martínez,,,,
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,104,,substitution,,False,,,A. Colazo,P. S. Torrejón,,,,
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,105,,injuryTime,,,,,,,,1,,
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,106,,substitution,,True,,,A. Costa,F. Herrera,,,,
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,120,,period,,,,,,,ET,,1,0
-argentina_primera_division_2026,2026-11-29,27,Boca Juniors,Gimnasia y Esgrima,1,0,120,,injuryTime,,,,,,,,1,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,13,,goal,G. Montiel,False,,,,,,,0,1
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,17,,penalty_missed,S. Driussi,False,,post,,,,,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,4,,card,F. Alarcón,True,yellow,Foul,,,,,,
@@ -10669,6 +10669,13 @@ argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,89,,substitution,,False,,,J. C. Meza,T. Galván,,,,
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,90,,period,,,,,,,FT,,0,1
 argentina_primera_division_2026,2026-11-29,27,Instituto De Córdoba,River Plate,0,1,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,100,,substitution,,False,,,N. Demartini,Y. Rak,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,101,,card,N. Capraro,False,yellow,Argument,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,101,,card,F. Ibarra,True,yellow,Argument,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,105,1,card,V. Pizarro,True,yellow,Foul,,,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,107,,substitution,,True,,,M. Rubén,E. Copetti,,,,
+argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,120,,period,,,,,,,ET,,2,2
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,15,,goal,N. Orsini,False,,,,,,,0,1
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,34,,card,R. Barrios,False,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,35,,goal,A. Sández,True,,,,,,,1,1
@@ -10692,11 +10699,4 @@ argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,90,,period,,,,,,,FT,,2,2
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,90,,injuryTime,,,,,,,,4,,
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,93,,card,E. Pereyra,False,yellow,Foul,,,,,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,100,,substitution,,False,,,N. Demartini,Y. Rak,,,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,101,,card,N. Capraro,False,yellow,Argument,,,,,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,101,,card,F. Ibarra,True,yellow,Argument,,,,,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,105,1,card,V. Pizarro,True,yellow,Foul,,,,,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,105,,injuryTime,,,,,,,,1,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,107,,substitution,,True,,,M. Rubén,E. Copetti,,,,
-argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,120,,period,,,,,,,ET,,2,2
 argentina_primera_division_2026,2026-11-29,27,Rosario Central,Barracas Central,2,2,999,,period,,,,,,,PEN,,3,2

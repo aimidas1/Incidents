@@ -2218,3 +2218,44 @@ portugal_liga_betclic_2026_2027,2026-11-29,12,Gil Vicente,Estoril Praia,4,1,87,,
 portugal_liga_betclic_2026_2027,2026-11-29,12,Gil Vicente,Estoril Praia,4,1,88,,substitution,,True,,,A. Moreira,G. Martins,,,,
 portugal_liga_betclic_2026_2027,2026-11-29,12,Gil Vicente,Estoril Praia,4,1,90,,period,,,,,,,FT,,4,1
 portugal_liga_betclic_2026_2027,2026-11-29,12,Gil Vicente,Estoril Praia,4,1,90,,injuryTime,,,,,,,,3,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,7,,goal,C. Echeverri,True,,,,,,,1,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,39,,varDecision,G. Sudakov,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,45,,period,,,,,,,HT,,1,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,55,,card,P. Santos,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,64,,substitution,,True,,,F. Aursnes,C. Echeverri,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,67,,substitution,,False,,,P. Moreira,P. Santos,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,67,,substitution,,False,,,Ó. Aranda,Sorriso,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,67,,substitution,,False,,,G. Dias,R. Beney,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,71,,goal,V. Pavlidis,True,,,,,,,2,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,73,,card,R. Pinheiro,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,75,,goal,V. Pavlidis,True,,,,,,,3,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,76,,substitution,,True,,,J. Kamiński,A. Schjelderup,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,77,,substitution,,False,,,P. Salas,G. Koutsias,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,77,,substitution,,True,,,R. Silva,G. Sudakov,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,78,,goal,R. Silva,True,,,,,,,4,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,82,,substitution,,True,,,J. Durán,V. Pavlidis,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,86,,substitution,,False,,,T. Szűcs,M. D. Amorim,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,90,,period,,,,,,,FT,,4,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Benfica,Famalicão,4,0,90,,injuryTime,,,,,,,,3,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,28,,card,Kaly,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,41,,goal,M. S. E. Boukammiri,True,,,,,,,1,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,45,,period,,,,,,,HT,,1,0
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,45,2,varDecision,J. Moutinho,False,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,45,,card,D. Travassos,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,45,,injuryTime,,,,,,,,3,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,52,,penalty_missed,R. Horta,False,,saved,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,60,,substitution,,False,,,M. Dorgeles,G. Martínez,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,60,,substitution,,False,,,J. Milošević,F. Navarro,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,60,,substitution,,False,,,D. E. Tıknaz,J. Moutinho,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,61,,card,Kaly,True,yellowRed,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,63,,substitution,,True,,,J. Goulart,H. Araújo,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,69,,card,D. Travassos,False,yellowRed,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,73,,substitution,,False,,,J. Wind,P. Víctor,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,73,,substitution,,False,,,F. Costa,J. Gorby,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,76,,substitution,,True,,,L. Ofori,S. Pérez,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,85,,substitution,,True,,,G. Pereira,M. S. E. Boukammiri,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,85,,substitution,,True,,,E. F. Maurin,J. Livolant,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,90,,period,,,,,,,FT,,1,1
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,90,6,card,S. Clúa,True,yellow,Time wasting,,,,,,
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,90,4,goal,G. Lagerbielke,False,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-11-30,12,Casa Pia,Sporting Braga,1,1,90,,injuryTime,,,,,,,,8,,

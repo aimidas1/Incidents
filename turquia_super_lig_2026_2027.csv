@@ -2433,3 +2433,38 @@ turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,88,,card,M. 
 turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,89,,card,M. Susoho,False,yellow,Time wasting,,,,,,
 turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,90,,period,,,,,,,FT,,0,1
 turquia_super_lig_2026_2027,2026-11-29,13,Çorum FK,Kocaelispor,0,1,90,,injuryTime,,,,,,,,4,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,17,,goal,B. A. Yılmaz,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,19,,card,W. Singo,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,31,,goal,D. Vlahović,True,,,,,,,1,1
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,41,,card,S. Özcan,True,yellow,Persistent fouling,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,45,,period,,,,,,,HT,,1,1
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,45,,injuryTime,,,,,,,,1,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,46,,substitution,,True,,,J. Olaitan,W. Ndidi,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,56,,card,I. Jakobs,False,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,56,,card,O. Kökçü,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,58,,substitution,,False,,,D. Gül,E. Elmalı,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,58,,substitution,,False,,,L. Ugochukwu,A. Bardakcı,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,67,,substitution,,True,,,V. Černý,E. Poku,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,68,,substitution,,False,,,G. Sara,L. Torreira,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,68,,substitution,,True,,,K. Ouattara,R. Yılmaz,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,80,,card,B. A. Yılmaz,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,80,,substitution,,False,,,L. Sané,Y. Akgün,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,80,,substitution,,False,,,R. Nhaga,A. Batrakov,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,90,,period,,,,,,,FT,,1,1
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,90,2,substitution,,True,,,I. Fakili,L. Trossard,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Beşiktaş JK,Galatasaray,1,1,90,,injuryTime,,,,,,,,7,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,19,,substitution,,True,,,A. Matos,N. Miroshi,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,34,,card,S. Savić,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,38,,card,A. Matos,True,yellow,Persistent fouling,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,45,,period,,,,,,,HT,,0,0
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,45,,injuryTime,,,,,,,,4,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,47,,goal,E. Muçi,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,64,,substitution,,True,,,A. Henrique,Janderson,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,71,,card,M. Bokele,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,73,,substitution,,False,,,M. Kabasakal,O. Tufan,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,76,,substitution,,True,,,A. Antunes,A. Matos,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,77,,substitution,,True,,,S. Armstrong,T. Anjorin,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,80,,substitution,,False,,,M. Eskihellaç,E. Muçi,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,87,,substitution,,False,,,S. Akaydın,N. Saviolo,,,,
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,90,,period,,,,,,,FT,,0,1
+turquia_super_lig_2026_2027,2026-11-30,13,Göztepe,Trabzonspor,0,1,90,,injuryTime,,,,,,,,3,,

@@ -2445,8 +2445,6 @@ eredivisie_2026_2027,2026-11-28,14,SC Cambuur,Sparta Rotterdam,2,2,90,,period,,,
 eredivisie_2026_2027,2026-11-28,14,SC Cambuur,Sparta Rotterdam,2,2,90,2,substitution,,True,,,W. Asselman,J. Ceka,,,,
 eredivisie_2026_2027,2026-11-28,14,SC Cambuur,Sparta Rotterdam,2,2,90,2,substitution,,True,,,F. Kvam,N. Binder,,,,
 eredivisie_2026_2027,2026-11-28,14,SC Cambuur,Sparta Rotterdam,2,2,90,,injuryTime,,,,,,,,3,,
-eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,6,,goal,N. Amrabat,False,,,,,,,0,1
-eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,7,,goal,Y. Eduardo,True,,,,,,,1,1
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,34,,card,M. Hokke,True,yellow,Foul,,,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,42,,goal,A. Stepanov,False,,,,,,,1,2
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,43,,substitution,,True,,,J. Jensen-Abbew,P. Mulder,,,,
@@ -2457,10 +2455,12 @@ eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,46,,substitution,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,48,,goal,Y. Cathline,False,,,,,,,1,3
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,52,,goal,E. Rottier,True,,,,,,,2,3
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,54,,goal,A. Stepanov,False,,,,,,,2,4
+eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,6,,goal,N. Amrabat,False,,,,,,,0,1
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,66,,substitution,,False,,,G. Offerhaus,D. v. d. Berg,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,66,,goal,Y. Eduardo,True,,,,,,,3,4
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,67,,substitution,,False,,,M. Broholm,N. Amrabat,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,68,,card,A. Stepanov,False,yellow,Argument,,,,,,
+eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,7,,goal,Y. Eduardo,True,,,,,,,1,1
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,72,,substitution,,True,,,J. Bal,D. van Mieghem,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,74,,card,D. De Wit,False,yellow,Foul,,,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,78,,substitution,,False,,,O. Agougil,A. Stepanov,,,,
@@ -2473,10 +2473,9 @@ eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,90,,period,,,,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,90,4,card,Y. Eduardo,True,yellow,Argument,,,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,90,4,card,M. Didden,False,yellow,Argument,,,,,,
 eredivisie_2026_2027,2026-11-29,14,ADO Den Haag,FC Utrecht,3,4,90,,injuryTime,,,,,,,,4,,
-eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,4,,goal,J. Brandt,False,,,,,,,0,1
-eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,8,,goal,L. Valente,True,,,,,,,1,1
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,21,,substitution,,True,,,T. van den Elshout,G. Zechiël,,,,
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,33,,card,Y. Bissouma,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,4,,goal,J. Brandt,False,,,,,,,0,1
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,45,,period,,,,,,,HT,,1,1
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,45,,injuryTime,,,,,,,,4,,
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,56,,substitution,,False,,,R. Bounida,S. Berghuis,,,,
@@ -2485,6 +2484,7 @@ eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,67,,penalty_missed,N. 
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,68,,substitution,,False,,,D. Janse,Y. Bissouma,,,,
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,68,,substitution,,False,,,M. Leonardo,T. Arokodare,,,,
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,74,,substitution,,False,,,O. Edvardsen,J. Brandt,,,,
+eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,8,,goal,L. Valente,True,,,,,,,1,1
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,80,,substitution,,True,,,T. Watanabe,J. López,,,,
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,80,,substitution,,True,,,S. v. Persie,N. Ferri,,,,
 eredivisie_2026_2027,2026-11-29,14,Feyenoord,AFC Ajax,1,1,85,,substitution,,True,,,R. Nelson,C. Vanhoutte,,,,

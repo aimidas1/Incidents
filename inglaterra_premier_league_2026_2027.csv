@@ -2348,7 +2348,6 @@ inglaterra_premier_league_2026_2027,2026-11-29,12,Arsenal,Manchester City,2,2,90
 inglaterra_premier_league_2026_2027,2026-11-29,12,Arsenal,Manchester City,2,2,90,6,card,M. Guéhi,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Arsenal,Manchester City,2,2,90,,card,J. Timber,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Arsenal,Manchester City,2,2,90,,injuryTime,,,,,,,,6,,
-inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,8,,goal,H. Barnes,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,25,,card,L. Miley,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,44,,substitution,,True,,,P. Struijk,L. Vušković,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,45,,period,,,,,,,HT,,0,1
@@ -2365,6 +2364,7 @@ inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcast
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,68,,card,Y. Wissa,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,71,,substitution,,False,,,J. Murphy,J. Willock,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,78,,substitution,,True,,,I. Osman,M. Wieffer,,,,
+inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,8,,goal,H. Barnes,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,84,,substitution,,False,,,A. Bamba,J. Ramsey,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,84,,substitution,,False,,,A. Dedić,T. Livramento,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Brighton & Hove Albion,Newcastle United,0,1,90,,period,,,,,,,FT,,0,1
@@ -2394,10 +2394,10 @@ inglaterra_premier_league_2026_2027,2026-11-29,12,Crystal Palace,Hull City,2,3,9
 inglaterra_premier_league_2026_2027,2026-11-29,12,Crystal Palace,Hull City,2,3,90,1,card,J. Egan,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Crystal Palace,Hull City,2,3,90,,goal,J. Larsen,True,,,,,,,1,3
 inglaterra_premier_league_2026_2027,2026-11-29,12,Crystal Palace,Hull City,2,3,90,,injuryTime,,,,,,,,5,,
-inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,5,,goal,D. Szoboszlai,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,25,,goal,J. Frimpong,True,,,,,,,1,1
 inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,45,,period,,,,,,,HT,,1,1
 inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,45,,injuryTime,,,,,,,,1,,
+inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,5,,goal,D. Szoboszlai,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,59,,substitution,,False,,,T. Nyoni,R. Ngumoha,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,70,,card,J. Grealish,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-11-29,12,Everton,Liverpool FC,1,1,73,,substitution,,True,,,H. Armstrong,H. Hackney,,,,

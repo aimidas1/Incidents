@@ -2617,7 +2617,6 @@ italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,,period,,,,,,,F
 italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,4,card,C. Ndour,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,3,card,J. Ekkelenkamp,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-11-29,13,Udinese,Fiorentina,1,0,90,,injuryTime,,,,,,,,5,,
-italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,8,,goal,A. Rabiot,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,12,,card,D. Maldini,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,37,,substitution,,True,,,A. Deiola,R. Kofler,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,45,,period,,,,,,,HT,,0,1
@@ -2629,18 +2628,18 @@ italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,59,,substitution,,T
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,72,,substitution,,False,,,A. Cisse,O. Hutchinson,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,74,,substitution,,True,,,M. Nzola,Zé Pedro,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,74,,substitution,,True,,,J. Fazzini,A. Romano,,,,
+italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,8,,goal,A. Rabiot,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,90,,period,,,,,,,FT,,0,1
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,90,1,substitution,,False,,,C. Comotto,C. Pulišić,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,90,1,substitution,,False,,,F. Terracciano,M. Gila,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,90,1,substitution,,False,,,P. Estupiñán,G. Ramos,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,90,1,card,N. Grandu,True,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Cagliari,AC Milan,0,1,90,,injuryTime,,,,,,,,3,,
-italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,5,,goal,E. Elmas,False,,,,,,,0,1
-italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,6,,goal,N. Krstović,False,,,,,,,0,2
-italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,8,,goal,M. Berisha,True,,,,,,,1,2
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,32,,substitution,,True,,,K. N’Dri,A. Fatah,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,45,,period,,,,,,,HT,,1,2
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,45,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,5,,goal,E. Elmas,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,6,,goal,N. Krstović,False,,,,,,,0,2
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,60,,substitution,,False,,,J. Rowe,C. De Ketelaere,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,60,,substitution,,False,,,S. Kolašinac,R. Bellanova,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,62,,substitution,,True,,,Y. Maleh,O. Ngom,,,,
@@ -2651,6 +2650,7 @@ italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,71,,card,D. Veiga,True
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,73,,varDecision,M. Pašalić,False,,,,,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,77,,card,K. Gaspar,True,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,78,,penalty_missed,F. Kessié,False,,miss,,,,,,
+italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,8,,goal,M. Berisha,True,,,,,,,1,2
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,82,,substitution,,False,,,G. Gaetano,N. Zalewski,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,88,,card,G. Gaetano,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-11-30,13,Lecce,Atalanta,1,2,90,,period,,,,,,,FT,,1,2

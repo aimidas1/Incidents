@@ -10551,3 +10551,54 @@ mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,2,substitution,,True,,,K.
 mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,,injuryTime,,,,,,,,8,,
 mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,92,,card,J. Pantemis,True,yellow,Other reason,,,,,,
 mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,999,,period,,,,,,,PEN,,3,5
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,6,,card,J. Harrison,True,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,14,,card,M. Polster,True,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,22,,goal,J. Harrison,True,,,,,,,1,0
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,33,,goal,D. Jean Jacques,False,,,,,,,1,1
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,45,,period,,,,,,,HT,,1,1
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,45,,injuryTime,,,,,,,,3,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,64,,substitution,,False,,,Q. Sullivan,I. Vassilev,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,64,,substitution,,True,,,A. Yusuf,M. Polster,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,68,,card,D. Jean Jacques,False,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,72,,card,B. Raines,True,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,82,,substitution,,True,,,D. Gazdag,D. Turgeman,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,82,,substitution,,False,,,J. Bueno,D. Jean Jacques,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,85,,card,B. Damiani,False,yellow,Persistent fouling,,,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,87,,card,N. Harriel,False,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,89,,goal,C. Gil,True,,,,,,,2,1
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,,period,,,,,,,FT,,2,1
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,2,substitution,,True,,,M. Fofana,J. Harrison,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,1,substitution,,False,,,A. Anello,B. Bender,,,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,,injuryTime,,,,,,,,4,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,3,,goal,P. Judd,True,,,,,,,1,0
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,25,,goal,L. Halter,False,,,,,,,1,1
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,45,,period,,,,,,,HT,,1,1
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,45,,injuryTime,,,,,,,,4,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,51,,goal,O. Bouda,True,,,,,,,2,1
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,59,,varDecision,L. Halter,False,,,,,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,62,,card,L. Halter,False,yellow,Argument,,,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,65,,substitution,,False,,,N. Markanich,D. McGuire,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,66,,substitution,,False,,,D. Holmes,F. Andrade,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,74,,substitution,,True,,,V. Costa,J. Ricketts,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,74,,substitution,,True,,,E. Löwen,T. Werner,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,76,,substitution,,False,,,A. Bouzat,H. Herrera,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,76,,substitution,,False,,,M. Saracchi,F. Negri,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,81,,card,A. Bouzat,False,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,82,,goal,P. Judd,True,,,,,,,3,1
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,84,,substitution,,True,,,B. Kikanović,J. Jasinski,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,84,,substitution,,True,,,D. Romney,P. Judd,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,89,,substitution,,False,,,L. Ennali,I. Aliyu,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,90,,period,,,,,,,FT,,3,1
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,90,,substitution,,True,,,N. Fernandez,N. Tsakiris,,,,
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,90,,injuryTime,,,,,,,,13,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,45,,period,,,,,,,HT,,0,0
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,57,,goal,A. Mățan,True,,,,,,,1,0
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,64,,card,S. Vásquez,False,yellow,Foul,,,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,65,,substitution,,False,,,J. Terry,L. Walta,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,66,,substitution,,False,,,A. Sieb,S. Vásquez,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,80,,substitution,,True,,,D. Downs,R. Navarro,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,81,,substitution,,False,,,T. Tillman,M. Choinière,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,85,,substitution,,False,,,T. Mihalic,Igor Jesus,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,88,,substitution,,True,,,J. Sang-bin,S. Becher,,,,
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,90,,period,,,,,,,FT,,1,0
+mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,90,,injuryTime,,,,,,,,6,,

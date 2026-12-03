@@ -7780,3 +7780,194 @@ brasileirao_serie_a_2026,2026-11-29,37,Vitória,Santos,2,3,87,,substitution,,Fal
 brasileirao_serie_a_2026,2026-11-29,37,Vitória,Santos,2,3,90,,period,,,,,,,FT,,2,3
 brasileirao_serie_a_2026,2026-11-29,37,Vitória,Santos,2,3,90,4,goal,Renê,True,,,,,,,2,3
 brasileirao_serie_a_2026,2026-11-29,37,Vitória,Santos,2,3,90,,injuryTime,,,,,,,,6,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,19,,card,Lucca,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,22,,goal,K. C. Vargas,True,,,,,,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,26,,card,Jádson,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,36,,goal,G. Benavídez,False,,,,,,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,39,,card,Ferreira,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,45,,period,,,,,,,HT,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,45,,injuryTime,,,,,,,,3,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,46,,substitution,,True,,,J. Rivaldo,Leozinho,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,49,,card,Djhordney,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,57,,varDecision,Djhordney,False,,,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,58,,card,D. Júnior,False,red,Argument,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,62,,substitution,,True,,,Dudu,J. Cruz,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,62,,substitution,,True,,,Bruno Zapelli,Jádson,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,69,,substitution,,False,,,I. Felisberto,P. Lima,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,74,,substitution,,False,,,M. Antônio,Lucca,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,74,,substitution,,False,,,Victor Sá,G. Santana,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,78,,substitution,,False,,,Tetê,R. Francisco,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,78,,substitution,,False,,,P. Ferreira,Ferreira,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,79,,substitution,,True,,,Gilberto,G. Benavídez,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,86,,substitution,,True,,,R. P. Nepomuceno,J. F. Aguirre,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,89,,card,Victor Sá,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,90,,period,,,,,,,FT,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,90,4,card,Gilberto,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,90,,injuryTime,,,,,,,,6,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,2,,goal,M. Sanabria,True,,,,,,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,19,,card,C. Alexandre,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,34,,goal,R. Lodi,False,,,,,,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,44,,card,Fred,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,45,,period,,,,,,,HT,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,45,,injuryTime,,,,,,,,4,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,46,,substitution,,False,,,V. Hugo,I. Gomes,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,46,,substitution,,False,,,K. P. Resende,R. Lodi,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,46,,substitution,,True,,,Erick,C. Alexandre,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,46,,substitution,,False,,,Bernard,T. Pérez,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,59,,substitution,,True,,,M. Araújo,R. Nestor,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,66,,substitution,,True,,,E. Pulga,C. Olivera,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,67,,substitution,,True,,,E. Ribeiro,M. Sanabria,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,68,,card,A. Franco,False,yellow,Argument,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,73,,card,Ruan,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,74,,goal,Kanu,True,,,,,,,2,1
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,76,,substitution,,False,,,Alexsander,Natanael,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,78,,substitution,,False,,,C. C. Soares,T. Borbas,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,80,,substitution,,True,,,D. Martins,J. Lucas,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,90,,period,,,,,,,FT,,2,1
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,90,,injuryTime,,,,,,,,4,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,90,,varDecision,C. C. Soares,False,,,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,21,,card,F. Morais,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,24,,goal,Alerrandro,False,,,,,,,0,1
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,42,,card,Vitinho,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,45,,period,,,,,,,HT,,0,1
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,45,,injuryTime,,,,,,,,5,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,46,,substitution,,True,,,G. Rojas,M. Viña,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,55,,substitution,,True,,,B. Rodrigues,F. Morais,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,57,,substitution,,False,,,P. Paula,Alerrandro,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,60,,goal,G. Rojas,True,,,,,,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,66,,substitution,,False,,,J. Carbonero,T. Maia,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,68,,goal,K. Jorge,True,,,,,,,2,1
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,70,,substitution,,True,,,Fagner,K. Moraes,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,70,,substitution,,True,,,L. Silva,Zé Lucas,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,76,,substitution,,False,,,J. V. Francisco,B. Aguirre,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,76,,substitution,,False,,,J. P. B. d. O. Lo,Ronaldo,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,77,,goal,J. Carbonero,False,,,,,,,2,2
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,80,,substitution,,True,,,Wesley,M. Pereira,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,90,,period,,,,,,,FT,,3,2
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,90,2,goal,Wesley,True,,,,,,,3,2
+brasileirao_serie_a_2026,2026-12-03,38,Cruzeiro,Internacional,3,2,90,,injuryTime,,,,,,,,5,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,45,,period,,,,,,,HT,,0,0
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,45,,injuryTime,,,,,,,,1,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,53,,card,Y. Felipe,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,58,,substitution,,True,,,E. Pulgar,E. Araujo,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,59,,substitution,,True,,,J. Carrascal,B. Henrique,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,71,,substitution,,True,,,N. De la Cruz,Jorginho,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,71,,substitution,,True,,,D. Alves,A. Rossi,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,78,,substitution,,False,,,M. Carvalho,D. Antunes,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,78,,substitution,,False,,,R. Tadeu,B. Tubarão,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,81,,substitution,,True,,,J. Freitas,G. de Arrascaeta,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,88,,substitution,,False,,,R. Endrio,T. E. S. d. Oliveira,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,88,,substitution,,False,,,Mancha,Max,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,90,,period,,,,,,,FT,,0,0
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,90,3,substitution,,False,,,Rosivan,Y. Felipe,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Flamengo,Chapecoense,0,0,90,,injuryTime,,,,,,,,3,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,32,,card,Eduardo,False,yellow,Persistent fouling,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,39,,substitution,,False,,,J. Aldo,N. Moura,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,45,,period,,,,,,,HT,,0,0
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,45,,card,E. Noriega,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,45,,injuryTime,,,,,,,,3,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,46,,substitution,,True,,,J. Enamorado,C. Pavón,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,46,,substitution,,True,,,F. Krovinović,E. Noriega,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,46,,substitution,,True,,,Diego Caito,J. Pedro,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,57,,substitution,,False,,,E. Carioca,Alesson,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,57,,substitution,,False,,,B. Santos,Z. Roberto,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,66,,substitution,,True,,,G. Martins,W. Kannemann,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,66,,substitution,,True,,,M. Braithwaite,D. Barbosa,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,68,,goal,G. Martins,True,,,,,,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,90,,period,,,,,,,FT,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Grêmio,Mirassol,1,0,90,,injuryTime,,,,,,,,4,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,34,,card,N. Fonseca,False,yellow,Argument,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,45,,period,,,,,,,HT,,0,0
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,45,,injuryTime,,,,,,,,1,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,46,,substitution,,False,,,J. Lavega,V. Paulista,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,74,,substitution,,False,,,P. Roberto,P. Rocha,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,83,,goal,B. Lopes,False,,,,,,,0,1
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,84,,substitution,,False,,,V. G. Tissi,B. Lopes,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,84,,substitution,,False,,,R. Gelado,F. Jonatan,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,85,,substitution,,True,,,Coutinho,Mauricio,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,85,,substitution,,True,,,M. C. Bilong,V. Roque,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,85,,substitution,,True,,,F. R. Pereira,Larson,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,85,,substitution,,True,,,Heittor,E. Belé,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,89,,card,B. Fuchs,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,90,,period,,,,,,,FT,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,90,5,goal,A. Pereira,True,,,,,,,1,1
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,90,1,substitution,,False,,,Maicon,N. Fonseca,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,90,,substitution,,True,,,V. Gabriel,F. Anderson,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Palmeiras,Coritiba,1,1,90,,injuryTime,,,,,,,,4,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,45,,period,,,,,,,HT,,0,0
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,45,,injuryTime,,,,,,,,1,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,57,,goal,J. Capixaba,True,,,,,,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,62,,substitution,,True,,,H. Mosquera,Fernando,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,62,,substitution,,True,,,I. Pitta,E. Sasha,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,64,,substitution,,False,,,Hércules,Nonato,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,67,,goal,L. Barbosa,True,,,,,,,2,0
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,72,,substitution,,False,,,Otávio,Martinelli,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,72,,substitution,,False,,,K. Serna,Y. Soteldo,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,75,,substitution,,False,,,I. Rabello,Ignácio,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,75,,substitution,,False,,,W. Natã,Ganso,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,77,,substitution,,True,,,Rodriguinho,Wallace,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,77,,substitution,,True,,,J. Herrera,L. Barbosa,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,82,,substitution,,True,,,A. Sant Anna,R. Augusto,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,90,,period,,,,,,,FT,,2,1
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,90,7,card,G. Arana,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,90,5,goal,Hércules,False,,,,,,,2,1
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,90,1,card,G. Marques,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Red Bull Bragantino,Fluminense,2,1,90,,injuryTime,,,,,,,,8,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,45,,period,,,,,,,HT,,0,0
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,45,,injuryTime,,,,,,,,1,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,59,,substitution,,True,,,G. Taliari,G. Poveda,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,60,,substitution,,True,,,Mayk,Z. Ivaldo,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,65,,substitution,,False,,,A. Luiz,Raniele,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,68,,goal,M. Bidu,False,,,,,,,0,1
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,70,,substitution,,False,,,Vitinho,Hugo,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,73,,goal,Y. Alberto,False,,,,,,,0,2
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,75,,card,L. Picco,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,78,,card,Zé Ricardo,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,85,,substitution,,True,,,Y. Pikachu,D. Braga,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,85,,substitution,,False,,,M. Pereira,B. Bidon,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,85,,substitution,,True,,,V. Bueno,Jajá,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,86,,substitution,,False,,,G. Negão,Y. Alberto,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,90,,period,,,,,,,FT,,0,3
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,90,1,goal,Kaio César,False,,,,,,,0,3
+brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,90,,injuryTime,,,,,,,,4,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,4,,goal,Everton,True,,,,,,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,17,,goal,Everton,True,,,,,,,2,0
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,27,,goal,Everton,True,,,,,,,3,0
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,30,,card,T. Soares,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,45,,period,,,,,,,HT,,3,0
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,45,,injuryTime,,,,,,,,3,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,46,,substitution,,False,,,A. Chaves,Huguinho,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,46,,substitution,,False,,,A. Cabral,T. Soares,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,46,,substitution,,False,,,H. Ziyech,Á. Montoro,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,49,,card,A. Chaves,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,55,,card,A. Cabral,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,60,,substitution,,True,,,Á. Barreal,G. Bontempo,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,60,,substitution,,False,,,Paulinho,A. Telles,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,61,,substitution,,True,,,P. Coutinho,Everton,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,66,,substitution,,True,,,C. Oliva,Arthur,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,73,,substitution,,True,,,B. Rollheiser,Neymar,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,73,,substitution,,True,,,Davizinho,Rodinei,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,76,,substitution,,False,,,M. Martins,J. Santos,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,90,,period,,,,,,,FT,,4,0
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,90,1,goal,B. Rollheiser,True,,,,,,,4,0
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,90,,injuryTime,,,,,,,,2,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,9,,goal,A. Lescano,True,,,,,,,1,0
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,27,,card,S. Sosa,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,33,,card,E. Brítez,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,43,,goal,T. Mendes,True,,,,,,,2,0
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,45,,period,,,,,,,HT,,2,0
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,45,,injuryTime,,,,,,,,3,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,46,,substitution,,False,,,R. Kayzer,Matheuzinho,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,46,,substitution,,False,,,Caique,D. Tarzia,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,46,,substitution,,True,,,L. Augusto,M. Hinestroza,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,46,,substitution,,False,,,L. Cândido,E. Brítez,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,53,,goal,S. Sosa,True,,,,,,,3,0
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,59,,substitution,,False,,,Ismael,Erick,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,64,,substitution,,True,,,A. Saldivia,S. Sosa,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,65,,substitution,,True,,,A. Fernandes,Brenner,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,72,,substitution,,True,,,M. Carvalho,T. Mendes,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,72,,substitution,,True,,,P. Henrique,P. Rodríguez,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,81,,substitution,,False,,,Gean,Mateusinho,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,82,,card,G. Pereira,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,90,,period,,,,,,,FT,,3,0
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,90,,injuryTime,,,,,,,,3,,

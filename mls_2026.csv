@@ -10551,12 +10551,12 @@ mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,2,substitution,,True,,,K.
 mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,90,,injuryTime,,,,,,,,8,,
 mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,92,,card,J. Pantemis,True,yellow,Other reason,,,,,,
 mls_2026,2026-11-29,,Portland Timbers,FC Dallas,2,2,999,,period,,,,,,,PEN,,3,5
-mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,6,,card,J. Harrison,True,yellow,Foul,,,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,14,,card,M. Polster,True,yellow,Foul,,,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,22,,goal,J. Harrison,True,,,,,,,1,0
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,33,,goal,D. Jean Jacques,False,,,,,,,1,1
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,45,,period,,,,,,,HT,,1,1
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,45,,injuryTime,,,,,,,,3,,
+mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,6,,card,J. Harrison,True,yellow,Foul,,,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,64,,substitution,,False,,,Q. Sullivan,I. Vassilev,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,64,,substitution,,True,,,A. Yusuf,M. Polster,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,68,,card,D. Jean Jacques,False,yellow,Foul,,,,,,
@@ -10570,8 +10570,8 @@ mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,,period,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,2,substitution,,True,,,M. Fofana,J. Harrison,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,1,substitution,,False,,,A. Anello,B. Bender,,,,
 mls_2026,2026-12-03,,New England Revolution,Philadelphia Union,2,1,90,,injuryTime,,,,,,,,4,,
-mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,3,,goal,P. Judd,True,,,,,,,1,0
 mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,25,,goal,L. Halter,False,,,,,,,1,1
+mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,3,,goal,P. Judd,True,,,,,,,1,0
 mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,45,,period,,,,,,,HT,,1,1
 mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,45,,injuryTime,,,,,,,,4,,
 mls_2026,2026-12-03,,San Jose Earthquakes,Houston Dynamo,3,1,51,,goal,O. Bouda,True,,,,,,,2,1

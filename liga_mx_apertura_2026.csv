@@ -3423,7 +3423,6 @@ liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,77,,goal,G. Fernán
 liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,84,,goal,G. Piovi,True,,,,,,,2,2
 liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,86,,substitution,,False,,,B. Colula,D. Cambindo,,,,
 liga_mx_apertura_2026,2026-11-30,27,Cruz Azul,Club León,2,2,90,,period,,,,,,,FT,,2,2
-liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,9,,goal,Paulinho,True,,,,,,,1,0
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,27,,card,A. Palavecino,False,yellow,Foul,,,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,36,,card,S. Simón,True,yellow,Foul,,,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,43,,card,J. Márquez,False,yellow,Foul,,,,,,
@@ -3442,9 +3441,27 @@ liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,77,,substitution,,Fa
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,79,,card,B. García,True,yellow,Foul,,,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,83,,substitution,,True,,,F. Arce Jr.,É. Gutiérrez,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,83,,substitution,,True,,,P. Pérez,Paulinho,,,,
+liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,9,,goal,Paulinho,True,,,,,,,1,0
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,90,,period,,,,,,,FT,,2,1
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,90,4,substitution,,True,,,A. Briseño,S. Simón,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,90,3,card,J. Gallardo,True,yellow,Foul,,,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,90,1,goal,N. Ibáñez,False,,,,,,,2,1
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,90,,card,F. Romero,True,yellow,Foul,,,,,,
 liga_mx_apertura_2026,2026-12-03,28,CD Toluca,Cruz Azul,2,1,90,,injuryTime,,,,,,,,4,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,8,,card,L. Ocampos,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,32,,card,R. Alvarado,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,45,,period,,,,,,,HT,,0,0
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,61,,substitution,,True,,,Uroš Đurđević,R. de la Rosa,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,63,,substitution,,False,,,R. Ledezma,R. Alvarado,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,63,,substitution,,False,,,J. Hernández,Á. Sepúlveda,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,63,,substitution,,False,,,B. Gutiérrez,S. Sandoval,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,67,,card,C. Garza,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,71,,substitution,,True,,,A. D. Nigris,C. Garza,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,71,,substitution,,True,,,R. Chávez,Ó. Torres,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,71,,substitution,,True,,,I. Fimbres,J. Corona,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,73,,card,O. Govea,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,83,,substitution,,False,,,L. G. Rey,L. Romo,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,83,,substitution,,False,,,M. Gómez,J. Castillo,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,90,,period,,,,,,,FT,,0,0
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,90,5,card,Uroš Đurđević,True,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,90,,injuryTime,,,,,,,,4,,

@@ -7804,8 +7804,8 @@ brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,89,,card,Victor 
 brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,90,,period,,,,,,,FT,,1,1
 brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,90,4,card,Gilberto,True,yellow,Foul,,,,,,
 brasileirao_serie_a_2026,2026-12-03,38,Athletico,São Paulo,1,1,90,,injuryTime,,,,,,,,6,,
-brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,2,,goal,M. Sanabria,True,,,,,,,1,0
 brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,19,,card,C. Alexandre,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,2,,goal,M. Sanabria,True,,,,,,,1,0
 brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,34,,goal,R. Lodi,False,,,,,,,1,1
 brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,44,,card,Fred,False,yellow,Foul,,,,,,
 brasileirao_serie_a_2026,2026-12-03,38,Bahia,Atlético Mineiro,2,1,45,,period,,,,,,,HT,,1,1
@@ -7930,10 +7930,10 @@ brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,86,,substitution,,Fa
 brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,90,,period,,,,,,,FT,,0,3
 brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,90,1,goal,Kaio César,False,,,,,,,0,3
 brasileirao_serie_a_2026,2026-12-03,38,Remo,Corinthians,0,3,90,,injuryTime,,,,,,,,4,,
-brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,4,,goal,Everton,True,,,,,,,1,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,17,,goal,Everton,True,,,,,,,2,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,27,,goal,Everton,True,,,,,,,3,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,30,,card,T. Soares,False,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,4,,goal,Everton,True,,,,,,,1,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,45,,period,,,,,,,HT,,3,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,45,,injuryTime,,,,,,,,3,,
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,46,,substitution,,False,,,A. Chaves,Huguinho,,,,
@@ -7951,7 +7951,6 @@ brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,76,,substitution,,Fal
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,90,,period,,,,,,,FT,,4,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,90,1,goal,B. Rollheiser,True,,,,,,,4,0
 brasileirao_serie_a_2026,2026-12-03,38,Santos,Botafogo,4,0,90,,injuryTime,,,,,,,,2,,
-brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,9,,goal,A. Lescano,True,,,,,,,1,0
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,27,,card,S. Sosa,True,yellow,Foul,,,,,,
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,33,,card,E. Brítez,False,yellow,Foul,,,,,,
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,43,,goal,T. Mendes,True,,,,,,,2,0
@@ -7969,5 +7968,6 @@ brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,72,,substituti
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,72,,substitution,,True,,,P. Henrique,P. Rodríguez,,,,
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,81,,substitution,,False,,,Gean,Mateusinho,,,,
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,82,,card,G. Pereira,True,yellow,Foul,,,,,,
+brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,9,,goal,A. Lescano,True,,,,,,,1,0
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,90,,period,,,,,,,FT,,3,0
 brasileirao_serie_a_2026,2026-12-03,38,Vasco da Gama,Vitória,3,0,90,,injuryTime,,,,,,,,3,,

@@ -2218,3 +2218,22 @@ france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,12,goal,E. 
 france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,8,varDecision,A. Rouault,False,,,,,,,,
 france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,5,goal,E. Lepaul,False,,,,,,,3,1
 france_ligue_1_2026_2027,2026-11-29,12,Toulouse,Stade Rennais,3,2,90,,injuryTime,,,,,,,,8,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,15,,goal,M. McKenzie,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,30,,goal,F. Torres,False,,,,,,,0,2
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,45,,period,,,,,,,HT,,0,2
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,45,2,card,N. Sigur,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,45,,injuryTime,,,,,,,,2,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,56,,card,S. Mayulu,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,59,,substitution,,False,,,M. Akliouche,O. Dembélé,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,64,,card,S. Mayulu,False,yellowRed,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,70,,card,I. Diallo,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,73,,substitution,,False,,,L. Beraldo,Vitinha,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,73,,substitution,,False,,,L. Hernández,N. Mendes,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,78,,substitution,,True,,,I. Azizi,S. Oppong,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,78,,substitution,,True,,,A. Dønnum,I. Diallo,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,78,,substitution,,True,,,S. Hidalgo,J. Russell Rowe,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,81,,substitution,,False,,,W. Pacho,Marquinhos,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,81,,substitution,,False,,,D. Fernández,F. Torres,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,90,,period,,,,,,,FT,,0,2
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,90,,card,L. Beraldo,False,yellow,Time wasting,,,,,,
+france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,90,,injuryTime,,,,,,,,4,,

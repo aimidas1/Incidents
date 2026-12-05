@@ -2545,3 +2545,18 @@ eredivisie_2026_2027,2026-11-29,14,PEC Zwolle,AZ Alkmaar,1,1,81,,substitution,,T
 eredivisie_2026_2027,2026-11-29,14,PEC Zwolle,AZ Alkmaar,1,1,81,,goal,J. Clasie,False,,,,,,,1,1
 eredivisie_2026_2027,2026-11-29,14,PEC Zwolle,AZ Alkmaar,1,1,90,,period,,,,,,,FT,,1,1
 eredivisie_2026_2027,2026-11-29,14,PEC Zwolle,AZ Alkmaar,1,1,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,19,,card,I. Ahmed,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,33,,goal,B. Darri Willumsson,False,,,,,,,0,1
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,38,,card,W. Prins,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,45,,period,,,,,,,HT,,0,1
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,46,,substitution,,False,,,J. Ondrejka,D. v. d. Werff,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,59,,substitution,,False,,,T. Mercera,W. Prins,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,73,,substitution,,True,,,R. Mendes,N. Þórisson,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,76,,goal,R. Mendes,True,,,,,,,1,1
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,79,,substitution,,False,,,M. Rente,T. Land,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,86,,card,T. v. Bergen,False,yellow,Argument,,,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,89,,substitution,,True,,,P. Aning,M. Peersman,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,90,,period,,,,,,,FT,,1,1
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,90,4,card,A. Martha,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-04,15,SC Telstar,FC Groningen,1,1,90,,injuryTime,,,,,,,,4,,

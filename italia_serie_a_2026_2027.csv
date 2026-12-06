@@ -2678,3 +2678,62 @@ italia_serie_a_2026_2027,2026-12-04,14,Bologna,AS Roma,1,0,90,,period,,,,,,,FT,,
 italia_serie_a_2026_2027,2026-12-04,14,Bologna,AS Roma,1,0,90,4,card,M. Soulé,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-04,14,Bologna,AS Roma,1,0,90,,card,D. Malen,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-04,14,Bologna,AS Roma,1,0,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,2,,goal,F. Ghedjemis,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,9,,goal,M. Thuram,False,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,23,,goal,A. Oyono,True,,,,,,,2,1
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,30,,goal,T. Bobček,True,,,,,,,3,1
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,34,,card,I. Monterisi,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,45,,period,,,,,,,HT,,4,1
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,45,2,goal,A. Zerbin,True,,,,,,,4,1
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,56,,substitution,,False,,,C. Jones,P. Zieliński,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,56,,substitution,,False,,,F. P. Esposito,F. Dimarco,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,69,,substitution,,True,,,G. Calvani,I. Monterisi,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,69,,substitution,,True,,,A. Raimondo,T. Bobček,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,73,,goal,F. P. Esposito,False,,,,,,,4,2
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,76,,substitution,,False,,,A. Diouf,N. Barella,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,76,,substitution,,False,,,A. Bonny,M. Thuram,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,78,,substitution,,True,,,L. Hasa,R. Schmid,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,78,,substitution,,True,,,A. Terzić,G. Bracaglia,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,79,,card,P. Masini,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,83,,substitution,,False,,,L. Henrique,L. Martínez,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,83,,card,P. Sučić,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,89,,substitution,,True,,,M. Cichella,P. Masini,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,90,,period,,,,,,,FT,,4,4
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,90,1,goal,F. P. Esposito,False,,,,,,,4,4
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,90,,goal,L. Henrique,False,,,,,,,4,3
+italia_serie_a_2026_2027,2026-12-05,14,Frosinone,Inter,4,4,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,29,,goal,G. Varela,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,46,,substitution,,True,,,I. Touré,S. Birindelli,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,56,,goal,R. Mangas,True,,,,,,,2,0
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,57,,substitution,,False,,,M. Baturina,M. Perrone,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,58,,substitution,,False,,,A. Diao,M. Caqueret,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,65,,card,E. Kouadio,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,70,,substitution,,False,,,J. Addai,S. Ricci,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,70,,substitution,,False,,,Kaiki,Á. Valle,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,74,,substitution,,True,,,A. Carboni,J. Robinson,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,76,,substitution,,True,,,M. Foe Ondoa,D. Mota,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,76,,substitution,,True,,,S. Goglichidze,E. Kouadio,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,90,,period,,,,,,,FT,,2,0
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,90,1,substitution,,True,,,P. Cutrone,G. Varela,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,90,,substitution,,False,,,I. Smolčić,Y. Couto,,,,
+italia_serie_a_2026_2027,2026-12-05,14,Monza,Como,2,0,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,8,,card,K. Gaspar,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,9,,penalty_missed,S. McTominay,True,,saved,,,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,10,,goal,W. Geubbels,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,28,,substitution,,False,,,S. Fofana,M. Berisha,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,45,,period,,,,,,,HT,,0,1
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,46,,substitution,,True,,,M. Politano,C. Favasuli,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,46,,substitution,,False,,,C. Ndaba,A. Gallo,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,61,,substitution,,True,,,D. Neres,N. Lang,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,61,,substitution,,True,,,L. Lucca,F. Anguissa,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,72,,substitution,,False,,,J. Monteiro,W. Geubbels,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,72,,substitution,,True,,,Giovane,M. Olivera,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,78,,substitution,,True,,,L. Marianucci,B. Gilmour,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,85,,substitution,,False,,,G. Jean,A. Dembélé,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,85,,substitution,,False,,,N. Štulić,K. N’Dri,,,,
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,90,,period,,,,,,,FT,,0,1
+italia_serie_a_2026_2027,2026-12-05,14,SSC Napoli,Lecce,0,1,90,,injuryTime,,,,,,,,4,,

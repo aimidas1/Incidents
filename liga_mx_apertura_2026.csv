@@ -3465,3 +3465,24 @@ liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,83,,substitu
 liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,90,,period,,,,,,,FT,,0,0
 liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,90,5,card,Uroš Đurđević,True,yellow,Argument,,,,,,
 liga_mx_apertura_2026,2026-12-04,28,CF Monterrey,CD Guadalajara,0,0,90,,injuryTime,,,,,,,,4,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,35,,card,G. Fernández,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,38,,card,V. Guzmán,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,45,,period,,,,,,,HT,,0,0
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,45,,injuryTime,,,,,,,,2,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,56,,goal,G. Fernández,True,,,,,,,1,0
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,57,,substitution,,False,,,É. Gutiérrez,V. Guzmán,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,57,,substitution,,False,,,A. Y. C. González,J. Díaz,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,59,,substitution,,True,,,O. Campos,N. Ibáñez,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,68,,goal,J. Paradela,True,,,,,,,2,0
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,71,,card,W. Ditta,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,72,,substitution,,True,,,J. Orozco,C. Rotondi,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,72,,substitution,,True,,,A. Palavecino,G. Piovi,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,72,,substitution,,False,,,B. García,D. Barbosa,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,73,,substitution,,False,,,P. Pérez,J. R. Angulo,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,77,,substitution,,False,,,O. Virgen,F. Romero,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,77,,substitution,,True,,,J. Márquez,J. Paradela,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,77,,substitution,,True,,,O. Ebere,G. Fernández,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,83,,card,E. Lira,True,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,90,,period,,,,,,,FT,,2,0
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,90,1,card,Bruno Méndez,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,90,,injuryTime,,,,,,,,4,,

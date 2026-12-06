@@ -10602,3 +10602,24 @@ mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,85,,substitution,,False,,,
 mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,88,,substitution,,True,,,J. Sang-bin,S. Becher,,,,
 mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,90,,period,,,,,,,FT,,1,0
 mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,90,,injuryTime,,,,,,,,6,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,8,,goal,J. Harrison,True,,,,,,,1,0
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,26,,card,I. Feingold,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,40,,goal,G. Tapia,False,,,,,,,1,1
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,45,,period,,,,,,,HT,,1,1
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,45,,injuryTime,,,,,,,,4,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,61,,card,J. Wynder,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,62,,substitution,,True,,,M. Polster,I. Feingold,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,64,,card,J. Harrison,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,65,,card,T. Habroune,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,74,,substitution,,False,,,A. Gomes,D. Chambost,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,74,,substitution,,True,,,M. Fofana,J. Wynder,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,74,,substitution,,True,,,D. Gazdag,J. Harrison,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,76,,card,D. Gazdag,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,83,,varDecision,C. Gil,True,,,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,89,,goal,C. Gil,True,,,,,,,2,1
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,,period,,,,,,,FT,,2,1
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,7,substitution,,False,,,J. Thiaré,M. Amundsen,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,6,card,B. Raines,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,3,substitution,,False,,,A. Herrera,S. Moreira,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,,substitution,,True,,,J. Yueill,D. Turgeman,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,,injuryTime,,,,,,,,5,,

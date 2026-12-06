@@ -3306,13 +3306,13 @@ japao_j1_league_2026_2027,2026-11-29,17,Yokohama F. Marinos,FC Tokyo,1,1,90,,per
 japao_j1_league_2026_2027,2026-11-29,17,Yokohama F. Marinos,FC Tokyo,1,1,90,7,card,T. Suzuki,True,yellow,Foul,,,,,,
 japao_j1_league_2026_2027,2026-11-29,17,Yokohama F. Marinos,FC Tokyo,1,1,90,3,substitution,,True,,,Tevis,K. Tanimura,,,,
 japao_j1_league_2026_2027,2026-11-29,17,Yokohama F. Marinos,FC Tokyo,1,1,90,,injuryTime,,,,,,,,7,,
-japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,6,,card,H. Inamura,True,yellow,Foul,,,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,25,,card,H. Taniguchi,False,yellow,Foul,,,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,36,,card,A. Scholz,True,yellow,Foul,,,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,45,,period,,,,,,,HT,,1,0
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,45,,goal,M. Nagakura,True,,,,,,,1,0
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,45,,injuryTime,,,,,,,,1,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,46,,substitution,,True,,,S. Nagano,K. Tokiwa,,,,
+japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,6,,card,H. Inamura,True,yellow,Foul,,,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,62,,card,S. Hasebe,False,yellow,Argument,,,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,70,,substitution,,True,,,S. Homma,K. Tawaratsumida,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,70,,substitution,,True,,,D. Gómez,M. Ryan,,,,
@@ -3324,3 +3324,97 @@ japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,85,,subst
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,90,,period,,,,,,,FT,,1,0
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,90,3,substitution,,True,,,F. Yamada,S. Homma,,,,
 japao_j1_league_2026_2027,2026-12-04,18,FC Tokyo,Kawasaki Frontale,1,0,90,,injuryTime,,,,,,,,3,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,27,,card,J. Okumura,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,45,,period,,,,,,,HT,,0,0
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,45,2,substitution,,False,,,M. Fofana,K. Itakura,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,45,,injuryTime,,,,,,,,1,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,46,,substitution,,False,,,K. Taniguchi,M. Nishihara,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,46,,substitution,,False,,,A. Watanabe,R. Nemoto,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,51,,goal,K. Tada,False,,,,,,,0,1
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,55,,card,T. Mase,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,57,,card,A. Ohata,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,61,,substitution,,True,,,Y. Yokoyama,R. Sakata,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,73,,substitution,,True,,,K. Noborizato,A. Ohata,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,73,,substitution,,False,,,K. Uchino,J. Okumura,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,74,,substitution,,True,,,J. Hernández,S. Tanaka,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,80,,substitution,,False,,,K. Okamoto,T. Mase,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,86,,goal,J. Hernández,True,,,,,,,1,1
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,87,,card,S. Uejo,True,yellow,Argument,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,90,,period,,,,,,,FT,,1,1
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,90,5,substitution,,True,,,T. Shiojiri,T. Andrade,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Cerezo Osaka,Mito Hollyhock,1,1,90,,injuryTime,,,,,,,,5,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,23,,card,K. Chida,False,yellow,Handball,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,33,,card,K. Misao,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,42,,goal,K. Tsukui,False,,,,,,,0,1
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,45,,period,,,,,,,HT,,1,1
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,45,,goal,M. Hidaka,True,,,,,,,1,1
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,45,,injuryTime,,,,,,,,1,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,50,,goal,T. Tsukui,True,,,,,,,2,1
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,60,,substitution,,False,,,A. Čavrić,Élber,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,60,,substitution,,False,,,G. Shibasaki,K. Misao,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,72,,substitution,,False,,,Y. Matheus,Y. Matsumura,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,72,,substitution,,False,,,H. Hayashi,M. Bueno,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,76,,substitution,,True,,,T. Taguchi,T. Yasui,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,76,,substitution,,True,,,N. Sugiyama,K. Yamura,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,76,,substitution,,True,,,D. Ishikawa,M. Himeno,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,82,,substitution,,True,,,L. Rocha,Erison,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,82,,substitution,,True,,,Z. Issaka,T. Tsukui,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,86,,substitution,,False,,,M. Haruto,K. Tsukui,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,89,,card,Y. Kobayashi,True,yellow,Argument,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,90,,period,,,,,,,FT,,3,2
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,90,5,goal,L. Rocha,True,,,,,,,3,2
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,90,3,goal,M. Haruto,False,,,,,,,2,2
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,90,,card,B. Nduka,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,JEF United Chiba,Kashima Antlers,3,2,90,,injuryTime,,,,,,,,6,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,36,,card,K. Morita,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,45,,period,,,,,,,HT,,0,0
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,45,,injuryTime,,,,,,,,1,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,50,,goal,Y. Suzuki,True,,,,,,,1,0
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,58,,card,J. Pedro,False,yellow,Argument,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,61,,substitution,,False,,,S. Nagasawa,R. Nakano,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,61,,substitution,,False,,,M. Okugawa,T. Kato,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,66,,substitution,,True,,,I. Someno,K. Ichimi,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,74,,substitution,,True,,,K. Saito,R. Hirakawa,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,74,,substitution,,True,,,G. Yamada,R. Shirai,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,74,,substitution,,True,,,K. Suzuki,Y. Uchida,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,77,,card,H. Morooka,False,yellow,,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,79,,substitution,,False,,,S. Fukuoka,H. Morooka,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,79,,substitution,,False,,,R. Yamanaka,K. Sato,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,84,,card,H. A. Tawiah,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,88,,substitution,,False,,,S. Yoon,H. A. Tawiah,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,90,,period,,,,,,,FT,,1,0
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,90,1,card,Rafael Elias,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Tokyo Verdy,Kyoto Sanga FC,1,0,90,,injuryTime,,,,,,,,5,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,24,,card,T. Koyamatsu,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,45,,period,,,,,,,HT,,0,0
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,45,,injuryTime,,,,,,,,2,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,46,,substitution,,False,,,Y. Yamagishi,K. Nagai,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,56,,substitution,,True,,,T. Kaneko,R. Hidano,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,59,,substitution,,False,,,T. Uchida,T. Morishima,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,59,,substitution,,False,,,Y. Nogami,Mateus,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,73,,card,T. Kaneko,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,73,,substitution,,True,,,H. Komori,A. Onaiwu,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,79,,substitution,,True,,,H. Minamino,R. Watanabe,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,79,,substitution,,True,,,T. Seko,H. Ueki,,,,
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,90,,period,,,,,,,FT,,0,0
+japao_j1_league_2026_2027,2026-12-05,18,Urawa Red Diamonds,Nagoya Grampus,0,0,90,,injuryTime,,,,,,,,5,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,6,,card,H. Nabeshima,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,45,,period,,,,,,,HT,,0,0
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,45,,injuryTime,,,,,,,,2,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,46,,substitution,,False,,,S. Park,J. R. Sumiyoshi,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,48,,goal,M. Jesus,True,,,,,,,1,0
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,57,,goal,T. Santana,True,,,,,,,2,0
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,58,,substitution,,False,,,Capixaba,T. Fujii,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,58,,substitution,,False,,,K. Matsuzaki,Y. Shimamoto,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,62,,substitution,,True,,,I. Yuto,Y. Shunya,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,62,,substitution,,True,,,A. Ikki,Y. Egawa,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,69,,substitution,,False,,,R. Germain,K. Kitagawa,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,69,,substitution,,True,,,O. Hijiri,N. Campbell,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,69,,substitution,,True,,,Y. Ryogo,S. Takashi,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,78,,varDecision,R. Germain,False,,,,,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,80,,goal,R. Germain,False,,,,,,,2,1
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,81,,substitution,,True,,,Y. Hotaru,K. Doi,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,87,,substitution,,False,,,D. J. Won,Y. Honda,,,,
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,90,,period,,,,,,,FT,,2,2
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,90,5,goal,R. Germain,False,,,,,,,2,2
+japao_j1_league_2026_2027,2026-12-05,18,V-Varen Nagasaki,Shimizu S-Pulse,2,2,90,,injuryTime,,,,,,,,6,,

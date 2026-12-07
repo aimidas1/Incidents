@@ -10602,7 +10602,49 @@ mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,85,,substitution,,False,,,
 mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,88,,substitution,,True,,,J. Sang-bin,S. Becher,,,,
 mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,90,,period,,,,,,,FT,,1,0
 mls_2026,2026-12-03,,St.Louis City,Los Angeles FC,1,0,90,,injuryTime,,,,,,,,6,,
-mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,8,,goal,J. Harrison,True,,,,,,,1,0
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,12,,card,J. Malatini,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,23,,substitution,,False,,,T. Barlow,Evander,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,42,,card,N. Byrne,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,45,,period,,,,,,,HT,,0,0
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,45,,injuryTime,,,,,,,,4,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,59,,card,J. Martínez,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,64,,goal,A. Saint-Maximin,True,,,,,,,1,0
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,71,,substitution,,True,,,R. Aloko,L. Abada,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,71,,substitution,,True,,,A. Doucouré,D. Diani,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,72,,card,J. Malatini,False,yellowRed,Foul,,,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,74,,goal,R. Aloko,True,,,,,,,2,0
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,75,,substitution,,False,,,T. Hadebe,K. Smith,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,75,,substitution,,False,,,G. Valenzuela,J. Martínez,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,87,,substitution,,False,,,A. Jabbari,P. Bucha,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,87,,substitution,,False,,,B. Ramírez,T. Malacia,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,88,,substitution,,True,,,W. Cleary,N. Byrne,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,88,,substitution,,True,,,H. Toffolo,D. Schnegg,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,89,,goal,P. Biel,True,,,,,,,3,0
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,90,,period,,,,,,,FT,,3,1
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,90,4,goal,K. Denkey,False,,,,,,,3,1
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,90,,substitution,,True,,,T. Smalls,A. Saint-Maximin,,,,
+mls_2026,2026-12-06,195,Charlotte FC,FC Cincinnati,3,1,90,,injuryTime,,,,,,,,5,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,11,,card,C. Wallem,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,24,,card,D. Job,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,45,,period,,,,,,,HT,,0,0
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,45,,card,R. Navarro,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,45,,injuryTime,,,,,,,,2,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,48,,card,R. Binyamin,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,60,,substitution,,True,,,L. Farrington,D. Job,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,60,,substitution,,True,,,B. Kamungo,R. Binyamin,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,63,,varDecision,O. Urhoghide,True,,,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,65,,card,O. Urhoghide,True,red,Professional handball,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,68,,goal,D. Polvara,False,,,,,,,0,1
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,71,,substitution,,False,,,D. Downs,R. Navarro,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,75,,substitution,,True,,,C. Cappis,Ramiro,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,75,,substitution,,True,,,S. Sarver,J. Valiente,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,77,,goal,S. Becher,False,,,,,,,0,2
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,78,,substitution,,True,,,S. Moreno,Kaick,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,81,,substitution,,False,,,F. Fall,C. Wallem,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,89,,card,T. Baumgartl,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,90,,period,,,,,,,FT,,0,2
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,90,2,card,C. Cappis,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,FC Dallas,St.Louis City,0,2,90,,injuryTime,,,,,,,,10,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,26,,card,I. Feingold,True,yellow,Foul,,,,,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,40,,goal,G. Tapia,False,,,,,,,1,1
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,45,,period,,,,,,,HT,,1,1
@@ -10615,6 +10657,7 @@ mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,74,,substitutio
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,74,,substitution,,True,,,M. Fofana,J. Wynder,,,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,74,,substitution,,True,,,D. Gazdag,J. Harrison,,,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,76,,card,D. Gazdag,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,8,,goal,J. Harrison,True,,,,,,,1,0
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,83,,varDecision,C. Gil,True,,,,,,,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,89,,goal,C. Gil,True,,,,,,,2,1
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,,period,,,,,,,FT,,2,1
@@ -10623,3 +10666,30 @@ mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,6,card,B. Ra
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,3,substitution,,False,,,A. Herrera,S. Moreira,,,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,,substitution,,True,,,J. Yueill,D. Turgeman,,,,
 mls_2026,2026-12-06,195,New England Revolution,Columbus Crew,2,1,90,,injuryTime,,,,,,,,5,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,2,,card,R. Vieira,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,12,,goal,T. Müller,True,,,,,,,1,0
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,18,,goal,P. Judd,False,,,,,,,1,1
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,39,,goal,B. Leroux,False,,,,,,,1,2
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,45,,period,,,,,,,HT,,1,2
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,45,,penalty_missed,T. Müller,True,,saved,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,45,,injuryTime,,,,,,,,5,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,50,,goal,T. Müller,True,,,,,,,2,2
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,51,,goal,R. Gauld,True,,,,,,,3,2
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,69,,substitution,,True,,,A. Cvetković,J. Badwal,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,69,,substitution,,True,,,B. White,T. Müller,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,70,,substitution,,False,,,N. Fernandez,B. Leroux,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,70,,substitution,,False,,,E. Löwen,R. Vieira,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,72,,card,O. Bouda,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,75,,card,P. Judd,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,77,,card,A. Cvetković,True,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,79,,goal,B. White,True,,,,,,,4,2
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,80,,substitution,,False,,,P. Marie,T. Werner,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,82,,substitution,,True,,,Y. Diaby,E. Sabbi,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,82,,substitution,,True,,,C. T. Sabaly,B. Quiñonez,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,88,,substitution,,True,,,M. Laborda,R. Priso,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,88,,substitution,,False,,,V. Costa,J. Ricketts,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,88,,substitution,,False,,,J. Jasinski,B. Kikanović,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,89,,card,N. Fernandez,False,yellow,Foul,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,90,,period,,,,,,,FT,,4,2
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,90,4,card,Y. Takaoka,True,yellow,Time wasting,,,,,,
+mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,90,,injuryTime,,,,,,,,7,,

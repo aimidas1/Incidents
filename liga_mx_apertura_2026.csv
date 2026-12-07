@@ -3486,3 +3486,28 @@ liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,83,,card,E. Lira,Tru
 liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,90,,period,,,,,,,FT,,2,0
 liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,90,1,card,Bruno Méndez,False,yellow,Foul,,,,,,
 liga_mx_apertura_2026,2026-12-06,28,Cruz Azul,CD Toluca,2,0,90,,injuryTime,,,,,,,,4,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,5,,varDecision,F. Ambríz,False,,,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,6,,card,F. Ambríz,False,red,Professional foul last man,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,17,,goal,S. Medina,False,,,,,,,0,1
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,24,,substitution,,False,,,D. Aceves,R. de la Rosa,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,26,,substitution,,True,,,S. Sandoval,R. Ledezma,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,45,,period,,,,,,,HT,,1,1
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,45,5,goal,J. Castillo,True,,,,,,,1,1
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,45,1,card,J. Castillo,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,45,,injuryTime,,,,,,,,6,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,46,,substitution,,True,,,L. G. Rey,J. Castillo,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,46,,substitution,,True,,,E. Alvarez,B. Gutiérrez,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,46,,substitution,,True,,,H. Camberos,D. Aguirre,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,52,,card,S. Medina,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,52,,card,L. Ocampos,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,57,,substitution,,False,,,O. Pineda,C. Garza,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,58,,substitution,,False,,,D. Rossi,L. Orellano,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,69,,substitution,,False,,,A. D. Nigris,J. Corona,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,69,,substitution,,False,,,Uroš Đurđević,Ó. Torres,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,81,,card,R. Alvarado,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,83,,substitution,,True,,,M. Gómez,O. Govea,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,89,,card,D. Rossi,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,90,,period,,,,,,,FT,,1,1
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,90,5,card,Uroš Đurđević,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,90,1,card,H. Camberos,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-07,28,CD Guadalajara,CF Monterrey,1,1,90,,injuryTime,,,,,,,,4,,

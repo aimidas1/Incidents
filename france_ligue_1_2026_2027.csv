@@ -2237,13 +2237,13 @@ france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,81,,subs
 france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,90,,period,,,,,,,FT,,0,2
 france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,90,,card,L. Beraldo,False,yellow,Time wasting,,,,,,
 france_ligue_1_2026_2027,2026-12-04,13,Toulouse,Paris Saint-Germain,0,2,90,,injuryTime,,,,,,,,4,,
-france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,6,,goal,A. E. Ouazzani,False,,,,,,,0,1
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,12,,substitution,,False,,,C. Arcus,M. Gernigon,,,,
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,25,,goal,M. Abline,True,,,,,,,1,1
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,26,,card,O. Camara,False,yellow,Foul,,,,,,
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,45,,period,,,,,,,HT,,1,1
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,45,,injuryTime,,,,,,,,2,,
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,46,,substitution,,True,,,F. Nazinho,C. Mawissa,,,,
+france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,6,,goal,A. E. Ouazzani,False,,,,,,,0,1
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,62,,substitution,,True,,,E. Diop,D. Zakaria,,,,
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,62,,card,Vanderson,True,yellow,Foul,,,,,,
 france_ligue_1_2026_2027,2026-12-05,13,AS Monaco,Angers,2,1,63,,substitution,,True,,,S. I. Muzambo,J. Teze,,,,
@@ -2301,7 +2301,6 @@ france_ligue_1_2026_2027,2026-12-05,13,Paris FC,Le Mans,0,0,89,,substitution,,Tr
 france_ligue_1_2026_2027,2026-12-05,13,Paris FC,Le Mans,0,0,89,,substitution,,False,,,Y. Larouci,L. Calodat,,,,
 france_ligue_1_2026_2027,2026-12-05,13,Paris FC,Le Mans,0,0,90,,period,,,,,,,FT,,0,0
 france_ligue_1_2026_2027,2026-12-05,13,Paris FC,Le Mans,0,0,90,,injuryTime,,,,,,,,7,,
-france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,8,,card,J. Todibo,True,yellow,Foul,,,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,10,,goal,V. Sasso,False,,,,,,,0,1
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,20,,card,V. Sasso,False,yellow,Foul,,,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,45,,period,,,,,,,HT,,0,1
@@ -2314,6 +2313,7 @@ france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,74,,substitution,,Fa
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,77,,substitution,,True,,,J. Kadile,M. Mesloub,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,77,,substitution,,True,,,M. Cuisance,A. Haidara,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,79,,substitution,,False,,,J. Tincres,S. Nakamura,,,,
+france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,8,,card,J. Todibo,True,yellow,Foul,,,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,83,,substitution,,False,,,A. Richardson,R. Ndiaye,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,84,,substitution,,False,,,B. Wade,E. Jelert,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Lens,Le Havre,0,1,84,,substitution,,False,,,L. Moussier,J. Maja,,,,
@@ -2336,3 +2336,61 @@ france_ligue_1_2026_2027,2026-12-05,13,RC Strasbourg,Lorient,0,2,89,,substitutio
 france_ligue_1_2026_2027,2026-12-05,13,RC Strasbourg,Lorient,0,2,89,,substitution,,False,,,A. Georgen,D. Sylla,,,,
 france_ligue_1_2026_2027,2026-12-05,13,RC Strasbourg,Lorient,0,2,90,,period,,,,,,,FT,,0,2
 france_ligue_1_2026_2027,2026-12-05,13,RC Strasbourg,Lorient,0,2,90,,injuryTime,,,,,,,,6,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,45,,period,,,,,,,HT,,0,0
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,58,,varDecision,E. Wahi,False,,,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,79,,substitution,,False,,,A. Abdi,M. E. A. Amoura,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,79,,substitution,,False,,,M. Sanson,G. Hein,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,87,,substitution,,True,,,K. Bezahaf,T. Weah,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,87,,substitution,,False,,,D. Coulibaly,A. Witsel,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,88,,substitution,,True,,,A. Gomes,T. Nnadi,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,88,,substitution,,True,,,K. Abdallah,A. Harit,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,,period,,,,,,,FT,,1,0
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,8,card,A. Seidu,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,8,card,P. Højbjerg,True,yellow,,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,7,card,Y. Ndayishimiye,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,4,goal,P. Højbjerg,True,,,,,,,1,0
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,2,substitution,,False,,,N. Ngoumou,E. Wahi,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,2,card,U. Garcia,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,1,card,D. Coulibaly,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Olympique de Marseille,OGC Nice,1,0,90,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,23,,goal,G. Versini,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,34,,goal,E. Lepaul,True,,,,,,,1,1
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,37,,goal,E. Mayenda,True,,,,,,,2,1
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,45,,period,,,,,,,HT,,2,1
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,45,,injuryTime,,,,,,,,5,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,46,,substitution,,False,,,M. Baldé,P. Mboup,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,57,,card,P. Frankowski,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,66,,substitution,,True,,,A. Nordin,E. Mayenda,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,67,,substitution,,False,,,N. Edjouma,G. Versini,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,72,,goal,E. Lepaul,True,,,,,,,3,1
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,73,,varDecision,E. Lepaul,True,,,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,75,,substitution,,False,,,J. Nonge,J. Chotard,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,78,,goal,L. Ajorque,False,,,,,,,3,2
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,81,,substitution,,True,,,E. L. Quiñonez,B. Dia,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,81,,substitution,,True,,,B. Reynolds,P. Frankowski,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,81,,substitution,,False,,,K. Lala,B. Locko,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,85,,card,L. Ajorque,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,90,,period,,,,,,,FT,,4,3
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,90,7,goal,G. Lloris,False,,,,,,,4,3
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,90,3,goal,A. Nordin,True,,,,,,,4,2
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,90,3,card,A. Thomasson,True,yellow,Time wasting,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,90,,substitution,,True,,,D. Cissé,S. Szymański,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Stade Rennais,Stade Brestois,4,3,90,,injuryTime,,,,,,,,7,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,23,,goal,A. G. Rodriguez,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,24,,substitution,,True,,,A. Ouzenadji,I. Boura,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,45,,period,,,,,,,HT,,0,1
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,45,,injuryTime,,,,,,,,2,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,46,,substitution,,False,,,R. Himbert,A. G. Rodriguez,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,49,,goal,R. Himbert,False,,,,,,,0,2
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,61,,substitution,,True,,,R. Ripart,K. Diawara,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,61,,substitution,,True,,,H. Picard,T. Nkada,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,71,,goal,L. Maronnier,True,,,,,,,1,2
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,76,,card,E. Nuamah,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,77,,card,K. Dermane,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,79,,substitution,,False,,,N. Tagliafico,K. Nakamura,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,83,,substitution,,True,,,I. Soukouna,M. Ifnaoui,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,83,,substitution,,True,,,C. Batola,R. Ripart,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,85,,card,Z. Athekame,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,88,,substitution,,False,,,K. Boudache,E. Nuamah,,,,
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,90,,period,,,,,,,FT,,1,2
+france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,90,,injuryTime,,,,,,,,4,,

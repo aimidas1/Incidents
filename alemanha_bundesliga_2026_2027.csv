@@ -2172,8 +2172,8 @@ alemanha_bundesliga_2026_2027,2026-12-05,12,FC Augsburg,1. FC Köln,2,0,90,4,car
 alemanha_bundesliga_2026_2027,2026-12-05,12,FC Augsburg,1. FC Köln,2,0,90,4,card,S. El Mala,False,yellow,Argument,,,,,,
 alemanha_bundesliga_2026_2027,2026-12-05,12,FC Augsburg,1. FC Köln,2,0,90,1,goal,J. Simpson-Pusey,True,,,,,,,2,0
 alemanha_bundesliga_2026_2027,2026-12-05,12,FC Augsburg,1. FC Köln,2,0,90,,injuryTime,,,,,,,,3,,
-alemanha_bundesliga_2026_2027,2026-12-05,12,RB Leipzig,1. FSV Mainz 05,1,3,2,,goal,P. Tietz,False,,,,,,,0,1
 alemanha_bundesliga_2026_2027,2026-12-05,12,RB Leipzig,1. FSV Mainz 05,1,3,10,,goal,R. Reitz,True,,,,,,,1,1
+alemanha_bundesliga_2026_2027,2026-12-05,12,RB Leipzig,1. FSV Mainz 05,1,3,2,,goal,P. Tietz,False,,,,,,,0,1
 alemanha_bundesliga_2026_2027,2026-12-05,12,RB Leipzig,1. FSV Mainz 05,1,3,23,,card,D. Costa,False,yellow,Foul,,,,,,
 alemanha_bundesliga_2026_2027,2026-12-05,12,RB Leipzig,1. FSV Mainz 05,1,3,45,,period,,,,,,,HT,,1,1
 alemanha_bundesliga_2026_2027,2026-12-05,12,RB Leipzig,1. FSV Mainz 05,1,3,45,,injuryTime,,,,,,,,1,,
@@ -2211,3 +2211,48 @@ alemanha_bundesliga_2026_2027,2026-12-05,12,SC Freiburg,TSG Hoffenheim,1,1,87,,s
 alemanha_bundesliga_2026_2027,2026-12-05,12,SC Freiburg,TSG Hoffenheim,1,1,90,,period,,,,,,,FT,,1,1
 alemanha_bundesliga_2026_2027,2026-12-05,12,SC Freiburg,TSG Hoffenheim,1,1,90,6,substitution,,False,,,C. Lenz,Bernardo,,,,
 alemanha_bundesliga_2026_2027,2026-12-05,12,SC Freiburg,TSG Hoffenheim,1,1,90,,injuryTime,,,,,,,,2,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,15,,card,M. Ayhan,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,19,,goal,S. Guirassy,False,,,,,,,0,1
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,45,,period,,,,,,,HT,,0,1
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,45,,injuryTime,,,,,,,,1,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,46,,substitution,,True,,,H. Hee-chan,A. Aouchiche,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,69,,substitution,,False,,,C. Chukwuemeka,F. Silva,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,69,,substitution,,False,,,M. Sabitzer,J. Bellingham,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,75,,substitution,,True,,,E. Džeko,M. Sylla,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,75,,substitution,,True,,,A. Gantenbein,R. Gosens,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,81,,substitution,,True,,,J. Bachmann,D. Ljubičić,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,86,,substitution,,False,,,J. Riedl,S. Guirassy,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,86,,substitution,,True,,,J. Adamu,N. Katić,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,86,,card,V. Becker,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,90,,period,,,,,,,FT,,0,1
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,90,3,card,F. Nmecha,False,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,90,3,card,H. Kuruçay,True,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,90,2,substitution,,False,,,E. Nwaneri,M. Beier,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,90,2,substitution,,False,,,K. Prates,F. Mané,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,FC Schalke 04,Borussia Dortmund,0,1,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,13,,goal,F. Onyeka,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,19,,goal,N. Futkeu,True,,,,,,,2,0
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,41,,goal,N. Futkeu,True,,,,,,,3,0
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,45,,period,,,,,,,HT,,3,0
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,45,,injuryTime,,,,,,,,2,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,56,,substitution,,False,,,N. Nartey,G. Prömel,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,56,,substitution,,False,,,D. Undav,E. Demirović,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,66,,card,Ł. Poręba,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,67,,substitution,,True,,,M. Krattenmacher,T. Zimmerschied,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,68,,substitution,,False,,,T. Tomás,J. Leweling,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,68,,substitution,,False,,,D. Pejčinović,A. Karazor,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,70,,card,R. Hendriks,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,72,,goal,M. Krattenmacher,True,,,,,,,4,0
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,74,,goal,D. Undav,False,,,,,,,4,1
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,75,,substitution,,True,,,N. Darvich,F. Onyeka,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,75,,card,F. Onyeka,True,yellow,Time wasting,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,76,,goal,D. Pejčinović,False,,,,,,,4,2
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,76,,substitution,,True,,,D. Mokwa,N. Futkeu,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,79,,goal,L. Günther,True,,,,,,,5,2
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,80,,card,L. Günther,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,82,,card,N. Nartey,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,84,,substitution,,False,,,L. Sauer,C. Führich,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,87,,substitution,,True,,,R. Adam,L. Petkov,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,87,,substitution,,True,,,A. Condé,F. Keidel,,,,
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,90,,period,,,,,,,FT,,5,2
+alemanha_bundesliga_2026_2027,2026-12-06,12,SV 07 Elversberg,VfB Stuttgart,5,2,90,,injuryTime,,,,,,,,4,,

@@ -2817,3 +2817,51 @@ italia_serie_a_2026_2027,2026-12-06,14,Lazio,Atalanta,2,2,90,6,substitution,,Fal
 italia_serie_a_2026_2027,2026-12-06,14,Lazio,Atalanta,2,2,90,,card,A. Pedraza,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-06,14,Lazio,Atalanta,2,2,90,,injuryTime,,,,,,,,4,,
 italia_serie_a_2026_2027,2026-12-06,14,Lazio,Atalanta,2,2,90,,varDecision,N. Krstović,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,14,,goal,M. Adopo,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,30,,substitution,,True,,,J. Mário,V. Valdepeñas,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,39,,goal,M. Pellegrino,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,44,,goal,M. Pellegrino,True,,,,,,,2,1
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,45,,period,,,,,,,HT,,2,1
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,46,,substitution,,False,,,N. Grandu,J. Rodríguez,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,52,,card,A. Deiola,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,63,,substitution,,False,,,R. Idrissi,J. Fazzini,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,65,,card,P. Gonçalves,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,70,,card,A. Romano,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,76,,substitution,,True,,,A. Njie,P. Gonçalves,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,76,,substitution,,True,,,A. Atta,F. Mastantuono,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,81,,substitution,,False,,,R. Gagliardini,H. Winks,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,81,,substitution,,False,,,A. Fadera,A. Romano,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,87,,card,P. Mendy,False,red,Violent conduct,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,87,,varDecision,P. Mendy,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,88,,substitution,,True,,,Beto,M. Pellegrino,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,89,,substitution,,False,,,K. Carlos,A. Deiola,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,90,,period,,,,,,,FT,,3,1
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,90,2,goal,C. Oulaï,True,,,,,,,3,1
+italia_serie_a_2026_2027,2026-12-07,14,Fiorentina,Cagliari,3,1,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,11,,goal,K. Bowie,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,18,,card,K. Bowie,False,red,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,18,,varDecision,K. Bowie,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,22,,card,S. Sohm,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,45,,period,,,,,,,HT,,0,1
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,45,,card,M. Moreno,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,45,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,46,,substitution,,False,,,I. Van der Brempt,D. Bakola,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,46,,substitution,,True,,,M. Dagasso,S. Sohm,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,46,,substitution,,True,,,A. Adorante,M. Moreno,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,48,,goal,A. Adorante,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,49,,card,K. Pérez,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,53,,substitution,,True,,,T. Bašić,K. Pérez,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,64,,card,A. Laurienté,False,yellow,Time wasting,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,66,,card,G. Busio,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,70,,substitution,,True,,,T. Fernández,G. Busio,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,71,,substitution,,False,,,I. Sulemana,A. Laurienté,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,73,,goal,A. Adorante,True,,,,,,,2,1
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,79,,card,D. Ćaleta-Car,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,81,,substitution,,False,,,S. Esposito,S. Walukiewicz,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,82,,substitution,,False,,,R. Obrador,J. Doig,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,82,,substitution,,False,,,B. Domínguez,K. Thorstvedt,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,83,,substitution,,True,,,P. Mazzocchi,A. Adams,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,,period,,,,,,,FT,,2,1
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,6,card,A. Hainaut,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,,injuryTime,,,,,,,,5,,

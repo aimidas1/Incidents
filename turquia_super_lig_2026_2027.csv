@@ -2645,3 +2645,18 @@ turquia_super_lig_2026_2027,2026-12-06,14,Trabzonspor,Çorum FK,3,0,88,,substitu
 turquia_super_lig_2026_2027,2026-12-06,14,Trabzonspor,Çorum FK,3,0,90,,period,,,,,,,FT,,3,0
 turquia_super_lig_2026_2027,2026-12-06,14,Trabzonspor,Çorum FK,3,0,90,1,goal,P. Onuachu,True,,,,,,,3,0
 turquia_super_lig_2026_2027,2026-12-06,14,Trabzonspor,Çorum FK,3,0,90,,injuryTime,,,,,,,,2,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,45,,period,,,,,,,HT,,0,0
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,55,,goal,T. Diarra,True,,,,,,,1,0
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,68,,substitution,,False,,,A. Henrique,Janderson,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,70,,card,A. Arous,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,71,,card,C. Winck,True,yellow,Time wasting,,,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,76,,substitution,,False,,,S. Armstrong,T. Anjorin,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,80,,substitution,,True,,,M. Rafferty,T. Diarra,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,80,,substitution,,True,,,G. Yalçın,J. Rak-Sakyi,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,85,,substitution,,False,,,Allan,A. O. Kurtulan,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,86,,substitution,,False,,,E. Yildirim,R. Akonnor,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,88,,card,S. Armstrong,False,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,88,,card,A. Gianniotis,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,88,,goal,A. Henrique,False,,,,,,,1,1
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,90,,period,,,,,,,FT,,1,1
+turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,90,,injuryTime,,,,,,,,3,,

@@ -3026,7 +3026,6 @@ polonia_ekstraklasa_2026_2027,2026-12-06,17,Pogoń Szczecin,Górnik Zabrze,0,2,9
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Pogoń Szczecin,Górnik Zabrze,0,2,90,4,substitution,,False,,,K. Semik,P. Bernardo,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Pogoń Szczecin,Górnik Zabrze,0,2,90,4,card,A. Szalai,True,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Pogoń Szczecin,Górnik Zabrze,0,2,90,,injuryTime,,,,,,,,6,,
-polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,6,,goal,P. Makuch,False,,,,,,,0,1
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,16,,card,I. Brusberg,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,26,,goal,P. Makuch,False,,,,,,,0,2
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,44,,card,A. Tapsoba,True,yellow,Foul,,,,,,
@@ -3035,6 +3034,7 @@ polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,46,,substitution,,True,,,G. Luiz,A. Donis,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,46,,substitution,,True,,,R. Baró,R. Alves,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,46,,substitution,,False,,,N. Zätterström,F. Tudor,,,,
+polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,6,,goal,P. Makuch,False,,,,,,,0,1
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,63,,substitution,,True,,,E. Baldé,A. Tapsoba,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,63,,substitution,,False,,,O. Kwiatkowski,I. Brusberg,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,66,,goal,W. Kocherhin,False,,,,,,,0,3
@@ -3053,3 +3053,22 @@ polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,90,3,card,B. Racovițan,False,yellow,Argument,,,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,90,,card,R. Lumungo,True,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-12-06,17,Radomiak Radom,Raków Częstochowa,0,5,90,,injuryTime,,,,,,,,3,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,2,,card,L. Ba,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,45,,period,,,,,,,HT,,0,0
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,50,,card,P. Samiec-Talar,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,57,,card,A. Silva,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,60,,substitution,,True,,,Ł. Sekulski,D. Jurić,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,66,,substitution,,False,,,E. Shabani,A. Ciucka,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,67,,substitution,,False,,,P. Banaszak,M. Dembélé,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,69,,card,D. Szala,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,71,,card,A. Radwanski,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,74,,goal,S. Akere,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,77,,substitution,,True,,,S. Tavares,A. Radwanski,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,77,,substitution,,True,,,O. Kobacki,D. Gallapeni,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,80,,substitution,,False,,,L. Marjanac,M. Llinares,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,80,,substitution,,False,,,I. Camoes,K. Linetty,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,80,,substitution,,False,,,J. Jurčec,A. T. Andersson,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,82,,substitution,,True,,,D. Pacheco,J. Pršir,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,82,,substitution,,True,,,F. Hiszpański,S. Akere,,,,
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,90,,period,,,,,,,FT,,1,0
+polonia_ekstraklasa_2026_2027,2026-12-07,17,Wisła Płock,Śląsk Wrocław,1,0,90,,injuryTime,,,,,,,,2,,

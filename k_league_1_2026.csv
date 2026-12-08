@@ -4270,10 +4270,9 @@ k_league_1_2026,2026-12-05,28,Seoul E-Land FC,Daegu FC,0,2,76,,substitution,,Fal
 k_league_1_2026,2026-12-05,28,Seoul E-Land FC,Daegu FC,0,2,79,,substitution,,True,,,O. K. Kim,J. Bak,,,,
 k_league_1_2026,2026-12-05,28,Seoul E-Land FC,Daegu FC,0,2,90,,period,,,,,,,FT,,0,2
 k_league_1_2026,2026-12-05,28,Seoul E-Land FC,Daegu FC,0,2,90,4,substitution,,False,,,E. B. D. Silva,M. Dackers,,,,
-k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,4,,goal,M. Ishida,True,,,,,,,1,0
-k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,9,,goal,M. K. Ju,True,,,,,,,2,0
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,25,,goal,Y. W. Park,False,,,,,,,2,1
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,29,,goal,W.S. Um,True,,,,,,,3,1
+k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,4,,goal,M. Ishida,True,,,,,,,1,0
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,40,,substitution,,False,,,Yago,K. Sang-woo,,,,
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,45,,period,,,,,,,HT,,3,1
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,45,2,card,M. J. Lee,True,yellow,Foul,,,,,,
@@ -4287,6 +4286,7 @@ k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,78,,substitution
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,81,,substitution,,True,,,V. Bobsin,M. K. Ju,,,,
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,82,,substitution,,True,,,J. Y. Kim,M. J. Lee,,,,
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,86,,substitution,,False,,,J. Jae-Sang,K. S. Lee,,,,
+k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,9,,goal,M. K. Ju,True,,,,,,,2,0
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,90,,period,,,,,,,FT,,3,1
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,90,4,substitution,,True,,,J. S. Oh,W.S. Um,,,,
 k_league_1_2026,2026-12-06,38,Daejeon Hana Citizen,Ulsan HD,3,1,90,4,substitution,,True,,,I. Kim,S. Lee,,,,
@@ -4307,9 +4307,8 @@ k_league_1_2026,2026-12-06,38,Gangwon FC,FC Seoul,1,1,90,,period,,,,,,,FT,,1,1
 k_league_1_2026,2026-12-06,38,Gangwon FC,FC Seoul,1,1,90,7,card,C. Seong-hoon,False,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-06,38,Gangwon FC,FC Seoul,1,1,90,5,substitution,,True,,,P. Sang-Hyeok,D. Kim,,,,
 k_league_1_2026,2026-12-06,38,Gangwon FC,FC Seoul,1,1,90,,card,D. Kim,True,yellow,Foul,,,,,,
-k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,3,,card,Y. Kim,True,yellow,Foul,,,,,,
-k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,8,,card,T. Kim,True,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,12,,goal,J. Byung-Kwan,True,,,,,,,1,0
+k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,3,,card,Y. Kim,True,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,39,,penalty_missed,T. Orobó,True,,saved,,,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,43,,card,P. Ji-soo,True,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,45,,period,,,,,,,HT,,1,0
@@ -4321,6 +4320,7 @@ k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,59,,subs
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,59,,substitution,,True,,,D. J. Lee,J. Byung-Kwan,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,65,,substitution,,False,,,M. Ferrier,S. Mugoša,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,70,,substitution,,False,,,G. Fernandes,D. Lee,,,,
+k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,8,,card,T. Kim,True,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,83,,substitution,,True,,,K. Ha-Jun,C. Woo-Jin,,,,
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,87,,goal,M. Ferrier,False,,,,,,,1,1
 k_league_1_2026,2026-12-06,38,Jeonbuk Hyundai Motors,Incheon United,2,1,89,,substitution,,True,,,S. S. Kim,Italo,,,,

@@ -2049,7 +2049,6 @@ dinamarca_danish_superliga_2026_2027,2026-12-06,17,Brøndby IF,Odense Boldklub,2
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,Brøndby IF,Odense Boldklub,2,2,90,,substitution,,True,,,R. Canut,F. Bundgaard,,,,
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,Brøndby IF,Odense Boldklub,2,2,90,,substitution,,False,,,L. Legolas,T. Keskinen,,,,
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,Brøndby IF,Odense Boldklub,2,2,90,,injuryTime,,,,,,,,8,,
-dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,9,,goal,O. Ross,False,,,,,,,0,1
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,17,,goal,V. B. Jensen,True,,,,,,,1,1
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,23,,goal,M. Rajović,True,,,,,,,2,1
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,28,,goal,F. Etim,True,,,,,,,3,1
@@ -2069,6 +2068,7 @@ dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,86,,substitution,,True,,,K. Wätjen,P. Billing,,,,
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,86,,substitution,,True,,,S. Johannesen,M. Rajović,,,,
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,88,,substitution,,False,,,S. Berger,M. Larsen,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,9,,goal,O. Ross,False,,,,,,,0,1
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,90,,period,,,,,,,FT,,3,1
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,90,1,card,V. B. Jensen,True,yellow,Argument,,,,,,
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Midtjylland,Silkeborg IF,3,1,90,,injuryTime,,,,,,,,3,,
@@ -2089,3 +2089,22 @@ dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Nordsjælland,Lyngby,0,0,8
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Nordsjælland,Lyngby,0,0,90,,period,,,,,,,FT,,0,0
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Nordsjælland,Lyngby,0,0,90,1,substitution,,True,,,M. Walker,P. Ankersen,,,,
 dinamarca_danish_superliga_2026_2027,2026-12-06,17,FC Nordsjælland,Lyngby,0,0,90,,injuryTime,,,,,,,,4,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,11,,goal,M. Søndergaard,True,,,,,,,1,0
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,34,,goal,C. Nouck,True,,,,,,,2,0
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,44,,card,M. Olesen,False,yellow,Foul,,,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,45,,period,,,,,,,HT,,2,0
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,45,,injuryTime,,,,,,,,1,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,46,,card,M. Søndergaard,True,yellow,Foul,,,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,54,,card,S. Emini,False,yellow,Foul,,,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,64,,substitution,,True,,,L. Coulibaly,S. Jalal,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,64,,substitution,,False,,,A. Bergholt,M. Olesen,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,65,,substitution,,False,,,B. Bjarnason,S. Velkov,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,74,,substitution,,False,,,E. Hjort-Pedersen,I. Seydi,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,74,,substitution,,True,,,D. Anyembe,H. Bidstrup,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,74,,substitution,,True,,,P. Keller,M. Søndergaard,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,81,,substitution,,True,,,A. Kleis-Kristoffersen,D. Hanza,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,82,,substitution,,True,,,R. Alte,C. Nouck,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,86,,substitution,,False,,,A. Oggesen,A. Munksgaard,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,86,,substitution,,False,,,T. Klysner,S. Emini,,,,
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,90,,period,,,,,,,FT,,2,0
+dinamarca_danish_superliga_2026_2027,2026-12-07,17,Viborg FF,Sønderjyske Fodbold,2,0,90,,injuryTime,,,,,,,,3,,

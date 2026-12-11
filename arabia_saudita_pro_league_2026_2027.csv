@@ -2519,3 +2519,54 @@ arabia_saudita_pro_league_2026_2027,2026-12-07,10,Abha,Al-Kholood,1,1,90,4,card,
 arabia_saudita_pro_league_2026_2027,2026-12-07,10,Abha,Al-Kholood,1,1,90,3,varDecision,A. H. A. Yuhaybi,True,,,,,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-07,10,Abha,Al-Kholood,1,1,90,,substitution,,True,,,K. A. Karani,M. Borrell,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-07,10,Abha,Al-Kholood,1,1,90,,injuryTime,,,,,,,,4,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,27,,card,V. Lekhal,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,38,,substitution,,True,,,F. Al-Ghamdi,M. Borrell,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,45,,period,,,,,,,HT,,0,0
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,45,2,varDecision,V. Lekhal,False,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,45,1,card,V. Lekhal,False,yellowRed,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,45,,injuryTime,,,,,,,,4,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,51,,card,F. Al-Ghamdi,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,57,,substitution,,False,,,S. Alessa,A. A. Dahal,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,62,,substitution,,True,,,A. Darisi,M. Al-Dosari,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,73,,substitution,,True,,,K. A. Karani,F. Al-Ghamdi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,79,,substitution,,False,,,F. A. Jayzani,H. Al-Shurafa,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,81,,card,S. Aljohani,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,86,,substitution,,True,,,A. H. A. Yuhaybi,M. Batshuayi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,86,,substitution,,True,,,N. Al-Daajani,N. Fekir,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,90,,period,,,,,,,FT,,0,0
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,90,6,penalty_missed,K. A. Karani,True,,saved,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,90,2,card,L. Antunes,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,90,2,varDecision,N. Al-Daajani,True,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Abha,Al-Riyadh,0,0,90,,injuryTime,,,,,,,,2,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,36,,goal,A. Mendy,True,,,,,,,1,0
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,45,,period,,,,,,,HT,,2,0
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,45,1,goal,A. Mendy,True,,,,,,,2,0
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,45,,injuryTime,,,,,,,,2,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,59,,card,M. Crespo,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,64,,substitution,,False,,,T. A. Khaibri,A. Al-Hafith,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,64,,substitution,,False,,,F. Al-Sagour,M. Hamzi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,69,,goal,A. Fulgini,False,,,,,,,2,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,73,,card,O. Mascarell,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,74,,goal,A. Girotto,True,,,,,,,3,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,77,,substitution,,True,,,E. A. Muwallad,J. Seoane,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,77,,substitution,,True,,,A. Almogren,A. Al Bishi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,84,,substitution,,True,,,A. Bin Subayt,C. Bassogog,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,84,,substitution,,False,,,M. Kanabah,M. Crespo,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,90,,period,,,,,,,FT,,3,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,90,3,substitution,,True,,,A. Al-Safri,E. A. Muwallad,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,90,2,substitution,,False,,,S. Al-Amri,M. Al-Khabrani,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,90,2,substitution,,False,,,H. A. A. Issa,M. Barrow,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Al Faisaly,Al-Khaleej,3,1,90,,injuryTime,,,,,,,,5,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,22,,card,O. Colley,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,25,,goal,H. Moura,False,,,,,,,0,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,44,,goal,D. Núñez,True,,,,,,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,45,,period,,,,,,,HT,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,45,,injuryTime,,,,,,,,2,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,46,,substitution,,True,,,Ó. Rodríguez,C. Diandy,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,77,,substitution,,False,,,N. Al-Harthi,H. Moura,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,82,,substitution,,True,,,H. Alsebyani,K. Al-Asiri,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,82,,substitution,,True,,,M. F. Al-Nemer,A. Boulbina,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,87,,substitution,,False,,,M. Al-Beshe,Y. Souza,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,90,,period,,,,,,,FT,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,90,1,card,Ó. Rodríguez,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,90,,injuryTime,,,,,,,,3,,

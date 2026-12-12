@@ -2394,3 +2394,20 @@ france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,85,,card,Z.
 france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,88,,substitution,,False,,,K. Boudache,E. Nuamah,,,,
 france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,90,,period,,,,,,,FT,,1,2
 france_ligue_1_2026_2027,2026-12-06,13,Troyes,Olympique Lyonnais,1,2,90,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,42,,card,M. Cissokho,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,45,,period,,,,,,,HT,,0,0
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,46,,substitution,,True,,,D. Namaso,M. Cissokho,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,49,,goal,I. Diallo,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,58,,substitution,,True,,,A. Zossou,R. Lascary,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,64,,substitution,,False,,,J. Russell Rowe,S. Oppong,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,64,,card,T. Jørgensen,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,65,,substitution,,False,,,I. Azizi,A. Dønnum,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,72,,substitution,,True,,,F. Oppegård,P. Ekwah,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,79,,goal,C. Tapé,True,,,,,,,1,1
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,83,,card,I. Azizi,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,86,,substitution,,False,,,S. Hidalgo,T. Jørgensen,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,86,,substitution,,False,,,R. Messali,I. Diallo,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,87,,card,C. Cásseres Jr.,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,90,,period,,,,,,,FT,,1,1
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,90,1,substitution,,True,,,C. Makosso,M. Senaya,,,,
+france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,90,,injuryTime,,,,,,,,4,,

@@ -2865,3 +2865,29 @@ italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,83,,substitution,,Tr
 italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,,period,,,,,,,FT,,2,1
 italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,6,card,A. Hainaut,True,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,3,,goal,F. Ghedjemis,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,10,,goal,R. Schmid,False,,,,,,,0,2
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,15,,card,P. Zanetti,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,32,,goal,J. Abankwah,True,,,,,,,1,2
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,42,,card,I. Monterisi,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,45,,period,,,,,,,HT,,1,2
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,50,,card,G. Bracaglia,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,56,,card,G. Cittadini,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,59,,substitution,,False,,,O. Fayed,G. Cittadini,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,62,,substitution,,True,,,L. Jovanović,H. Kamara,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,66,,card,O. Fayed,False,yellow,Time wasting,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,71,,substitution,,False,,,A. Raimondo,T. Bobček,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,71,,substitution,,False,,,S. Fini,A. Zerbin,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,75,,goal,N. Zaniolo,True,,,,,,,2,2
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,81,,card,J. Abankwah,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,82,,substitution,,True,,,J. Arizala,J. Abankwah,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,85,,card,N. Zaniolo,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,86,,substitution,,True,,,L. Miller,S. Lovrić,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,86,,substitution,,True,,,G. Vinciati,N. Zaniolo,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,,period,,,,,,,FT,,2,3
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,7,card,P. Masini,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,5,substitution,,False,,,G. Calvani,R. Schmid,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,5,substitution,,False,,,F. Grillitsch,F. Ghedjemis,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,3,goal,I. Monterisi,False,,,,,,,2,3
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,,injuryTime,,,,,,,,4,,

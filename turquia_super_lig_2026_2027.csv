@@ -2660,3 +2660,26 @@ turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,88,,card,A. G
 turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,88,,goal,A. Henrique,False,,,,,,,1,1
 turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,90,,period,,,,,,,FT,,1,1
 turquia_super_lig_2026_2027,2026-12-07,14,Kasımpaşa,Göztepe,1,1,90,,injuryTime,,,,,,,,3,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,18,,goal,Ç. Söyüncü,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,25,,card,B. Yilmaz,True,yellow,Argument,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,32,,card,Y. Ramadani,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,39,,goal,G. Orban,False,,,,,,,0,2
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,45,,period,,,,,,,HT,,0,2
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,45,3,card,J. Ramírez,True,red,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,45,2,varDecision,J. Ramírez,True,,,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,45,,injuryTime,,,,,,,,1,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,46,,substitution,,True,,,G. Gürpüz,Fredy,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,49,,card,Y. C. Sor,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,51,,goal,G. Orban,False,,,,,,,0,3
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,54,,substitution,,True,,,H. Smolčić,S. Saatçı,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,54,,substitution,,True,,,A. Ildız,M. Diomande,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,55,,card,A. Ildız,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,56,,card,S. Ballet,False,yellow,Time wasting,,,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,63,,goal,S. Ballet,False,,,,,,,0,4
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,65,,substitution,,True,,,M. Karlsbakk,Y. Moukoko,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,66,,substitution,,False,,,M. Khalil,Y. C. Sor,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,78,,substitution,,False,,,G. Gül,R. Raveloson,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,84,,substitution,,False,,,D. Demir,U. Meraş,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,84,,substitution,,False,,,İ. Duyu,G. Orban,,,,
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,90,,period,,,,,,,FT,,0,4
+turquia_super_lig_2026_2027,2026-12-11,15,Çorum FK,Amedspor,0,4,90,,injuryTime,,,,,,,,2,,

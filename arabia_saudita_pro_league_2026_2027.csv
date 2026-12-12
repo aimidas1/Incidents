@@ -2570,3 +2570,69 @@ arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,87,,subst
 arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,90,,period,,,,,,,FT,,1,1
 arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,90,1,card,Ó. Rodríguez,True,yellow,Foul,,,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-10,15,Diriyah,Al-Fayha,1,1,90,,injuryTime,,,,,,,,3,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,7,,varDecision,Z. Aljohani,False,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,10,,goal,I. Toney,False,,,,,,,0,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,34,,card,M. Bakor,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,42,,card,Z. Aljohani,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,45,,period,,,,,,,HT,,0,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,45,4,card,I. Toney,False,yellow,Simulation,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,45,,injuryTime,,,,,,,,5,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,60,,substitution,,False,,,M. Gonçalves,F. Trincão,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,60,,substitution,,False,,,F. Al-Buraikan,Z. Aljohani,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,63,,card,S. Bergwijn,True,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,63,,card,M. Gonçalves,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,69,,substitution,,True,,,Y. En-Nesyri,G. Ilenikhena,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,69,,card,A. Sharahili,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,77,,varDecision,D. Lopy,True,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,80,,goal,S. Bergwijn,True,,,,,,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,80,,card,E. Mendy,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,81,,substitution,,False,,,S. Baattia,M. Abdulrahman,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,81,,substitution,,True,,,A. Al-Ghamdi,A. Mukhtar,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,81,,substitution,,True,,,J. Simić,A. Sharahili,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,88,,card,M. Shanqeeti,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,90,,period,,,,,,,FT,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,90,5,card,Y. En-Nesyri,True,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Ittihad,Al-Ahli,1,1,90,,injuryTime,,,,,,,,5,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,9,,penalty_missed,R. Neves,False,,saved,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,24,,substitution,,True,,,S. A. Shehri,E. Utkus,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,33,,goal,I. Kortajarena,True,,,,,,,1,0
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,45,,period,,,,,,,HT,,1,0
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,45,4,substitution,,True,,,M. Sawan,J. Domingues,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,45,,injuryTime,,,,,,,,6,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,46,,substitution,,True,,,M. Al-Rashdi,A. L. Essomba,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,55,,card,M. Camara,True,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,55,,card,O. Watkins,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,58,,card,K. Koulibaly,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,59,,card,Y. Akçiçek,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,65,,goal,O. Watkins,False,,,,,,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,66,,substitution,,False,,,H. Altambakti,Y. Akçiçek,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,67,,substitution,,False,,,S. Mandash,S. Al-Dawsari,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,83,,goal,O. Watkins,False,,,,,,,1,2
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,86,,card,H. Altambakti,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,89,,substitution,,True,,,Y. Al-Zubaidi,R. Sawlan,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,89,,substitution,,False,,,M. Al-Harbi,T. Hernández,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,90,,period,,,,,,,FT,,2,2
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,90,2,goal,I. Kortajarena,True,,,,,,,2,2
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Kholood,Al-Hilal,2,2,90,,injuryTime,,,,,,,,6,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,12,,card,K. Boateng,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,27,,goal,M. Retegui,True,,,,,,,1,0
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,30,,card,J. Weigl,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,40,,goal,M. Batna,False,,,,,,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,42,,varDecision,M. Batna,False,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,45,,period,,,,,,,HT,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,45,,injuryTime,,,,,,,,3,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,59,,substitution,,False,,,H. Essadak,A. A. Fawaz,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,63,,substitution,,True,,,A. Al-Aliwa,T. Alammar,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,74,,substitution,,False,,,A. A. Khaibari,L. Haraslín,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,74,,substitution,,True,,,A. Al-Salem,M. Retegui,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,74,,substitution,,True,,,M. H. Alqahtani,Y. Al-Shahrani,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,84,,substitution,,False,,,A. R. A. Khaibari,A. Alamine,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,84,,substitution,,False,,,R. Kelder,Z. Youssef,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,84,,substitution,,False,,,F. Zubaidi,M. A. Shaqaq,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,,period,,,,,,,FT,,2,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,5,substitution,,True,,,E. Houssa,M. A. Juwayr,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,3,card,M. Batna,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,2,card,M. A. Juwayr,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,1,card,M. H. Alqahtani,True,yellow,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,,goal,M. H. Alqahtani,True,,,,,,,2,1
+arabia_saudita_pro_league_2026_2027,2026-12-11,15,Al-Qadsiah,Al-Fateh,2,1,90,,injuryTime,,,,,,,,4,,

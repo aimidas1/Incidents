@@ -2432,3 +2432,20 @@ belgica_pro_league_2026_2027,2026-11-29,13,Standard Liège,Club Brugge KV,3,1,90
 belgica_pro_league_2026_2027,2026-11-29,13,Standard Liège,Club Brugge KV,3,1,90,3,card,S. Drammeh,True,yellow,Time wasting,,,,,,
 belgica_pro_league_2026_2027,2026-11-29,13,Standard Liège,Club Brugge KV,3,1,90,1,substitution,,True,,,D. Dierckx,A. Trouillet,,,,
 belgica_pro_league_2026_2027,2026-11-29,13,Standard Liège,Club Brugge KV,3,1,90,,injuryTime,,,,,,,,4,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,52,,card,C. Ravych,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,66,,substitution,,False,,,T. Ogiwara,Ó. Gil,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,66,,substitution,,False,,,A. K. Traoré,E. Addai,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,75,,substitution,,True,,,A. Bibout,D. Heymans,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,75,,substitution,,True,,,Y. Medina,N. Adedeji-Sternberg,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,76,,card,N. Dussenne,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,76,,substitution,,False,,,K. Vaesen,W. Balikwisha,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,79,,goal,K. Vaesen,False,,,,,,,0,1
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,83,,substitution,,False,,,B. Verstraete,W. George,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,83,,substitution,,False,,,T. Vlietinck,D. Opoku,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,84,,card,J. N. Kongolo,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,85,,substitution,,True,,,A. Yokoyama,B. Tahirović,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,85,,substitution,,True,,,J. Erenbjerg,C. Ravych,,,,
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,90,,period,,,,,,,FT,,0,2
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,90,3,goal,A. K. Traoré,False,,,,,,,0,2
+belgica_pro_league_2026_2027,2026-12-11,14,KRC Genk,Oud-Heverlee Leuven,0,2,90,,injuryTime,,,,,,,,3,,

@@ -2697,3 +2697,64 @@ eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,84,,substitution
 eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,85,,substitution,,False,,,I. Henstra,D. E. Bouah,,,,
 eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,90,,period,,,,,,,FT,,2,1
 eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,90,,injuryTime,,,,,,,,5,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,6,,goal,Y. Cathline,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,25,,varDecision,D. v. d. Berg,True,,,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,35,,varDecision,N. Panagiotou,True,,,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,36,,card,D. Buijs,False,yellow,Argument,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,45,,period,,,,,,,HT,,1,0
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,45,2,card,S. Van Ottele,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,45,,injuryTime,,,,,,,,3,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,46,,substitution,,False,,,N. d. Groot,K. Peterson,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,59,,card,S. 't Zand,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,60,,substitution,,True,,,Á. Alarcón,N. Amrabat,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,71,,substitution,,True,,,A. Stepanov,S. v. Duijn,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,71,,substitution,,True,,,K. Paredes,D. v. d. Berg,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,72,,card,N. d. Groot,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,73,,substitution,,False,,,S. Wylin,S. Van Ottele,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,73,,substitution,,False,,,Y. Oukili,M. Gbemou,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,73,,substitution,,False,,,D. Sinkgraven,J. Dahlhaus,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,82,,substitution,,True,,,A. Engwanda,Y. Cathline,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,87,,card,Á. Alarcón,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,87,,substitution,,False,,,É. Michut,I. Pinto,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,90,,period,,,,,,,FT,,1,0
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,90,,card,V. Barkas,True,yellow,Time wasting,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,90,,injuryTime,,,,,,,,3,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,2,,goal,A. Sliti,False,,,,,,,0,1
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,22,,goal,M. Domínguez,False,,,,,,,0,2
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,27,,substitution,,True,,,I. Cissoko,E. Sørensen,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,27,,substitution,,True,,,S. Floranus,D. v. d. Haar,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,28,,card,I. Yegoian,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,45,,period,,,,,,,HT,,0,2
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,53,,substitution,,True,,,K. Kostons,T. Sommer,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,66,,card,G. Bijl,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,67,,substitution,,False,,,G. Cairo,D. v. Vianen,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,67,,substitution,,False,,,E. d. S. Moreira,G. Bijl,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,74,,substitution,,False,,,N. Groen,M. Domínguez,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,74,,substitution,,False,,,I. S. Timas,A. Sliti,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,78,,substitution,,True,,,J. Bürger,O. Aertssen,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,78,,substitution,,True,,,T. Oosting,S. Graves,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,90,,period,,,,,,,FT,,0,2
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,90,1,substitution,,False,,,O. Turay,Á. O. Thorsteinsson,,,,
+eredivisie_2026_2027,2026-12-12,16,PEC Zwolle,Excelsior,0,2,90,,injuryTime,,,,,,,,3,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,31,,substitution,,True,,,M. Rivera,R. Meerveld,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,45,,period,,,,,,,HT,,0,0
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,45,,injuryTime,,,,,,,,2,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,47,,card,N. Courtens,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,56,,goal,D. Vente,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,63,,substitution,,False,,,T. Galvez,A. Sampsted,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,63,,substitution,,False,,,E. Linthorst,E. Flataker,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,73,,substitution,,False,,,O. S. Sivertsen,M. Suray,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,74,,substitution,,True,,,L. Oyen,D. Vente,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,74,,substitution,,True,,,M. Linday,N. Courtens,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,77,,goal,M. Rivera,True,,,,,,,2,0
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,80,,card,T. Baeten,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,81,,card,D. Proper,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,83,,substitution,,False,,,O. Boakye,T. Baeten,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,83,,substitution,,False,,,E. Waayers,R. Weijenberg,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,86,,card,T. Galvez,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,88,,goal,J. Trenskow,True,,,,,,,3,0
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,,period,,,,,,,FT,,3,0
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,2,substitution,,True,,,M. Farji,J. Trenskow,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,2,substitution,,True,,,L. Machine,L. Smans,,,,
+eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,,injuryTime,,,,,,,,2,,

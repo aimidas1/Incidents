@@ -2865,9 +2865,9 @@ italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,83,,substitution,,Tr
 italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,,period,,,,,,,FT,,2,1
 italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,6,card,A. Hainaut,True,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-12-07,14,Venezia,Sassuolo,2,1,90,,injuryTime,,,,,,,,5,,
-italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,3,,goal,F. Ghedjemis,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,10,,goal,R. Schmid,False,,,,,,,0,2
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,15,,card,P. Zanetti,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,3,,goal,F. Ghedjemis,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,32,,goal,J. Abankwah,True,,,,,,,1,2
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,42,,card,I. Monterisi,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,45,,period,,,,,,,HT,,1,2
@@ -2891,3 +2891,60 @@ italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,5,substitution,,
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,5,substitution,,False,,,F. Grillitsch,F. Ghedjemis,,,,
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,3,goal,I. Monterisi,False,,,,,,,2,3
 italia_serie_a_2026_2027,2026-12-11,15,Udinese,Frosinone,2,3,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,45,,period,,,,,,,HT,,0,0
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,46,,substitution,,False,,,M. Dagasso,S. Sohm,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,60,,card,D. Maldini,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,60,,card,R. Halhal,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,66,,substitution,,False,,,A. Adorante,J. Yeboah,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,66,,substitution,,False,,,T. Correia,A. Hainaut,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,71,,substitution,,True,,,J. Fazzini,A. Romano,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,71,,card,T. Bašić,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,72,,substitution,,False,,,K. Pérez,T. Bašić,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,79,,substitution,,False,,,M. Moreno,A. Bella-Kotchap,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,81,,substitution,,True,,,A. Sugamele,M. Nzola,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,81,,substitution,,True,,,Y. Massolin,D. Maldini,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,89,,substitution,,True,,,K. Carlos,M. Adopo,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,89,,substitution,,True,,,A. Fadera,N. Grandu,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,90,,period,,,,,,,FT,,0,0
+italia_serie_a_2026_2027,2026-12-12,15,Cagliari,Venezia,0,0,90,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,31,,goal,L. Ferguson,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,34,,card,N. Casale,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,45,,period,,,,,,,HT,,0,1
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,46,,substitution,,True,,,Y. Couto,M. Baturina,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,46,,substitution,,True,,,Á. Valle,Kaiki,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,51,,card,J. Addai,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,53,,substitution,,True,,,A. Diao,J. Addai,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,60,,substitution,,False,,,F. Bernardeschi,R. Orsolini,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,60,,substitution,,False,,,E. Helland,N. Casale,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,63,,substitution,,True,,,M. Perrone,S. Ricci,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,66,,card,T. Pobega,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,70,,substitution,,False,,,N. Moro,T. Pobega,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,70,,substitution,,False,,,R. Alhassane,J. Miranda,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,70,,goal,J. Ramón,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,76,,goal,Á. Valle,True,,,,,,,2,1
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,83,,substitution,,False,,,M. Libra,L. Ferguson,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,89,,substitution,,True,,,I. Smolčić,N. Paz,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,90,,period,,,,,,,FT,,2,1
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,90,2,card,A. Theate,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Como,Bologna,2,1,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,10,,card,K. N’Dri,True,yellow,Persistent fouling,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,19,,card,J. Monteiro,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,30,,card,D. Veiga,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,34,,goal,K. Thorstvedt,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,40,,card,I. Van der Brempt,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,44,,varDecision,A. Laurienté,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,45,,period,,,,,,,HT,,0,1
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,46,,substitution,,True,,,A. Fatah,J. Monteiro,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,66,,card,R. Obrador,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,69,,substitution,,True,,,S. Fofana,O. Ngom,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,72,,substitution,,False,,,B. Domínguez,A. Laurienté,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,72,,substitution,,False,,,J. Doig,R. Obrador,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,74,,substitution,,True,,,N. Štulić,W. Geubbels,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,74,,substitution,,True,,,P. Esteban,L. Coulibaly,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,75,,card,B. Domínguez,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,78,,substitution,,False,,,S. Cinquegrano,D. Berardi,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,88,,substitution,,False,,,L. Lipani,N. Matić,,,,
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,90,,period,,,,,,,FT,,0,1
+italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,90,,injuryTime,,,,,,,,5,,

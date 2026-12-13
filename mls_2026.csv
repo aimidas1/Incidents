@@ -10693,3 +10693,37 @@ mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,89,,card,N.
 mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,90,,period,,,,,,,FT,,4,2
 mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,90,4,card,Y. Takaoka,True,yellow,Time wasting,,,,,,
 mls_2026,2026-12-06,227,Vancouver Whitecaps,San Jose Earthquakes,4,2,90,,injuryTime,,,,,,,,7,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,13,,goal,A. Yusuf,True,,,,,,,1,0
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,35,,goal,P. Miller,True,,,,,,,2,0
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,45,,period,,,,,,,HT,,2,0
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,45,,injuryTime,,,,,,,,4,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,62,,card,D. Schnegg,False,yellow,Foul,,,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,64,,substitution,,False,,,R. Aloko,L. Abada,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,64,,substitution,,False,,,B. Bronico,D. Diani,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,66,,substitution,,False,,,W. Cleary,N. Byrne,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,79,,substitution,,True,,,D. Gazdag,I. Feingold,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,79,,substitution,,True,,,M. Fofana,J. Wynder,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,81,,substitution,,False,,,H. Toffolo,D. Schnegg,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,81,,substitution,,False,,,L. D. L. Torre,A. Westwood,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,86,,card,M. Fofana,True,yellow,Foul,,,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,87,,substitution,,True,,,J. Yueill,J. Harrison,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,90,,period,,,,,,,FT,,2,0
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,90,1,substitution,,True,,,L. Langoni,C. Gil,,,,
+mls_2026,2026-12-12,183,New England Revolution,Charlotte FC,2,0,90,,injuryTime,,,,,,,,4,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,7,,goal,B. White,True,,,,,,,1,0
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,45,,period,,,,,,,HT,,1,0
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,45,,injuryTime,,,,,,,,1,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,50,,substitution,,True,,,O. Larraz,J. Badwal,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,62,,goal,B. White,True,,,,,,,2,0
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,67,,substitution,,True,,,E. Sabbi,B. White,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,70,,card,D. Polvara,False,yellow,Foul,,,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,71,,substitution,,False,,,D. Downs,S. Becher,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,71,,substitution,,False,,,J. Sang-bin,T. Totland,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,85,,substitution,,False,,,T. Ostrák,D. Edelman,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,86,,card,O. Larraz,True,yellow,Foul,,,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,88,,substitution,,True,,,C. T. Sabaly,R. Gauld,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,88,,substitution,,True,,,Y. Diaby,B. Quiñonez,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,90,,period,,,,,,,FT,,2,0
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,90,5,card,C. Durkin,False,red,Violent conduct,,,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,90,5,card,J. Sang-bin,False,yellow,Foul,,,,,,
+mls_2026,2026-12-13,217,Vancouver Whitecaps,St.Louis City,2,0,90,,injuryTime,,,,,,,,6,,

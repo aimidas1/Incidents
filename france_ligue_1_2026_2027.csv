@@ -2411,3 +2411,98 @@ france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,87,,card,C. Cáss
 france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,90,,period,,,,,,,FT,,1,1
 france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,90,1,substitution,,True,,,C. Makosso,M. Senaya,,,,
 france_ligue_1_2026_2027,2026-12-11,14,AJ Auxerre,Toulouse,1,1,90,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,9,,card,E. Biumla,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,28,,substitution,,True,,,M. Louer,E. Biumla,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,31,,card,J. Lefort,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,37,,card,M. Louer,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,45,,period,,,,,,,HT,,1,0
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,45,4,card,M. D. Blanco,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,45,4,card,C. Arcus,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,45,1,goal,A. E. Ouazzani,True,,,,,,,1,0
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,45,,injuryTime,,,,,,,,7,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,46,,substitution,,False,,,Oso,M. D. Blanco,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,66,,substitution,,False,,,D. Lobao,P. Diop,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,66,,substitution,,False,,,S. Nanasi,G. Reyna,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,67,,substitution,,True,,,D. Harouna,A. Sbai,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,67,,substitution,,True,,,P. Peter,A. E. Ouazzani,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,80,,card,Oso,False,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,80,,card,J. Mitchell,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,84,,substitution,,False,,,J. Ortega,M. Godo,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,87,,substitution,,False,,,S. Amo-Ameyaw,G. Yassine,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,90,,period,,,,,,,FT,,1,0
+france_ligue_1_2026_2027,2026-12-12,14,Angers,RC Strasbourg,1,0,90,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,18,,goal,J. Maja,True,,,,,,,1,0
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,22,,card,A. Touba,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,45,,period,,,,,,,HT,,1,0
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,45,,injuryTime,,,,,,,,2,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,52,,card,J. Vercruysse,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,58,,substitution,,False,,,W. Harhouz,D. Gueye,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,58,,substitution,,False,,,A. Rabillard,J. Vercruysse,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,63,,substitution,,True,,,I. Bouneb,K. Mizuta,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,67,,substitution,,False,,,E. Colas,D. Traore,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,67,,substitution,,False,,,N. Boissé,L. Buades,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,68,,substitution,,True,,,J. Mwanga,V. Sasso,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,68,,card,H. Dongopandji,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,70,,goal,I. Bouneb,True,,,,,,,2,0
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,76,,substitution,,True,,,A. Richardson,H. Dongopandji,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,76,,substitution,,False,,,H. Diallo,L. Mafouta,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,77,,substitution,,True,,,L. Moussier,J. Maja,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,77,,substitution,,True,,,S. Ebonog,R. Ndiaye,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,79,,card,A. Rabillard,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,80,,card,N. Boissé,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,90,,period,,,,,,,FT,,2,0
+france_ligue_1_2026_2027,2026-12-12,14,Le Havre,Le Mans,2,0,90,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,13,,goal,F. Sotoca,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,45,,period,,,,,,,HT,,0,1
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,45,,injuryTime,,,,,,,,1,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,53,,goal,S. Baidoo,False,,,,,,,0,2
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,64,,goal,J. Clauss,True,,,,,,,1,2
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,65,,substitution,,False,,,A.Sima,F. Ivanović,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,65,,substitution,,False,,,A. Haidara,A. Bulatović,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,67,,card,A. Seidu,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,71,,substitution,,True,,,I. Jansson,M. Amoura,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,71,,substitution,,True,,,A. Abdi,N. Nkounkou,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,72,,substitution,,True,,,M. Sanson,A. Witsel,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,80,,substitution,,False,,,R. Aguilar,S. Abdulhamid,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,86,,card,I. Ganiou,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,87,,substitution,,True,,,X. Mandza,D. Coulibaly,,,,
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,90,,period,,,,,,,FT,,1,2
+france_ligue_1_2026_2027,2026-12-12,14,OGC Nice,RC Lens,1,2,90,,injuryTime,,,,,,,,5,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,9,,varDecision,Vitinha,True,,,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,10,,goal,Vitinha,True,,,,,,,1,0
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,42,,goal,Q. Ndjantou,True,,,,,,,2,0
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,45,,period,,,,,,,HT,,2,0
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,45,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,46,,substitution,,False,,,J. Ikoné,I. Kebbal,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,46,,substitution,,False,,,Zabi,R. Matondo,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,56,,substitution,,False,,,M. Mbow,A. Camara,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,63,,substitution,,True,,,N. Mendes,L. Hernández,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,63,,substitution,,True,,,O. Dembélé,Q. Ndjantou,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,66,,card,Zabi,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,69,,substitution,,True,,,F. Ruiz,D. Fernández,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,70,,substitution,,True,,,M. Akliouche,F. Torres,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,76,,substitution,,True,,,J. Neves,Vitinha,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,77,,substitution,,False,,,V. Marchetti,P. Lees Melou,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,85,,substitution,,False,,,O. Sissoko,L. Sinayoko,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,90,,period,,,,,,,FT,,2,0
+france_ligue_1_2026_2027,2026-12-12,14,Paris Saint-Germain,Paris FC,2,0,90,,injuryTime,,,,,,,,4,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,5,,card,M. Diaz,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,21,,card,L. Zogbé,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,45,,period,,,,,,,HT,,0,0
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,45,,injuryTime,,,,,,,,1,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,62,,substitution,,True,,,P. Mboup,M. Baldé,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,62,,substitution,,True,,,N. Edjouma,J. Nonge,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,69,,card,J. Chotard,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,71,,substitution,,False,,,C. Batola,T. Nkada,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,74,,substitution,,True,,,K. Doumbia,G. Versini,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,74,,substitution,,True,,,K. Lala,L. Zogbé,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,75,,card,A. Mille,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,80,,substitution,,False,,,K. Diawara,M. Ifnaoui,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,84,,substitution,,True,,,D. N'Guessan,J. Chotard,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,88,,card,H. Picard,False,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,90,,period,,,,,,,FT,,0,1
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,90,10,goal,K. Diawara,False,,,,,,,0,1
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,90,10,card,K. Lala,True,yellow,Argument,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,90,8,card,B. Locko,True,yellow,Foul,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,90,7,varDecision,A. Mille,False,,,,,,,,
+france_ligue_1_2026_2027,2026-12-12,14,Stade Brestois,Troyes,0,1,90,,injuryTime,,,,,,,,4,,

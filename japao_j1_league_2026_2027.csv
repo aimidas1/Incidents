@@ -3495,3 +3495,58 @@ japao_j1_league_2026_2027,2026-12-06,18,Sanfrecce Hiroshima,Vissel Kobe,0,1,90,4
 japao_j1_league_2026_2027,2026-12-06,18,Sanfrecce Hiroshima,Vissel Kobe,0,1,90,,injuryTime,,,,,,,,5,,
 japao_j1_league_2026_2027,2026-12-06,18,Sanfrecce Hiroshima,Vissel Kobe,0,1,90,,card,B. Gaul,True,yellow,Argument,,,,,,
 japao_j1_league_2026_2027,2026-12-06,18,Sanfrecce Hiroshima,Vissel Kobe,0,1,90,,card,I. Ouchi,True,yellow,Argument,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,5,,goal,R. Sakata,True,,,,,,,1,0
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,33,,card,N. Lavi,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,45,,period,,,,,,,HT,,1,0
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,45,,injuryTime,,,,,,,,2,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,46,,substitution,,False,,,M. Duke,Y. Matsuo,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,46,,substitution,,False,,,H. Shimoda,N. Lavi,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,48,,goal,M. Duke,False,,,,,,,1,1
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,63,,goal,M. Duke,False,,,,,,,1,2
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,64,,substitution,,False,,,K. Sento,T. Nishimura,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,70,,substitution,,True,,,Y. Yokoyama,S. Uejo,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,83,,substitution,,False,,,S. Tajima,H. H. Mochizuki,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,88,,substitution,,True,,,K. Noborizato,H. Okuda,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,88,,substitution,,True,,,T. Takahashi,R. Sakata,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,90,,period,,,,,,,FT,,1,2
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,90,,substitution,,False,,,R. Kikuchi,D. Okamura,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Cerezo Osaka,Machida Zelvia,1,2,90,,injuryTime,,,,,,,,3,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,23,,goal,D. Hümmet,True,,,,,,,1,0
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,34,,card,S. Nakatani,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,45,,period,,,,,,,HT,,1,0
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,45,,injuryTime,,,,,,,,1,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,56,,substitution,,False,,,Y. Arai,Y. Fukuda,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,56,,substitution,,False,,,I. Someno,K. Ichimi,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,56,,substitution,,True,,,R. Hatsuse,S. Nakano,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,56,,substitution,,True,,,I. Jebali,R. Meshino,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,64,,substitution,,True,,,T. Kishimoto,T. Tono,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,64,,substitution,,True,,,T. Suzuki,Juanpe,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,70,,substitution,,False,,,K. Saito,R. Hirakawa,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,70,,substitution,,False,,,H. Yamami,R. Shirai,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,81,,card,S. Abe,True,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,82,,substitution,,False,,,S. Teranuma,I. Kumatoriya,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,88,,substitution,,True,,,S. Kurata,D. Hümmet,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,90,,period,,,,,,,FT,,1,0
+japao_j1_league_2026_2027,2026-12-12,19,Gamba Osaka,Tokyo Verdy,1,0,90,,injuryTime,,,,,,,,5,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,6,,goal,Thuler,False,,,,,,,0,1
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,15,,card,I. Takahashi,False,yellow,Foul,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,25,,goal,Y. Muto,False,,,,,,,0,2
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,27,,varDecision,Y. Muto,False,,,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,45,,period,,,,,,,HT,,0,2
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,45,,injuryTime,,,,,,,,2,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,46,,substitution,,True,,,R. Germain,O. Se-Hun,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,46,,substitution,,True,,,K. Kozuka,Y. Shimamoto,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,48,,goal,R. Germain,True,,,,,,,1,2
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,50,,goal,T. Fujii,True,,,,,,,2,2
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,56,,card,A. Lopes,False,yellow,Argument,,,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,71,,substitution,,False,,,N. Iino,J. Patric,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,71,,substitution,,False,,,Y. Goke,Y. Muto,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,71,,substitution,,False,,,R. Komatsu,A. Lopes,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,74,,goal,R. Germain,True,,,,,,,3,2
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,80,,substitution,,False,,,K. Nagato,Y. Ideguchi,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,82,,substitution,,True,,,K. Inoue,M. Brunetti,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,82,,substitution,,True,,,S. Park,T. Fujii,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,82,,substitution,,True,,,Y. Takahashi,Capixaba,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,86,,substitution,,False,,,K. Hamasaki,I. Takahashi,,,,
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,90,,period,,,,,,,FT,,3,2
+japao_j1_league_2026_2027,2026-12-12,19,Shimizu S-Pulse,Vissel Kobe,3,2,90,,injuryTime,,,,,,,,5,,

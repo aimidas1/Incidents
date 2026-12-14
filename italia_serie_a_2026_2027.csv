@@ -2948,3 +2948,95 @@ italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,78,,substitution,,Fals
 italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,88,,substitution,,False,,,L. Lipani,N. Matić,,,,
 italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,90,,period,,,,,,,FT,,0,1
 italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,8,,goal,C. Adams,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,14,,goal,N. Barella,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,29,,goal,R. Mandragora,False,,,,,,,1,2
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,45,,period,,,,,,,HT,,1,2
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,46,,substitution,,True,,,D. Spence,A. Diouf,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,50,,goal,L. Martínez,True,,,,,,,2,2
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,58,,substitution,,False,,,G. Simeone,C. Adams,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,59,,substitution,,False,,,P. Pellegri,D. Zapata,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,60,,goal,G. Simeone,False,,,,,,,2,3
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,62,,card,P. Comuzzo,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,62,,card,I. Abate,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,69,,substitution,,True,,,C. Jones,A. Stanković,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,69,,substitution,,True,,,H. Mkhitaryan,P. Sučić,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,75,,substitution,,False,,,K. Fitz-Jim,D. Bragança,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,78,,substitution,,True,,,A. Bonny,B. Pavard,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,84,,card,P. Comuzzo,False,yellowRed,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,87,,substitution,,False,,,E. Cömert,P. Pellegri,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,87,,substitution,,False,,,N. Fortini,K. Fitz-Jim,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,89,,goal,L. Martínez,True,,,,,,,3,3
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,90,,period,,,,,,,FT,,3,3
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,90,2,card,D. Spence,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,4,,goal,T. Noslin,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,31,,goal,D. Malen,False,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,39,,card,P. Dybala,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,42,,card,D. Leite,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,,period,,,,,,,HT,,1,1
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,6,card,L. Balerdi,False,yellow,,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,2,varDecision,M. Soulé,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,,card,G. P. Gasperini,False,red,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,46,,card,E. Ndicka,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,46,,substitution,,True,,,D. Doekhi,D. Leite,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,46,,substitution,,False,,,D. Ghilardi,N. Molina,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,68,,substitution,,True,,,N. Rovella,K. Taylor,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,68,,substitution,,True,,,M. Cancellieri,G. Isaksen,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,71,,card,M. Svilar,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,73,,goal,M. Zaccagni,True,,,,,,,2,1
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,78,,substitution,,False,,,M. de Roon,M. Koné,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,78,,substitution,,False,,,N. Pisilli,E. Lulli,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,78,,substitution,,True,,,A. Guðmundsson,M. Zaccagni,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,78,,substitution,,True,,,L. Pellegrini,N. Tavares,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,80,,card,M. Hermoso,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,82,,substitution,,False,,,R. Mora,M. Hermoso,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,84,,card,O. Provstgaard,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,86,,substitution,,False,,,S. Castro,P. Dybala,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,90,,period,,,,,,,FT,,2,1
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,90,4,card,L. Pellegrini,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,90,4,card,S. Castro,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,90,,card,N. Rovella,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,11,,card,Á. Jiménez,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,38,,goal,N. Elphege,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,43,,card,J. Mário,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,44,,card,P. Almqvist,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,46,,substitution,,False,,,A. Njie,A. Atta,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,58,,substitution,,True,,,D. Romero,M. Frigan,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,65,,substitution,,False,,,W. Gnonto,C. Ndour,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,65,,substitution,,False,,,Dodô,J. Mário,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,67,,card,A. Ndiaye,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,69,,substitution,,True,,,C. Ordoñez,M. Keita,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,69,,substitution,,True,,,B. Cremaschi,P. Almqvist,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,77,,penalty_missed,F. Mastantuono,False,,saved,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,81,,card,A. Bernabé,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,83,,substitution,,True,,,S. Britschgi,A. Bernabé,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,83,,substitution,,True,,,V. Sierro,H. Nicolussi Caviglia,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,84,,substitution,,False,,,Beto,F. Mastantuono,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,87,,card,D. Romero,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,90,,period,,,,,,,FT,,1,0
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,90,1,card,E. Valeri,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Parma,Fiorentina,1,0,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,21,,substitution,,True,,,B. Badiashile,S. Beukema,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,45,,period,,,,,,,HT,,0,0
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,46,,goal,C. Pulišić,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,46,,substitution,,True,,,M. Politano,Giovane,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,52,,goal,S. McTominay,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,61,,substitution,,True,,,F. Anguissa,K. De Bruyne,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,66,,substitution,,False,,,D. Bartesaghi,F. Tomori,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,66,,substitution,,False,,,A. Cisse,O. Hutchinson,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,72,,substitution,,True,,,S. Lobotka,B. Gilmour,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,72,,substitution,,True,,,A. Santos,N. Lang,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,73,,card,M. Olivera,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,80,,substitution,,False,,,A. Jashari,Y. Musah,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,80,,substitution,,False,,,S. Diawara,M. Gila,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,,period,,,,,,,FT,,1,1
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,5,card,G. Ramos,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,2,card,L. Modrić,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,,injuryTime,,,,,,,,3,,

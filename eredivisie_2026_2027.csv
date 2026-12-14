@@ -2697,7 +2697,6 @@ eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,84,,substitution
 eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,85,,substitution,,False,,,I. Henstra,D. E. Bouah,,,,
 eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,90,,period,,,,,,,FT,,2,1
 eredivisie_2026_2027,2026-12-06,15,SC Heerenveen,SC Cambuur,2,1,90,,injuryTime,,,,,,,,5,,
-eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,6,,goal,Y. Cathline,True,,,,,,,1,0
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,25,,varDecision,D. v. d. Berg,True,,,,,,,,
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,35,,varDecision,N. Panagiotou,True,,,,,,,,
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,36,,card,D. Buijs,False,yellow,Argument,,,,,,
@@ -2706,6 +2705,7 @@ eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,45,2,card,S. V
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,45,,injuryTime,,,,,,,,3,,
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,46,,substitution,,False,,,N. d. Groot,K. Peterson,,,,
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,59,,card,S. 't Zand,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,6,,goal,Y. Cathline,True,,,,,,,1,0
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,60,,substitution,,True,,,Á. Alarcón,N. Amrabat,,,,
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,71,,substitution,,True,,,A. Stepanov,S. v. Duijn,,,,
 eredivisie_2026_2027,2026-12-12,16,FC Utrecht,Fortuna Sittard,1,0,71,,substitution,,True,,,K. Paredes,D. v. d. Berg,,,,
@@ -2758,3 +2758,107 @@ eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,,period,
 eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,2,substitution,,True,,,M. Farji,J. Trenskow,,,,
 eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,2,substitution,,True,,,L. Machine,L. Smans,,,,
 eredivisie_2026_2027,2026-12-12,16,SC Heerenveen,Go Ahead Eagles,3,0,90,,injuryTime,,,,,,,,2,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,14,,goal,J. Brandt,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,42,,card,Y. Baas,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,45,,period,,,,,,,HT,,1,0
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,46,,substitution,,False,,,F. Kvam,I. Henstra,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,47,,goal,M. Costarelli,False,,,,,,,1,1
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,56,,substitution,,True,,,O. Edvardsen,J. Brandt,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,64,,substitution,,True,,,A. Ouazane,O. Gloukh,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,65,,substitution,,False,,,E. Apkakou,D. Visser,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,65,,substitution,,True,,,Y. Bissouma,R. Bounida,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,73,,card,Y. Bissouma,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,79,,goal,O. Edvardsen,True,,,,,,,2,1
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,80,,substitution,,False,,,S. Bouhoudane,N. Binder,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,83,,card,I. Baouf,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,84,,card,I. Baouf,False,yellowRed,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,84,,substitution,,False,,,W. Kooistra,D. E. Bouah,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,87,,card,W. Kooistra,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,88,,substitution,,True,,,M. Abdalla,D. Klaassen,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,90,,period,,,,,,,FT,,2,1
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,90,3,card,M. Paes,True,yellow,Time wasting,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AFC Ajax,SC Cambuur,2,1,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,28,,varDecision,N. Lebreton,False,,,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,30,,card,D. Geiger,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,32,,goal,B. Linssen,False,,,,,,,0,1
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,33,,card,M. Chávez,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,45,,period,,,,,,,HT,,0,1
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,46,,substitution,,True,,,B. Kovács,M. Meerdink,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,46,,substitution,,True,,,M. De Wit,M. Chávez,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,64,,card,N. Lebreton,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,65,,substitution,,True,,,D. Kasius,J. Clasie,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,71,,substitution,,True,,,J. Hartog,E. Dijkstra,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,73,,substitution,,False,,,D. Fonville,B. Linssen,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,75,,card,M. Bakker,False,yellow,Time wasting,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,77,,card,C. Bischoff,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,85,,substitution,,False,,,W. Willumsson,D. Geiger,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,85,,substitution,,False,,,K. Kers,A. Tahaui,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,85,,substitution,,True,,,V. Byskov,W. Goes,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,89,,card,M. De Wit,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,90,,period,,,,,,,FT,,0,1
+eredivisie_2026_2027,2026-12-13,16,AZ Alkmaar,NEC Nijmegen,0,1,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,3,,goal,J. Ondrejka,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,20,,substitution,,False,,,J. Moder,O. Targhalline,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,23,,card,G. Read,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,25,,goal,B. Darri Willumsson,True,,,,,,,2,0
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,29,,card,J. Moder,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,31,,goal,J. Ondrejka,True,,,,,,,3,0
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,40,,goal,G. Zechiël,False,,,,,,,3,1
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,45,,period,,,,,,,HT,,3,2
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,45,3,varDecision,M. Mármol,False,,,,,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,45,2,goal,M. Mármol,False,,,,,,,3,2
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,45,,injuryTime,,,,,,,,2,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,47,,goal,A. Hadj Moussa,False,,,,,,,3,3
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,51,,card,W. Prins,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,58,,goal,T. v. Bergen,True,,,,,,,4,3
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,59,,card,G. Zechiël,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,61,,substitution,,True,,,T. Mercera,W. Prins,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,62,,substitution,,False,,,G. Borges,L. Valente,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,62,,substitution,,False,,,S. v. Persie,N. Ferri,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,71,,substitution,,False,,,T. van den Elshout,G. Smal,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,71,,substitution,,False,,,S. Steijn,C. Vanhoutte,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,77,,substitution,,True,,,R. Metu,P. Clement,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,77,,substitution,,True,,,M. Rente,T. Land,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,84,,goal,T. v. Bergen,True,,,,,,,5,3
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,86,,substitution,,True,,,A. Nordin,J. Ondrejka,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,86,,substitution,,True,,,J. Dillema,T. d. Jonge,,,,
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,87,,goal,B. Darri Willumsson,True,,,,,,,6,3
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,90,,period,,,,,,,FT,,6,5
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,90,4,goal,S. Steijn,False,,,,,,,6,5
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,90,,goal,J. Moder,False,,,,,,,6,4
+eredivisie_2026_2027,2026-12-13,16,FC Groningen,Feyenoord,6,5,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,26,,goal,G. Til,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,28,,card,N. Shenkman,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,29,,goal,R. Pepi,True,,,,,,,2,0
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,45,,period,,,,,,,HT,,2,0
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,63,,substitution,,True,,,A. Santos,R. van Bommel,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,63,,substitution,,True,,,S. Lammers,G. Til,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,64,,substitution,,False,,,R. Mendes,N. Þórisson,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,65,,card,A. Martha,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,73,,card,S. Dest,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,75,,substitution,,True,,,N. Fernandez,K. Sano,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,76,,substitution,,True,,,K. Sildillia,F. Kostić,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,79,,card,N. Fernandez,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,81,,substitution,,False,,,P. Aning,J. Hardeveld,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,81,,substitution,,False,,,H. Kuster,N. Shenkman,,,,
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,82,,goal,R. Pepi,True,,,,,,,3,0
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,90,,period,,,,,,,FT,,4,1
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,90,3,goal,R. Pepi,True,,,,,,,4,1
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,90,,goal,R. Mendes,False,,,,,,,3,1
+eredivisie_2026_2027,2026-12-13,16,PSV Eindhoven,SC Telstar,4,1,90,,injuryTime,,,,,,,,2,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,40,,card,D. Haen,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,45,,period,,,,,,,HT,,0,0
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,54,,card,C. Twigt,True,yellow,Argument,,,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,60,,substitution,,True,,,J. Slory,V. van Crooij,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,60,,substitution,,True,,,J. Schuurman,E. Gürbüz,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,63,,substitution,,False,,,J. Bal,D. van Mieghem,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,63,,substitution,,False,,,M. Jimenez,J. Žambůrek,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,69,,card,P. Mulder,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,71,,substitution,,False,,,S. Sylla,M. Waem,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,83,,substitution,,True,,,A. Culum,C. Twigt,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,83,,card,Y. Eduardo,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,90,,period,,,,,,,FT,,0,0
+eredivisie_2026_2027,2026-12-13,16,Willem II Tilburg,ADO Den Haag,0,0,90,,injuryTime,,,,,,,,3,,

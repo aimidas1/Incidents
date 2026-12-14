@@ -4340,6 +4340,13 @@ k_league_1_2026,2026-12-09,29,Seoul E-Land FC,Gwangju FC,1,1,69,,substitution,,T
 k_league_1_2026,2026-12-09,29,Seoul E-Land FC,Gwangju FC,1,1,69,,substitution,,True,,,H. Kim,Gabriel Santos,,,,
 k_league_1_2026,2026-12-09,29,Seoul E-Land FC,Gwangju FC,1,1,83,,card,J. Iredale,False,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-09,29,Seoul E-Land FC,Gwangju FC,1,1,90,,period,,,,,,,FT,,1,1
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,100,,substitution,,False,,,H. Kim,J. Seo,,,,
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,100,,substitution,,True,,,J. Jeong,João Pedro,,,,
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,100,,substitution,,True,,,Y. Je-ho,K. Choi,,,,
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,105,,card,A. D. B. Loua,True,yellow,Foul,,,,,,
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,106,,substitution,,False,,,P. Jae-Hwan,H. Son,,,,
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,108,,card,S. Y. Kwon,True,yellow,Foul,,,,,,
+k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,120,,period,,,,,,,ET,,2,1
 k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,45,,period,,,,,,,HT,,0,0
 k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,49,,card,P. Chang-Hwan,False,yellow,Foul,,,,,,
 k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,58,,substitution,,True,,,Seung-un Ha,M. Moon,,,,
@@ -4353,10 +4360,3 @@ k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,90,2,goal,J. Baek,T
 k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,90,1,substitution,,False,,,S. Hong,Euller,,,,
 k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,90,,card,Euller,False,yellow,Argument,,,,,,
 k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,93,,goal,J. Iredale,True,,,,,,,2,1
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,100,,substitution,,False,,,H. Kim,J. Seo,,,,
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,100,,substitution,,True,,,J. Jeong,João Pedro,,,,
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,100,,substitution,,True,,,Y. Je-ho,K. Choi,,,,
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,105,,card,A. D. B. Loua,True,yellow,Foul,,,,,,
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,106,,substitution,,False,,,P. Jae-Hwan,H. Son,,,,
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,108,,card,S. Y. Kwon,True,yellow,Foul,,,,,,
-k_league_1_2026,2026-12-12,29,Gwangju FC,Seoul E-Land FC,1,1,120,,period,,,,,,,ET,,2,1

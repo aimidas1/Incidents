@@ -10744,6 +10744,12 @@ argentina_primera_division_2026,2026-12-07,28,Rosario Central,Boca Juniors,2,0,8
 argentina_primera_division_2026,2026-12-07,28,Rosario Central,Boca Juniors,2,0,90,,period,,,,,,,FT,,2,0
 argentina_primera_division_2026,2026-12-07,28,Rosario Central,Boca Juniors,2,0,90,2,card,E. Coronel,True,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-12-07,28,Rosario Central,Boca Juniors,2,0,90,,injuryTime,,,,,,,,4,,
+argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,100,,substitution,,True,,,G. Fernández,V. Pizarro,,,,
+argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,103,,substitution,,False,,,F. Ortega,M. Acuña,,,,
+argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,105,,injuryTime,,,,,,,,1,,
+argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,106,,substitution,,False,,,L. Silva,T. Andrada,,,,
+argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,110,,substitution,,False,,,R. Borré,S. Espíndola,,,,
+argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,120,,period,,,,,,,ET,,0,0
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,18,,card,A. Sández,True,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,45,,period,,,,,,,HT,,0,0
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,45,,injuryTime,,,,,,,,1,,
@@ -10761,10 +10767,4 @@ argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,90
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,90,4,card,I. Ovando,True,yellow,Foul,,,,,,
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,90,,injuryTime,,,,,,,,7,,
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,96,,substitution,,False,,,L. Pereyra,T. Galván,,,,
-argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,100,,substitution,,True,,,G. Fernández,V. Pizarro,,,,
-argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,103,,substitution,,False,,,F. Ortega,M. Acuña,,,,
-argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,105,,injuryTime,,,,,,,,1,,
-argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,106,,substitution,,False,,,L. Silva,T. Andrada,,,,
-argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,110,,substitution,,False,,,R. Borré,S. Espíndola,,,,
-argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,120,,period,,,,,,,ET,,0,0
 argentina_primera_division_2026,2026-12-12,29,Rosario Central,River Plate,0,0,999,,period,,,,,,,PEN,,2,4

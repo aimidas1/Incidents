@@ -3536,3 +3536,30 @@ liga_mx_apertura_2026,2026-12-11,29,Cruz Azul,CD Guadalajara,2,1,90,10,card,O. G
 liga_mx_apertura_2026,2026-12-11,29,Cruz Azul,CD Guadalajara,2,1,90,4,substitution,,True,,,L. Romero,G. Fernández,,,,
 liga_mx_apertura_2026,2026-12-11,29,Cruz Azul,CD Guadalajara,2,1,90,4,substitution,,False,,,K. Castañeda,H. Camberos,,,,
 liga_mx_apertura_2026,2026-12-11,29,Cruz Azul,CD Guadalajara,2,1,90,,injuryTime,,,,,,,,6,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,15,,substitution,,True,,,B. Gutiérrez,L. Romo,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,29,,card,D. Campillo,True,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,30,,card,A. Palavecino,False,yellow,Foul,,,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,45,,period,,,,,,,HT,,0,0
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,50,,goal,J. Castillo,True,,,,,,,1,0
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,57,,substitution,,False,,,G. Fernández,A. Montaño,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,57,,substitution,,False,,,O. Campos,N. Ibáñez,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,67,,substitution,,False,,,J. Márquez,C. Rotondi,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,72,,substitution,,True,,,S. Sandoval,R. Marín,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,79,,card,A. Mozo,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,79,,card,B. González,True,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,80,,card,O. Ebere,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,81,,substitution,,True,,,J. Hernández,Á. Sepúlveda,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,81,,substitution,,True,,,K. Castañeda,E. Alvarez,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,81,,substitution,,True,,,D. Aguirre,L. G. Rey,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,90,,period,,,,,,,FT,,1,0
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,90,,injuryTime,,,,,,,,4,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,91,,substitution,,False,,,L. Romero,A. Mozo,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,93,,goal,J. Paradela,False,,,,,,,1,1
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,95,,substitution,,True,,,J. Carrillo,B. González,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,99,,substitution,,False,,,O. Ebere,J. Paradela,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,100,,substitution,,False,,,G. Piovi,A. Palavecino,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,105,,card,L. Romero,False,yellow,Argument,,,,,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,105,,injuryTime,,,,,,,,2,,
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,107,,goal,R. Alvarado,True,,,,,,,2,1
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,120,,period,,,,,,,ET,,2,1
+liga_mx_apertura_2026,2026-12-14,29,CD Guadalajara,Cruz Azul,1,0,999,,period,,,,,,,PEN,,3,4

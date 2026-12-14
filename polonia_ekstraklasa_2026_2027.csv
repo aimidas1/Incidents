@@ -3109,8 +3109,8 @@ polonia_ekstraklasa_2026_2027,2026-12-11,18,Wisła Płock,Raków Częstochowa,1,
 polonia_ekstraklasa_2026_2027,2026-12-11,18,Wisła Płock,Raków Częstochowa,1,2,82,,substitution,,False,,,Á. Molnár,I. Brusberg,,,,
 polonia_ekstraklasa_2026_2027,2026-12-11,18,Wisła Płock,Raków Częstochowa,1,2,90,,period,,,,,,,FT,,1,2
 polonia_ekstraklasa_2026_2027,2026-12-11,18,Wisła Płock,Raków Częstochowa,1,2,90,,injuryTime,,,,,,,,4,,
-polonia_ekstraklasa_2026_2027,2026-12-12,18,Motor Lublin,Widzew Łódź,1,3,3,,goal,F. Álvarez,False,,,,,,,0,1
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Motor Lublin,Widzew Łódź,1,3,29,,card,F. Luberecki,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-12,18,Motor Lublin,Widzew Łódź,1,3,3,,goal,F. Álvarez,False,,,,,,,0,1
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Motor Lublin,Widzew Łódź,1,3,31,,goal,K. Świderski,False,,,,,,,0,2
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Motor Lublin,Widzew Łódź,1,3,45,,period,,,,,,,HT,,0,2
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Motor Lublin,Widzew Łódź,1,3,45,,injuryTime,,,,,,,,3,,
@@ -3167,3 +3167,68 @@ polonia_ekstraklasa_2026_2027,2026-12-12,18,Śląsk Wrocław,Górnik Zabrze,1,1,
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Śląsk Wrocław,Górnik Zabrze,1,1,90,2,substitution,,True,,,A. T. Andersson,P. Samiec-Talar,,,,
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Śląsk Wrocław,Górnik Zabrze,1,1,90,1,substitution,,False,,,K. Semik,K. Urbański,,,,
 polonia_ekstraklasa_2026_2027,2026-12-12,18,Śląsk Wrocław,Górnik Zabrze,1,1,90,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,16,,goal,L. Klemenz,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,42,,goal,A. Jędrych,True,,,,,,,2,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,45,,period,,,,,,,HT,,2,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,58,,substitution,,False,,,E. Youan,M. Kuziemka,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,58,,card,L. Klemenz,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,59,,substitution,,False,,,V. Meseguer,M. Božić,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,63,,goal,I. Shkurin,True,,,,,,,3,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,65,,goal,E. Marković,True,,,,,,,4,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,67,,substitution,,False,,,J. Guillemenot,M. Carbo,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,69,,goal,E. Marković,True,,,,,,,5,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,70,,substitution,,True,,,B. Galán,M. Wdowiak,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,70,,substitution,,True,,,M. Olsen,L. Klemenz,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,77,,substitution,,True,,,J. Kokosinski,I. Shkurin,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,77,,substitution,,True,,,E. Jirka,M. Wasielewski,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,78,,goal,E. Youan,False,,,,,,,5,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,82,,card,R. Giger,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,85,,substitution,,True,,,K. Lukasiak,M. Kowalczyk,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,86,,goal,Á. Rodado,False,,,,,,,5,2
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,87,,substitution,,False,,,O. Plawiński,F. Duarte,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,87,,substitution,,False,,,R. Mikulec,J. Krzyzanowski,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,89,,varDecision,Á. Rodado,False,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,90,,period,,,,,,,FT,,5,3
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,90,,goal,Á. Rodado,False,,,,,,,5,3
+polonia_ekstraklasa_2026_2027,2026-12-13,18,GKS Katowice,Wisła Kraków,5,3,90,,injuryTime,,,,,,,,4,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,2,,goal,D. Piła,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,25,,goal,M. Ishak,False,,,,,,,1,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,43,,goal,M. Ishak,False,,,,,,,1,2
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,45,,period,,,,,,,HT,,1,2
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,45,,injuryTime,,,,,,,,8,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,46,,substitution,,False,,,G. Berggren,A. Sayyad,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,46,,substitution,,False,,,L. Palma,L. Bengtsson,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,56,,goal,R. Murawski,False,,,,,,,1,3
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,58,,substitution,,False,,,D. Håkans,P. Wålemark,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,61,,substitution,,True,,,A. Al-Ammari,B. Selan,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,61,,substitution,,True,,,S. Ltaief,D. Piła,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,65,,substitution,,False,,,Y. Agnero,M. Ishak,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,72,,card,A. Vuković,True,yellow,Argument,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,76,,substitution,,False,,,K. Delikat,P. Rodríguez,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,78,,substitution,,True,,,M. Berte,M. Minchev,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,79,,varDecision,L. S. Nordås,True,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,88,,goal,L. Palma,False,,,,,,,1,4
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,90,,period,,,,,,,FT,,1,4
+polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,90,,injuryTime,,,,,,,,5,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,4,,goal,D. Bąk,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,11,,card,A. Konstantopoulos,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,27,,goal,J. Imaz,False,,,,,,,1,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,45,,period,,,,,,,HT,,1,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,45,,card,Z. Zalewski,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,45,,injuryTime,,,,,,,,2,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,55,,substitution,,False,,,N. Wojtuszek,K. Szmyt,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,55,,substitution,,False,,,O. Sow,Z. Zalewski,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,58,,substitution,,True,,,M. Stępiński,D. Bąk,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,58,,substitution,,True,,,S. Gustafson,M. Remacle,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,67,,substitution,,False,,,Y. Kobayashi,A. Konstantopoulos,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,67,,substitution,,False,,,A. Ćirković,R. Conceição,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,74,,substitution,,True,,,K. Ciszek,D. Błanik,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,84,,varDecision,A. Ćirković,False,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,85,,card,A. Ćirković,False,red,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,87,,substitution,,False,,,C. Polak,J. Imaz,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,89,,goal,C. Mena,True,,,,,,,2,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,,period,,,,,,,FT,,2,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,4,card,F. Klynge,False,yellow,Argument,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,1,substitution,,True,,,Nono,K. Jakubczyk,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,1,substitution,,True,,,B. Smolarczyk,C. Mena,,,,
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,,card,C. Mena,True,yellow,,,,,,,

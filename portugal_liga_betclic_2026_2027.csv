@@ -2607,7 +2607,6 @@ portugal_liga_betclic_2026_2027,2026-12-13,14,FC Porto,CF Estrela Amadora,3,2,90
 portugal_liga_betclic_2026_2027,2026-12-13,14,FC Porto,CF Estrela Amadora,3,2,90,5,card,W. Gomes,True,yellow,Time wasting,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,FC Porto,CF Estrela Amadora,3,2,90,,substitution,,False,,,H. Poniewas,Luan Patrick,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,FC Porto,CF Estrela Amadora,3,2,90,,injuryTime,,,,,,,,4,,
-portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,9,,goal,S. Chipyoka,True,,,,,,,1,0
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,11,,goal,G. Koutsias,False,,,,,,,1,1
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,19,,card,G. Liberato,True,yellow,Foul,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,42,,card,D. Pinto,True,yellow,Foul,,,,,,
@@ -2629,6 +2628,7 @@ portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,75,,subs
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,76,,substitution,,False,,,U. Abubakar,G. Koutsias,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,76,,substitution,,False,,,M. Peña,P. Santos,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,87,,substitution,,True,,,Landerson,T. Andrade,,,,
+portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,9,,goal,S. Chipyoka,True,,,,,,,1,0
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,90,,period,,,,,,,FT,,2,2
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,90,3,card,K. Monteiro,True,yellow,Foul,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,Moreirense,Famalicão,2,2,90,,card,N. John,True,yellow,Foul,,,,,,
@@ -2655,3 +2655,28 @@ portugal_liga_betclic_2026_2027,2026-12-13,14,Vitória SC,FC Alverca,2,1,90,6,ca
 portugal_liga_betclic_2026_2027,2026-12-13,14,Vitória SC,FC Alverca,2,1,90,4,card,S. Gómez,False,yellow,Argument,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,Vitória SC,FC Alverca,2,1,90,,injuryTime,,,,,,,,6,,
 portugal_liga_betclic_2026_2027,2026-12-13,14,Vitória SC,FC Alverca,2,1,90,,card,M. Mitrović,True,red,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,19,,card,G. Prestianni,True,yellow,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,23,,goal,A. Schjelderup,True,,,,,,,1,0
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,27,,varDecision,V. Pavlidis,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,30,,substitution,,False,,,B. Arrey-Mbi,A. L. Barišić,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,37,,card,S. Dahl,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,45,,period,,,,,,,HT,,1,0
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,45,,injuryTime,,,,,,,,3,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,51,,goal,P. Víctor,False,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,56,,card,Gabriel Silva,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,58,,goal,C. Echeverri,True,,,,,,,2,1
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,61,,card,V. Gómez,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,62,,goal,R. Horta,False,,,,,,,2,2
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,64,,substitution,,False,,,V. Carvalho,J. Moutinho,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,64,,substitution,,False,,,F. Costa,Gabriel Silva,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,68,,card,P. Víctor,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,73,,substitution,,True,,,D. Lukebakio,A. Schjelderup,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,73,,substitution,,True,,,R. Silva,C. Echeverri,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,76,,substitution,,True,,,G. Sudakov,F. Aursnes,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,83,,substitution,,False,,,D. Rodrigues,J. Milošević,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,83,,substitution,,False,,,F. Navarro,P. Víctor,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,,period,,,,,,,FT,,3,2
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,7,substitution,,True,,,J. Kamiński,G. Prestianni,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,5,goal,J. Palhinha,True,,,,,,,3,2
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,4,card,B. Fontes,False,yellow,Time wasting,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,,injuryTime,,,,,,,,5,,

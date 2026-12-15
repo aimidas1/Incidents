@@ -3210,9 +3210,9 @@ polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,79,,var
 polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,88,,goal,L. Palma,False,,,,,,,1,4
 polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,90,,period,,,,,,,FT,,1,4
 polonia_ekstraklasa_2026_2027,2026-12-13,18,KS Cracovia,Lech Poznań,1,4,90,,injuryTime,,,,,,,,5,,
-polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,4,,goal,D. Bąk,True,,,,,,,1,0
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,11,,card,A. Konstantopoulos,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,27,,goal,J. Imaz,False,,,,,,,1,1
+polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,4,,goal,D. Bąk,True,,,,,,,1,0
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,45,,period,,,,,,,HT,,1,1
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,45,,card,Z. Zalewski,False,yellow,Foul,,,,,,
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,45,,injuryTime,,,,,,,,2,,
@@ -3232,3 +3232,27 @@ polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Biały
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,1,substitution,,True,,,Nono,K. Jakubczyk,,,,
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,1,substitution,,True,,,B. Smolarczyk,C. Mena,,,,
 polonia_ekstraklasa_2026_2027,2026-12-13,18,MKS Korona Kielce,Jagiellonia Białystok,2,1,90,,card,C. Mena,True,yellow,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,33,,card,J. Rivas,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,45,,period,,,,,,,HT,,0,0
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,46,,substitution,,False,,,J. Ligocki,S. Łyczko,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,50,,card,M. Dziewiatowski,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,54,,varDecision,E. Twumasi,True,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,57,,goal,A. Katsantonis,True,,,,,,,1,0
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,61,,substitution,,False,,,D. Dąbrowski,M. Dziewiatowski,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,61,,substitution,,False,,,S. Kerk,C. Popielec,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,65,,varDecision,J. Rivas,True,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,66,,card,Z. Alomerović,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,67,,goal,A. Katsantonis,True,,,,,,,2,0
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,71,,substitution,,False,,,F. Szymczak,J. Kolan,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,71,,substitution,,False,,,M. Kosidis,L. Szabó,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,72,,varDecision,S. Kerk,False,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,74,,card,J. Czerwiński,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,75,,goal,S. Kerk,False,,,,,,,2,1
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,76,,substitution,,True,,,O. Lesniak,J. Łabojko,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,76,,substitution,,True,,,F. Borowski,E. Twumasi,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,80,,goal,A. Katsantonis,True,,,,,,,3,1
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,86,,substitution,,True,,,S. N. Ndimba,A. Katsantonis,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,90,,period,,,,,,,FT,,3,1
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,90,6,substitution,,True,,,L. Pitan,Q. Boisgard,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,90,6,substitution,,True,,,M. Kucharski,L. Sanca,,,,
+polonia_ekstraklasa_2026_2027,2026-12-14,18,Piast Gliwice,Zagłębie Lubin,3,1,90,,injuryTime,,,,,,,,6,,

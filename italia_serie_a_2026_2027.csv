@@ -2948,7 +2948,6 @@ italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,78,,substitution,,Fals
 italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,88,,substitution,,False,,,L. Lipani,N. Matić,,,,
 italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,90,,period,,,,,,,FT,,0,1
 italia_serie_a_2026_2027,2026-12-12,15,Lecce,Sassuolo,0,1,90,,injuryTime,,,,,,,,5,,
-italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,8,,goal,C. Adams,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,14,,goal,N. Barella,True,,,,,,,1,1
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,29,,goal,R. Mandragora,False,,,,,,,1,2
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,45,,period,,,,,,,HT,,1,2
@@ -2964,6 +2963,7 @@ italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,69,,substitution,,True,,
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,69,,substitution,,True,,,H. Mkhitaryan,P. Sučić,,,,
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,75,,substitution,,False,,,K. Fitz-Jim,D. Bragança,,,,
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,78,,substitution,,True,,,A. Bonny,B. Pavard,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,8,,goal,C. Adams,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,84,,card,P. Comuzzo,False,yellowRed,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,87,,substitution,,False,,,E. Cömert,P. Pellegri,,,,
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,87,,substitution,,False,,,N. Fortini,K. Fitz-Jim,,,,
@@ -2971,9 +2971,9 @@ italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,89,,goal,L. Martínez,Tr
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,90,,period,,,,,,,FT,,3,3
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,90,2,card,D. Spence,True,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-12-13,15,Inter,Torino,3,3,90,,injuryTime,,,,,,,,5,,
-italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,4,,goal,T. Noslin,True,,,,,,,1,0
 italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,31,,goal,D. Malen,False,,,,,,,1,1
 italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,39,,card,P. Dybala,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,4,,goal,T. Noslin,True,,,,,,,1,0
 italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,42,,card,D. Leite,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,,period,,,,,,,HT,,1,1
 italia_serie_a_2026_2027,2026-12-13,15,Lazio,AS Roma,2,1,45,6,card,L. Balerdi,False,yellow,,,,,,,
@@ -3040,3 +3040,42 @@ italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,,period,,,,,,,
 italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,5,card,G. Ramos,False,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,2,card,L. Modrić,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-13,15,SSC Napoli,AC Milan,1,1,90,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,28,,goal,E. Elmas,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,31,,card,M. Mitaj,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,45,1,card,G. Scalvini,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,56,,goal,N. Krstović,True,,,,,,,2,0
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,60,,substitution,,False,,,S. El Shaarawy,M. Ellertsson,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,66,,substitution,,True,,,Éderson,C. De Ketelaere,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,72,,substitution,,False,,,L. Venturino,K. Ehizibue,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,72,,substitution,,False,,,T. Baldanzi,D. Sow,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,75,,substitution,,True,,,L. Samardžić,F. Kessié,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,75,,substitution,,True,,,S. Kolašinac,D. Zappacosta,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,75,,substitution,,True,,,J. Rowe,E. Elmas,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,84,,substitution,,False,,,F. Meichtry,M. Frendrup,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,84,,substitution,,False,,,Vitinha,J. Messias,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,87,,substitution,,True,,,G. Scamacca,N. Krstović,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,90,,period,,,,,,,FT,,3,0
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,90,1,goal,G. Scamacca,True,,,,,,,3,0
+italia_serie_a_2026_2027,2026-12-14,15,Atalanta,Genoa,3,0,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,5,,card,K. Alajbegović,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,15,,card,J. Ziółkowski,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,35,,goal,N. Woltemade,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,40,,card,J. Robinson,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,63,,substitution,,False,,,P. Cutrone,J. Robinson,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,64,,substitution,,False,,,E. Zeballos,D. Mota,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,65,,substitution,,True,,,F. Gatti,P. Kalulu,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,65,,substitution,,True,,,N. González,F. Conceição,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,75,,substitution,,True,,,J. Boga,K. Alajbegović,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,77,,goal,I. Touré,False,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,84,,substitution,,False,,,S. Goglichidze,E. Kouadio,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,84,,substitution,,False,,,E. Akinsanmiro,L. Colombo,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,85,,card,I. Jurić,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,86,,substitution,,True,,,K. Yıldız,A. Cambiaso,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,86,,substitution,,True,,,J. Ekhator,Z. Çelik,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,87,,goal,F. Gatti,False,,,,,,,1,2
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,89,,substitution,,False,,,M. Foe Ondoa,G. Varela,,,,
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,90,,period,,,,,,,FT,,1,2
+italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,90,,injuryTime,,,,,,,,5,,

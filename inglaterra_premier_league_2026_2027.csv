@@ -2925,7 +2925,6 @@ inglaterra_premier_league_2026_2027,2026-12-12,15,Manchester City,Chelsea,3,3,90
 inglaterra_premier_league_2026_2027,2026-12-12,15,Manchester City,Chelsea,3,3,90,8,card,J. Henderson,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-12,15,Manchester City,Chelsea,3,3,90,4,card,P. Chavarría,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-12,15,Manchester City,Chelsea,3,3,90,,injuryTime,,,,,,,,11,,
-inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,9,,goal,K. Havertz,True,,,,,,,1,0
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,32,,goal,J. Hill,False,,,,,,,1,1
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,45,,period,,,,,,,HT,,1,1
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,45,,injuryTime,,,,,,,,2,,
@@ -2942,6 +2941,7 @@ inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,75,,go
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,82,,substitution,,False,,,B. Gannon-Doak,Rayan,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,82,,substitution,,True,,,E. Eze,C. Tzolis,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,82,,substitution,,True,,,V. Gyökeres,K. Havertz,,,,
+inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,9,,goal,K. Havertz,True,,,,,,,1,0
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,90,,period,,,,,,,FT,,4,1
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,90,3,card,R. Christie,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Arsenal,Bournemouth,4,1,90,,substitution,,True,,,M. Lewis-Skelly,B. Guimarães,,,,
@@ -2968,7 +2968,6 @@ inglaterra_premier_league_2026_2027,2026-12-13,15,Brighton & Hove Albion,Everton
 inglaterra_premier_league_2026_2027,2026-12-13,15,Brighton & Hove Albion,Everton,2,1,90,2,card,C. Alcaraz,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Brighton & Hove Albion,Everton,2,1,90,,injuryTime,,,,,,,,4,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Brighton & Hove Albion,Everton,2,1,90,,card,D. Moyes,False,yellow,Unallowed field entering,,,,,,
-inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,7,,substitution,,False,,,J. Gomes,L. Goretzka,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,13,,goal,N. Jackson,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,18,,goal,J. Manzambi,False,,,,,,,0,2
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,33,,varDecision,I. Mbaye,False,,,,,,,,
@@ -2982,6 +2981,7 @@ inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,57,,substitution,,False,,,M. Cash,V. Lindelöf,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,65,,substitution,,True,,,M. Ephron,J. DaSilva,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,68,,card,G. Hamer,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,7,,substitution,,False,,,J. Gomes,L. Goretzka,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,73,,substitution,,True,,,Y. Gboho,T. Sakamoto,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,73,,substitution,,True,,,C. Yirenkyi,V. Torp,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Coventry City,Aston Villa,0,6,73,,substitution,,True,,,S. Cherif,B. Thomas-Asante,,,,
@@ -3029,3 +3029,26 @@ inglaterra_premier_league_2026_2027,2026-12-13,15,Sunderland,Nottingham Forest,2
 inglaterra_premier_league_2026_2027,2026-12-13,15,Sunderland,Nottingham Forest,2,2,90,,period,,,,,,,FT,,2,2
 inglaterra_premier_league_2026_2027,2026-12-13,15,Sunderland,Nottingham Forest,2,2,90,5,card,I. Sangaré,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-13,15,Sunderland,Nottingham Forest,2,2,90,,injuryTime,,,,,,,,5,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,10,,goal,A. Kinský,True,,,,,,,1,0
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,12,,card,M. Crooks,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,21,,card,O. McBurnie,True,yellow,,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,21,,goal,O. McBurnie,True,,,,,,,2,0
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,31,,card,J. Egan,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,45,,period,,,,,,,HT,,2,0
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,45,,injuryTime,,,,,,,,4,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,46,,substitution,,False,,,M. Senesi,T. Adarabioyo,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,51,,card,R. Giles,True,yellow,Time wasting,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,54,,card,M. Senesi,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,56,,substitution,,True,,,I. Ansah,O. McBurnie,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,68,,substitution,,True,,,M. Belloumi,R. Giles,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,69,,substitution,,True,,,B. Norton-Cuffy,S. Thomas,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,71,,substitution,,False,,,D. Udogie,A. Robertson,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,72,,substitution,,False,,,M. Tel,L. Williams-Barnett,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,78,,substitution,,True,,,J. Hjertø-Dahl,M. Crooks,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,78,,substitution,,True,,,L. Herrington,L. Coyle,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,80,,substitution,,False,,,O. Marmoush,J. Maddison,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,80,,substitution,,False,,,D. Kulusevski,A. Gray,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,90,,period,,,,,,,FT,,2,0
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,90,7,card,P. Porro,False,yellow,Argument,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,90,1,card,R. Bentancur,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-14,15,Hull City,Tottenham Hotspur,2,0,90,,injuryTime,,,,,,,,5,,

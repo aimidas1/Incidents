@@ -2716,13 +2716,13 @@ arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Ahli,Al-Ettifaq,3,1,90,3,ca
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Ahli,Al-Ettifaq,3,1,90,2,goal,I. Toney,True,,,,,,,3,1
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Ahli,Al-Ettifaq,3,1,90,1,card,M. Rodák,False,yellow,Other reason,,,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Ahli,Al-Ettifaq,3,1,90,,injuryTime,,,,,,,,4,,
-arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,4,,goal,J. Quiñones,False,,,,,,,0,1
-arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,6,,goal,M. Retegui,False,,,,,,,0,2
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,24,,card,M. H. Alqahtani,False,yellow,Foul,,,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,30,,goal,A. Diakite,True,,,,,,,1,2
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,38,,goal,J. Quiñones,False,,,,,,,1,3
+arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,4,,goal,J. Quiñones,False,,,,,,,0,1
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,45,,period,,,,,,,HT,,1,3
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,45,,injuryTime,,,,,,,,2,,
+arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,6,,goal,M. Retegui,False,,,,,,,0,2
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,64,,goal,J. Quiñones,False,,,,,,,1,4
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,70,,substitution,,False,,,T. Alammar,S. Suleiman,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,70,,substitution,,True,,,A. Pululu,A. Al-Dwehe,,,,
@@ -2737,3 +2737,69 @@ arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,78,,su
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,78,,substitution,,True,,,M. Konate,A. Bah,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,82,,substitution,,True,,,K. Abduljawad,B. Mugisha,,,,
 arabia_saudita_pro_league_2026_2027,2026-12-15,16,Al-Hazem,Al-Qadsiah,1,6,90,,period,,,,,,,FT,,1,6
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,19,,card,S. A. Shehri,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,30,,varDecision,M. Camara,False,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,35,,goal,L. Haraslín,True,,,,,,,1,0
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,45,,period,,,,,,,HT,,1,0
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,45,,injuryTime,,,,,,,,5,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,46,,substitution,,True,,,A. A. Khaibari,M. A. Shaqaq,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,46,,substitution,,True,,,Z. Youssef,A. A. Fawaz,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,46,,substitution,,False,,,Guga,S. A. Shehri,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,51,,card,C. Da Costa,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,63,,substitution,,True,,,M. Al-Sahihi,H. Essadak,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,69,,card,M. Al-Sahihi,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,71,,goal,Guga,False,,,,,,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,79,,substitution,,True,,,F. A. Abdulwahed,L. Haraslín,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,85,,card,M. Camara,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,86,,card,F. A. Abdulwahed,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,88,,substitution,,False,,,J. Domingues,M. Sawan,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,89,,goal,C. Da Costa,False,,,,,,,1,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,90,,period,,,,,,,FT,,1,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,90,6,card,J. Buckley,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,90,5,card,F. A. Abdulwahed,True,yellowRed,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,90,5,substitution,,True,,,S. Al-Shurafa,A. A. Suwailem,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fateh,Al-Kholood,1,2,90,,injuryTime,,,,,,,,5,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,8,,goal,M. Simakan,False,,,,,,,0,1
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,35,,goal,S. Costa,False,,,,,,,0,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,36,,substitution,,False,,,A. Yahya,N. A. Sharari,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,37,,card,A. Postecoglou,False,yellow,Argument,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,45,,period,,,,,,,HT,,1,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,45,1,goal,Lázaro,True,,,,,,,1,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,45,,injuryTime,,,,,,,,2,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,57,,card,A. Semedo,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,66,,goal,C. Ronaldo,False,,,,,,,1,3
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,66,,varDecision,C. Ronaldo,False,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,73,,goal,A. Semedo,True,,,,,,,2,3
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,78,,substitution,,False,,,A. Al-Hamdan,Ângelo,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,78,,card,M. A. Baqawi,True,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,81,,substitution,,True,,,N. Al-Harthi,A. A. Hussain,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,82,,goal,C. Ronaldo,False,,,,,,,2,4
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,86,,substitution,,False,,,A. Ghareeb,R. Al-Ghamdi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,86,,substitution,,False,,,A. Al-Khaibari,S. Costa,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,86,,substitution,,False,,,S. Al Naji,J. Félix,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,90,,period,,,,,,,FT,,2,4
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Fayha,Al-Nassr,2,4,90,,injuryTime,,,,,,,,4,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,10,,card,A. Al Oyayari,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,42,,goal,M. A. Taha,False,,,,,,,0,1
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,45,,period,,,,,,,HT,,0,1
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,45,,injuryTime,,,,,,,,3,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,57,,goal,R. Martínez,True,,,,,,,1,1
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,58,,substitution,,True,,,M. Al-Thani,A. Al-Hawsawi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,59,,card,F. Al-Ghamdi,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,60,,card,V. Vada,False,yellow,Foul,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,63,,varDecision,R. Martínez,True,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,66,,goal,Y. Carrasco,True,,,,,,,2,1
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,67,,substitution,,False,,,A. Al-Anzi,I. A. Hawsawi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,67,,substitution,,False,,,A. S. Alhassan,F. Al-Ghamdi,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,67,,substitution,,False,,,A. Lacazette,H. Camara,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,70,,varDecision,A. Al Oyayari,False,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,73,,goal,S. Benrahma,False,,,,,,,2,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,75,,substitution,,True,,,T. Partey,R. Mathias,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,83,,goal,T. Partey,True,,,,,,,3,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,86,,goal,Y. Adli,True,,,,,,,4,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,87,,substitution,,False,,,A. Al-Othman,G. Masouras,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,87,,varDecision,Y. Adli,True,,,,,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,90,,period,,,,,,,FT,,4,2
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,90,,substitution,,True,,,A. Matuq,D. Podence,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,90,,substitution,,True,,,A. Al-Nashri,Y. Adli,,,,
+arabia_saudita_pro_league_2026_2027,2026-12-16,16,Al-Shabab,Neom SC,4,2,90,,injuryTime,,,,,,,,5,,

@@ -3272,3 +3272,23 @@ polonia_ekstraklasa_2026_2027,2026-12-16,4,Jagiellonia Białystok,Pogoń Szczeci
 polonia_ekstraklasa_2026_2027,2026-12-16,4,Jagiellonia Białystok,Pogoń Szczecin,1,0,90,1,substitution,,True,,,D. Stojinović,N. Prelec,,,,
 polonia_ekstraklasa_2026_2027,2026-12-16,4,Jagiellonia Białystok,Pogoń Szczecin,1,0,90,1,substitution,,True,,,Z. Zalewski,K. Szmyt,,,,
 polonia_ekstraklasa_2026_2027,2026-12-16,4,Jagiellonia Białystok,Pogoń Szczecin,1,0,90,,injuryTime,,,,,,,,3,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,29,,goal,M. Ishak,False,,,,,,,0,1
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,45,,period,,,,,,,HT,,0,1
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,45,,injuryTime,,,,,,,,1,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,46,,substitution,,False,,,T. Yegbe,R. Gumny,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,52,,varDecision,D. Jurić,True,,,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,53,,penalty_missed,D. Jurić,True,,saved,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,56,,card,P. Wålemark,False,yellow,Argument,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,56,,card,D. Jurić,True,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,58,,substitution,,False,,,G. Berggren,P. Rodríguez,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,58,,substitution,,False,,,A. Sayyad,L. Palma,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,64,,substitution,,True,,,S. Hamulić,D. Jurić,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,64,,substitution,,True,,,D. Gallapeni,A. Radwanski,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,71,,substitution,,False,,,F. Jagiełło,K. Delikat,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,78,,substitution,,False,,,L. Bengtsson,P. Wålemark,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,84,,substitution,,True,,,M. Flis,P. Kun,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,89,,goal,M. Flis,True,,,,,,,1,1
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,90,,period,,,,,,,FT,,1,1
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,90,4,card,M. Skrzypczak,False,yellow,Foul,,,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,90,4,substitution,,True,,,O. Kobacki,S. Akere,,,,
+polonia_ekstraklasa_2026_2027,2026-12-17,4,Wisła Płock,Lech Poznań,1,1,90,,injuryTime,,,,,,,,4,,

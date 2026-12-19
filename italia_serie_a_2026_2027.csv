@@ -3079,3 +3079,51 @@ italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,87,,goal,F. Gatti,Fals
 italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,89,,substitution,,False,,,M. Foe Ondoa,G. Varela,,,,
 italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,90,,period,,,,,,,FT,,1,2
 italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,8,,card,T. Bobček,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,10,,card,M. Zaccagni,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,29,,goal,F. Dele-Bashiru,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,37,,card,R. Floriani Mussolini,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,44,,goal,G. Isaksen,False,,,,,,,0,2
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,45,,period,,,,,,,HT,,0,2
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,46,,goal,N. Rovella,False,,,,,,,0,3
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,48,,substitution,,False,,,M. Lazzari,R. Floriani Mussolini,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,48,,substitution,,False,,,D. Frattesi,F. Dele-Bashiru,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,55,,goal,N. Rovella,False,,,,,,,0,4
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,56,,substitution,,True,,,A. Zerbin,G. Bracaglia,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,56,,substitution,,True,,,A. Raimondo,G. Kvernadze,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,58,,card,G. Cittadini,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,58,,card,M. Lazzari,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,63,,goal,M. Zaccagni,False,,,,,,,0,5
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,64,,goal,D. Frattesi,False,,,,,,,0,6
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,65,,substitution,,False,,,M. Cancellieri,G. Isaksen,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,65,,substitution,,False,,,A. Pinamonti,M. Zaccagni,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,67,,substitution,,True,,,A. El Azzouzi,G. Calò,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,67,,substitution,,True,,,E. Tchato,F. Ghedjemis,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,76,,substitution,,False,,,A. Guðmundsson,T. Noslin,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,76,,substitution,,True,,,A. Terzić,T. Bobček,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,82,,goal,A. Raimondo,True,,,,,,,1,6
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,86,,goal,R. Schmid,True,,,,,,,2,6
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,90,,period,,,,,,,FT,,2,6
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,90,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,15,,goal,F. Esposito,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,17,,goal,N. Barella,False,,,,,,,0,2
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,43,,goal,N. Barella,False,,,,,,,0,3
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,45,,period,,,,,,,HT,,0,3
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,46,,substitution,,True,,,T. Gabriel,A. Dembélé,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,46,,substitution,,True,,,K. N’Dri,A. Fatah,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,55,,goal,W. Geubbels,True,,,,,,,1,3
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,61,,substitution,,False,,,C. Jones,H. Mkhitaryan,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,62,,substitution,,False,,,M. Thuram,L. Martínez,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,64,,goal,M. Thuram,False,,,,,,,1,4
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,66,,substitution,,True,,,O. Gorter,L. Coulibaly,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,76,,substitution,,True,,,J. Monteiro,Y. Maleh,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,76,,substitution,,False,,,A. Bastoni,Y. Bisseck,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,76,,substitution,,False,,,A. Bonny,F. Esposito,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,83,,goal,A. Bonny,False,,,,,,,1,5
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,83,,varDecision,A. Bonny,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,85,,substitution,,False,,,L. Bovio,D. Spence,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,88,,card,C. Chivu,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,90,,period,,,,,,,FT,,1,5
+italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,90,,injuryTime,,,,,,,,3,,

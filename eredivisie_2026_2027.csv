@@ -2875,3 +2875,57 @@ eredivisie_2026_2027,2026-12-18,17,SC Telstar,Willem II Tilburg,2,0,84,,substitu
 eredivisie_2026_2027,2026-12-18,17,SC Telstar,Willem II Tilburg,2,0,90,,period,,,,,,,FT,,2,0
 eredivisie_2026_2027,2026-12-18,17,SC Telstar,Willem II Tilburg,2,0,90,,substitution,,True,,,F. Turay,A. Martha,,,,
 eredivisie_2026_2027,2026-12-18,17,SC Telstar,Willem II Tilburg,2,0,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,3,,goal,I. Yegoian,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,33,,goal,B. Kovács,False,,,,,,,1,1
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,45,,period,,,,,,,HT,,1,1
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,59,,substitution,,False,,,D. Kwakman,R. Ichihara,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,59,,substitution,,False,,,M. Meerdink,B. Kovács,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,61,,substitution,,True,,,E. d. S. Moreira,G. Bijl,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,66,,card,C. Widell,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,67,,substitution,,False,,,M. De Wit,M. Chávez,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,69,,goal,M. De Wit,False,,,,,,,1,2
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,74,,substitution,,True,,,I. S. Timas,Á. O. Thorsteinsson,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,74,,substitution,,True,,,A. Jahanbakhsh,A. Sliti,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,75,,substitution,,True,,,N. Groen,M. Domínguez,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,81,,substitution,,True,,,S. Janssen,K. Bos,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,83,,substitution,,False,,,V. Byskov,P. Koopmeiners,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,84,,substitution,,False,,,W. Patati,C. Stengs,,,,
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,85,,goal,M. Meerdink,False,,,,,,,1,3
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,90,,period,,,,,,,FT,,1,3
+eredivisie_2026_2027,2026-12-19,17,Excelsior,AZ Alkmaar,1,3,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,45,,period,,,,,,,HT,,0,0
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,45,,injuryTime,,,,,,,,1,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,61,,substitution,,True,,,N. Vesterlund,S. Horemans,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,61,,substitution,,False,,,M. Farji,M. Rivera,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,62,,substitution,,True,,,A. Stepanov,S. v. Duijn,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,62,,substitution,,True,,,Á. Alarcón,N. Amrabat,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,70,,substitution,,True,,,A. Engwanda,J. Overeem,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,80,,substitution,,True,,,K. Paredes,D. v. d. Berg,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,81,,substitution,,False,,,H. Petrov,S. Kersten,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,82,,substitution,,False,,,R. Uldriķis,D. Vente,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,86,,card,K. Paredes,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,88,,substitution,,False,,,L. Oyen,L. Smans,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,88,,substitution,,False,,,D. Proper,N. Courtens,,,,
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,90,,period,,,,,,,FT,,0,0
+eredivisie_2026_2027,2026-12-19,17,FC Utrecht,SC Heerenveen,0,0,90,,injuryTime,,,,,,,,4,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,9,,card,D. Sinkgraven,True,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,36,,goal,S. Van Ottele,True,,,,,,,1,0
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,45,,period,,,,,,,HT,,1,0
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,46,,substitution,,True,,,J. Dahlhaus,D. Sinkgraven,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,56,,card,M. Ihattaren,True,yellow,Argument,,,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,58,,substitution,,False,,,J. Ideho,N. Verschuren,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,58,,substitution,,False,,,L. E. Martes,B. Reith,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,61,,varDecision,M. Zonneveld,False,,,,,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,64,,goal,M. Zonneveld,False,,,,,,,1,1
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,70,,substitution,,True,,,S. Wylin,I. Pinto,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,70,,substitution,,True,,,Y. Oukili,K. Peterson,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,75,,substitution,,False,,,M. Van Bergen,I. Babadi,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,78,,goal,S. Mito,False,,,,,,,1,2
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,80,,substitution,,True,,,É. Michut,M. Gbemou,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,83,,substitution,,True,,,G. Buyukhan,N. d. Groot,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,period,,,,,,,FT,,1,2
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,3,card,M. Zonneveld,False,yellow,Foul,,,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,substitution,,False,,,J. Baas,S. Mito,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,substitution,,False,,,D. Giersthove,R. van Cruijsen,,,,
+eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,injuryTime,,,,,,,,6,,

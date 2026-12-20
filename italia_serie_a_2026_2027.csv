@@ -3079,7 +3079,6 @@ italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,87,,goal,F. Gatti,Fals
 italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,89,,substitution,,False,,,M. Foe Ondoa,G. Varela,,,,
 italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,90,,period,,,,,,,FT,,1,2
 italia_serie_a_2026_2027,2026-12-14,15,Juventus,Monza,1,2,90,,injuryTime,,,,,,,,5,,
-italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,8,,card,T. Bobček,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,10,,card,M. Zaccagni,False,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,29,,goal,F. Dele-Bashiru,False,,,,,,,0,1
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,37,,card,R. Floriani Mussolini,False,yellow,Foul,,,,,,
@@ -3102,6 +3101,7 @@ italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,67,,substitution,,Tru
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,67,,substitution,,True,,,E. Tchato,F. Ghedjemis,,,,
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,76,,substitution,,False,,,A. Guðmundsson,T. Noslin,,,,
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,76,,substitution,,True,,,A. Terzić,T. Bobček,,,,
+italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,8,,card,T. Bobček,True,yellow,Foul,,,,,,
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,82,,goal,A. Raimondo,True,,,,,,,1,6
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,86,,goal,R. Schmid,True,,,,,,,2,6
 italia_serie_a_2026_2027,2026-12-18,16,Frosinone,Lazio,2,6,90,,period,,,,,,,FT,,2,6
@@ -3127,3 +3127,69 @@ italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,85,,substitution,,False,,
 italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,88,,card,C. Chivu,False,yellow,Argument,,,,,,
 italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,90,,period,,,,,,,FT,,1,5
 italia_serie_a_2026_2027,2026-12-18,16,Lecce,Inter,1,5,90,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,27,,substitution,,True,,,F. Tomori,M. Gila,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,40,,goal,C. Pulišić,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,45,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,60,,substitution,,False,,,L. Milla,M. Kempf,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,60,,substitution,,False,,,Y. Couto,M. Caqueret,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,62,,goal,N. Paz,False,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,66,,substitution,,True,,,A. Jashari,D. Bartesaghi,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,78,,substitution,,False,,,I. Smolčić,A. Diao,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,80,,varDecision,S. Pavlović,True,,,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,85,,substitution,,True,,,F. Camarda,G. Ramos,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,85,,substitution,,True,,,O. Hutchinson,A. Cisse,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,85,,substitution,,True,,,S. Diawara,S. Pavlović,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,86,,substitution,,False,,,Kaiki,Á. Valle,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,86,,substitution,,False,,,S. Ricci,M. Perrone,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,90,,period,,,,,,,FT,,1,1
+italia_serie_a_2026_2027,2026-12-19,16,AC Milan,Como,1,1,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,18,,goal,R. Kolo Muani,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,39,,card,M. Soulé,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,42,,goal,N. Woltemade,False,,,,,,,0,2
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,44,,card,M. de Roon,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,45,,period,,,,,,,HT,,0,2
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,45,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,46,,substitution,,True,,,M. Koné,M. de Roon,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,46,,substitution,,True,,,N. Pisilli,D. Rensch,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,63,,card,E. Ndicka,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,66,,substitution,,False,,,F. Conceição,N. González,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,67,,substitution,,True,,,D. Ghilardi,E. Lulli,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,67,,card,T. Koopmeiners,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,76,,substitution,,True,,,R. Mora,P. Dybala,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,79,,goal,F. Conceição,False,,,,,,,0,3
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,80,,substitution,,False,,,F. Gatti,A. Cambiaso,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,80,,substitution,,False,,,P. Sarr,W. McKennie,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,80,,substitution,,True,,,S. Castro,D. Malen,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,88,,substitution,,False,,,K. Alajbegović,R. Kolo Muani,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,88,,substitution,,False,,,L. Kelly,J. Lucumí,,,,
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,90,,period,,,,,,,FT,,0,3
+italia_serie_a_2026_2027,2026-12-19,16,AS Roma,Juventus,0,3,90,,injuryTime,,,,,,,,3,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,29,,card,P. Almqvist,False,yellow,Time wasting,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,31,,substitution,,False,,,O. Diallo,P. Almqvist,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,40,,goal,E. Valeri,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,45,,period,,,,,,,HT,,0,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,51,,card,D. Berardi,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,54,,card,M. Keita,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,59,,substitution,,False,,,C. Ordoñez,A. Bernabé,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,59,,substitution,,False,,,V. Sierro,H. Nicolussi Caviglia,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,59,,card,N. Elphege,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,60,,substitution,,False,,,E. Touré,S. Lontani,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,61,,substitution,,True,,,C. Volpato,D. Berardi,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,64,,varDecision,C. Volpato,True,,,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,68,,goal,S. Esposito,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,72,,card,A. Bernabé,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,76,,card,C. Ordoñez,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,77,,substitution,,True,,,B. Domínguez,A. Laurienté,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,77,,substitution,,True,,,J. Doig,R. Obrador,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,79,,card,B. Domínguez,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,81,,card,V. Sierro,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,84,,substitution,,True,,,K. Bowie,S. Esposito,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,85,,substitution,,True,,,D. Bakola,N. Matić,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,89,,goal,K. Thorstvedt,True,,,,,,,2,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,,period,,,,,,,FT,,4,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,6,goal,B. Domínguez,True,,,,,,,4,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,2,substitution,,False,,,D. Romero,M. Keita,,,,
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,1,goal,E. Valeri,True,,,,,,,3,1
+italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,,injuryTime,,,,,,,,6,,

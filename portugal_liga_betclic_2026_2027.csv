@@ -2680,3 +2680,41 @@ portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,7,su
 portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,5,goal,J. Palhinha,True,,,,,,,3,2
 portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,4,card,B. Fontes,False,yellow,Time wasting,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-14,14,Benfica,Sporting Braga,3,2,90,,injuryTime,,,,,,,,5,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,45,,period,,,,,,,HT,,0,0
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,45,1,card,D. Gui,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,45,,injuryTime,,,,,,,,2,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,46,,substitution,,False,,,Weverson,A. Espigares,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,59,,substitution,,True,,,R. Lucas,D. Gui,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,60,,substitution,,True,,,Figueiredo,A. Vidigal,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,62,,card,D. Moreira,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,67,,substitution,,False,,,A. Lausen,A. Moreira,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,69,,substitution,,True,,,F. Chissumba,I. James,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,76,,substitution,,False,,,D. Prioste,G. Martins,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,76,,substitution,,False,,,J. Fernandes,Z. Carlos,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,77,,substitution,,True,,,Matheus França,Chiquinho,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,78,,substitution,,True,,,Y. Bojang,S. Baseya,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,84,,card,Y. Bojang,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,86,,substitution,,False,,,H. Hernández,W. d. S. França,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,90,,period,,,,,,,FT,,0,1
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,90,2,goal,A. Lausen,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,90,,injuryTime,,,,,,,,3,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,4,,goal,J. Livolant,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,5,,varDecision,I. Barbero,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,14,,goal,I. Barbero,True,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,28,,card,A. Geraldes,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,45,,period,,,,,,,HT,,1,1
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,45,,injuryTime,,,,,,,,5,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,63,,substitution,,True,,,N. Djouahra,G. Rukavina,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,63,,card,David Sousa,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,71,,substitution,,False,,,H. Araújo,Cassiano,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,71,,substitution,,False,,,A. Zouin,M. S. E. Boukammiri,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,77,,substitution,,False,,,B. Pauwels,J. Livolant,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,77,,substitution,,False,,,G. Pereira,L. Ofori,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,77,,substitution,,True,,,B. Mansilla,A. Trezza,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,77,,substitution,,True,,,D. Nandín,H. Lee,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,81,,card,A. Zouin,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substitution,,False,,,J. Goulart,Kaly,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substitution,,True,,,M. Flores,T. Fukui,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substitution,,True,,,F. Mayulu,I. Barbero,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,90,,period,,,,,,,FT,,1,1
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,90,,injuryTime,,,,,,,,3,,

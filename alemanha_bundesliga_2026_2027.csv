@@ -2468,11 +2468,11 @@ alemanha_bundesliga_2026_2027,2026-12-18,14,FC Bayern München,SV Werder Bremen,
 alemanha_bundesliga_2026_2027,2026-12-18,14,FC Bayern München,SV Werder Bremen,2,0,86,,substitution,,False,,,Chuki,E. Dinkçi,,,,
 alemanha_bundesliga_2026_2027,2026-12-18,14,FC Bayern München,SV Werder Bremen,2,0,90,,period,,,,,,,FT,,2,0
 alemanha_bundesliga_2026_2027,2026-12-18,14,FC Bayern München,SV Werder Bremen,2,0,90,,injuryTime,,,,,,,,2,,
-alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,4,,goal,P. Tietz,True,,,,,,,1,0
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,11,,goal,S. Posch,True,,,,,,,2,0
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,21,,goal,S. El Mala,False,,,,,,,2,1
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,26,,substitution,,True,,,R. Nakuzola,S. Widmer,,,,
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,37,,card,F. Gruber,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,4,,goal,P. Tietz,True,,,,,,,1,0
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,45,,period,,,,,,,HT,,2,1
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,45,,injuryTime,,,,,,,,3,,
 alemanha_bundesliga_2026_2027,2026-12-19,14,1. FSV Mainz 05,1. FC Köln,2,2,59,,substitution,,False,,,L. Maina,R. Ache,,,,
@@ -2576,3 +2576,69 @@ alemanha_bundesliga_2026_2027,2026-12-19,14,SV 07 Elversberg,Hamburger SV,1,1,90
 alemanha_bundesliga_2026_2027,2026-12-19,14,SV 07 Elversberg,Hamburger SV,1,1,90,2,card,O. Stange,False,yellow,Foul,,,,,,
 alemanha_bundesliga_2026_2027,2026-12-19,14,SV 07 Elversberg,Hamburger SV,1,1,90,,injuryTime,,,,,,,,4,,
 alemanha_bundesliga_2026_2027,2026-12-19,14,SV 07 Elversberg,Hamburger SV,1,1,90,,card,T. Boss,True,yellow,Argument,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,6,,goal,A. Daghim,False,,,,,,,0,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,14,,goal,A. Hložek,False,,,,,,,0,2
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,43,,goal,A. Daghim,False,,,,,,,0,3
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,45,,period,,,,,,,HT,,0,3
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,45,,injuryTime,,,,,,,,2,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,46,,substitution,,True,,,A. Schäfer,A. Kemlein,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,46,,substitution,,True,,,L. Burcu,M. Friedrich,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,46,,substitution,,True,,,O. Burke,E. Latte Lath,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,47,,card,B. Conté,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,52,,card,Z. Van Den Bosch,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,63,,card,A. Schäfer,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,64,,goal,V. Coufal,False,,,,,,,0,4
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,69,,card,C. Trimmel,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,71,,substitution,,False,,,T. Lemperle,A. Hložek,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,72,,substitution,,True,,,J. Haberer,C. Trimmel,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,72,,substitution,,False,,,N. Abraha,B. Conté,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,72,,substitution,,False,,,A. Kramarić,F. Asllani,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,74,,card,K. Machida,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,78,,substitution,,False,,,V. Lässig,P. Wimmer,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,79,,goal,L. Querfeld,True,,,,,,,1,4
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,79,,substitution,,True,,,T. Skarke,W. Jeong,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,87,,substitution,,False,,,A. Prass,V. Coufal,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,90,,period,,,,,,,FT,,1,5
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,90,,goal,V. Lässig,False,,,,,,,1,5
+alemanha_bundesliga_2026_2027,2026-12-20,14,1. FC Union Berlin,TSG Hoffenheim,1,5,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,17,,card,F. Neuhaus,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,30,,goal,H. Hee-chan,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,33,,card,A. Gantenbein,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,45,,period,,,,,,,HT,,1,0
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,45,,injuryTime,,,,,,,,1,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,46,,substitution,,False,,,H. Bolin,F. Neuhaus,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,46,,substitution,,False,,,R. Hack,F. Honorat,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,46,,substitution,,False,,,J. Leszczyński,K. Itakura,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,50,,goal,T. Kleindienst,False,,,,,,,1,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,56,,card,Z. Uno,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,70,,substitution,,True,,,T. Becker,D. Ljubičić,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,70,,substitution,,True,,,J. Adamu,M. Sylla,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,70,,substitution,,True,,,J. Bachmann,S. Tanaka,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,76,,substitution,,True,,,L. Vozar,A. Gantenbein,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,81,,substitution,,False,,,I. Lidberg,T. Kleindienst,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,82,,substitution,,True,,,A. Aouchiche,H. Hee-chan,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,90,,period,,,,,,,FT,,2,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,90,4,goal,M. Ayhan,True,,,,,,,2,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,90,3,substitution,,False,,,D. Herold,J. Castrop,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,90,2,card,M. Ayhan,True,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,FC Schalke 04,Borussia M'gladbach,2,1,90,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,16,,goal,Y. Suzuki,True,,,,,,,1,0
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,36,,card,A. Stiller,False,yellow,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,45,,period,,,,,,,HT,,1,0
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,45,,injuryTime,,,,,,,,3,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,48,,goal,M. Mittelstädt,False,,,,,,,1,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,61,,varDecision,L. Kübler,True,,,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,65,,substitution,,True,,,M. Rosenfelder,J. Beste,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,65,,substitution,,True,,,I. Matanović,L. Höler,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,70,,substitution,,False,,,D. Pejčinović,T. Tomás,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,70,,substitution,,False,,,D. Zagadou,L. Jaquez,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,70,,substitution,,False,,,D. Undav,E. Demirović,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,80,,substitution,,True,,,C. Günter,L. Kübler,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,86,,substitution,,True,,,C. Irié,V. Grifo,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,87,,substitution,,True,,,K. Goto,Y. Suzuki,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,89,,card,A. Stiller,False,yellowRed,Foul,,,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,90,,period,,,,,,,FT,,2,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,90,4,goal,K. Goto,True,,,,,,,2,1
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,90,2,substitution,,False,,,J. Leweling,C. Führich,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,90,2,substitution,,False,,,G. Prömel,B. E. Khannouss,,,,
+alemanha_bundesliga_2026_2027,2026-12-20,14,SC Freiburg,VfB Stuttgart,2,1,90,,injuryTime,,,,,,,,4,,

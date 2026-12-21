@@ -2698,12 +2698,12 @@ portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,86,,sub
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,90,,period,,,,,,,FT,,0,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,90,2,goal,A. Lausen,False,,,,,,,0,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Alverca,Gil Vicente,0,1,90,,injuryTime,,,,,,,,3,,
-portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,4,,goal,J. Livolant,False,,,,,,,0,1
-portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,5,,varDecision,I. Barbero,True,,,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,14,,goal,I. Barbero,True,,,,,,,1,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,28,,card,A. Geraldes,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,4,,goal,J. Livolant,False,,,,,,,0,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,45,,period,,,,,,,HT,,1,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,45,,injuryTime,,,,,,,,5,,
+portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,5,,varDecision,I. Barbero,True,,,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,63,,substitution,,True,,,N. Djouahra,G. Rukavina,,,,
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,63,,card,David Sousa,False,yellow,Foul,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,71,,substitution,,False,,,H. Araújo,Cassiano,,,,
@@ -2718,3 +2718,67 @@ portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substit
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substitution,,True,,,F. Mayulu,I. Barbero,,,,
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,90,,period,,,,,,,FT,,1,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,90,,injuryTime,,,,,,,,3,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,2,,goal,L. Vonić,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,19,,varDecision,M. Djaló,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,37,,card,W. Kokolo,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,41,,card,Zé Vitor,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,45,,period,,,,,,,HT,,0,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,45,1,card,L. Vonić,False,yellow,Time wasting,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,45,,injuryTime,,,,,,,,5,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,46,,substitution,,True,,,J. Gomes,W. Kokolo,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,50,,card,V. Costa,False,yellow,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,58,,substitution,,False,,,L. Santos,S. Chipyoka,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,66,,substitution,,False,,,M. Mendonça,R. Alonso,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,66,,substitution,,False,,,A. Parsemain,L. Vonić,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,68,,card,K. Monteiro,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,69,,substitution,,True,,,A. Obando,A. K. Njoya,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,69,,substitution,,True,,,S. Gavriel,M. Jensen,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,71,,goal,A. Obando,True,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,76,,substitution,,True,,,Wesley Gasolina,D. S. Brito,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,85,,substitution,,False,,,Landerson,T. Andrade,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,86,,substitution,,True,,,P. Messias Cardozo,M. Song,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,86,,substitution,,False,,,M. Stjepanović,N. John,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,90,,period,,,,,,,FT,,1,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,90,2,card,D. Pinto,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,90,,injuryTime,,,,,,,,4,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,17,,card,M. Tejón,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,29,,goal,S. Bouzaidi,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,45,,period,,,,,,,HT,,0,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,45,,injuryTime,,,,,,,,1,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,46,,substitution,,True,,,B. Souza,A. Souza,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,46,,substitution,,True,,,R. Soares,L. M. Davin,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,47,,goal,L. Antonetti,True,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,60,,substitution,,True,,,E. Doué,L. Zvonarek,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,64,,substitution,,False,,,N. Varela,P. Henrique,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,73,,card,E. Doué,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,76,,substitution,,False,,,M. Bassouamina,S. Bamba,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,76,,substitution,,False,,,I. Julião,T. Tavares,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,78,,substitution,,True,,,S. Serra,J. Jordán,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,85,,substitution,,True,,,T. Moustier,B. Schappo,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,86,,card,S. Bouzaidi,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,90,,period,,,,,,,FT,,1,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,90,1,substitution,,False,,,B. Limbombe,M. Tejón,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,90,1,substitution,,False,,,I. Ayuma,S. Bouzaidi,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CF Estrela Amadora,CS Marítimo,1,1,90,,injuryTime,,,,,,,,4,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,28,,card,L. Doucet,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,41,,card,Samu,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,45,,period,,,,,,,HT,,0,0
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,45,,injuryTime,,,,,,,,1,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,46,,substitution,,True,,,E. Antunes,T. Duarte,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,55,,substitution,,True,,,T. Ribeiro,G. Paciência,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,55,,substitution,,True,,,L. Fernando,J. Vasconcelos,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,61,,substitution,,False,,,A. Jakupović,A. Ndoye,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,63,,goal,G. Silva,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,63,,varDecision,G. Silva,False,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,72,,substitution,,True,,,W. Torrao,Sorriso,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,72,,substitution,,True,,,V. Lopes,Brenner,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,74,,substitution,,False,,,M. Nogueira,O. Camara,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,74,,substitution,,False,,,Alan,Samu,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,76,,card,H. Silva,True,yellow,Off the ball foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,87,,substitution,,False,,,V. Andersson,G. Silva,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,,period,,,,,,,FT,,1,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,10,card,L. Fernando,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,6,goal,L. Fernando,True,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,5,card,T. Borevković,False,yellow,Handball,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,3,varDecision,G. Romão,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,,injuryTime,,,,,,,,6,,

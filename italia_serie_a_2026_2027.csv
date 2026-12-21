@@ -3193,3 +3193,113 @@ italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,6,goal,B. Domíngue
 italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,2,substitution,,False,,,D. Romero,M. Keita,,,,
 italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,1,goal,E. Valeri,True,,,,,,,3,1
 italia_serie_a_2026_2027,2026-12-19,16,Sassuolo,Parma,4,1,90,,injuryTime,,,,,,,,6,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,15,,goal,R. Højlund,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,40,,goal,F. Kessié,True,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,45,,period,,,,,,,HT,,1,2
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,45,1,goal,S. McTominay,False,,,,,,,1,2
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,45,1,varDecision,S. McTominay,False,,,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,46,,substitution,,False,,,L. Spinazzola,G. Di Lorenzo,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,55,,card,F. Kessié,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,59,,substitution,,True,,,Éderson,F. Kessié,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,59,,substitution,,True,,,J. Rowe,E. Elmas,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,65,,goal,N. Krstović,True,,,,,,,2,2
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,67,,substitution,,False,,,A. Santos,M. Politano,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,67,,substitution,,False,,,S. Lobotka,B. Gilmour,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,67,,varDecision,N. Krstović,True,,,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,71,,substitution,,False,,,F. Anguissa,N. Lang,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,72,,substitution,,True,,,G. Gaetano,N. Zalewski,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,79,,substitution,,True,,,G. Scamacca,N. Krstović,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,79,,substitution,,True,,,S. Kolašinac,C. De Ketelaere,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,87,,substitution,,False,,,D. Neres,R. Højlund,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,90,,period,,,,,,,FT,,2,2
+italia_serie_a_2026_2027,2026-12-20,16,Atalanta,SSC Napoli,2,2,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,12,,goal,M. Pellegrino,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,13,,substitution,,True,,,J. Mário,P. Gonçalves,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,19,,card,R. Drăguşin,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,34,,card,O. El Azzouzi,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,37,,card,Viery,True,yellow,Time wasting,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,41,,card,N. Zortea,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,45,,card,C. Inao Oulaï,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,46,,substitution,,False,,,M. Amondarain,N. Zortea,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,46,,substitution,,False,,,R. Piccoli,O. El Azzouzi,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,51,,goal,M. Darmian,False,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,54,,card,C. Inao Oulaï,True,yellowRed,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,59,,card,M. Darmian,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,60,,substitution,,True,,,Beto,M. Pellegrino,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,60,,substitution,,True,,,C. Ndour,W. Gnonto,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,62,,substitution,,False,,,T. Heggem,M. Darmian,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,66,,goal,R. Piccoli,False,,,,,,,1,2
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,73,,substitution,,True,,,N. Fagioli,Á. Jiménez,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,74,,substitution,,True,,,F. Mastantuono,J. Mário,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,79,,card,J. Miranda,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,81,,substitution,,False,,,F. Bernardeschi,N. Moro,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,87,,goal,J. Odgaard,False,,,,,,,1,3
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,88,,substitution,,False,,,E. Helland,S. Mbangula,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,90,,period,,,,,,,FT,,1,3
+italia_serie_a_2026_2027,2026-12-20,16,Fiorentina,Bologna,1,3,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,24,,card,D. De Rossi,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,45,,period,,,,,,,HT,,0,0
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,59,,substitution,,True,,,T. Baldanzi,J. Messias,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,61,,substitution,,False,,,O. Zarraga,S. Lovrić,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,68,,goal,O. Zarraga,False,,,,,,,0,1
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,73,,substitution,,True,,,L. Venturino,D. Sow,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,73,,substitution,,True,,,S. El Shaarawy,M. Ellertsson,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,76,,substitution,,False,,,I. Gueye,V. Bayo,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,77,,goal,I. Gueye,False,,,,,,,0,2
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,81,,substitution,,True,,,S. Wiafe,M. Frendrup,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,81,,substitution,,True,,,Vitinha,H. Traoré,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,83,,card,O. Zarraga,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,85,,substitution,,False,,,E. Ebosse,N. Zaniolo,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,85,,substitution,,False,,,D. Alaba,H. Kamara,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,90,,period,,,,,,,FT,,0,2
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,90,4,card,E. Ebosse,False,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,90,4,card,Vitinha,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Genoa,Udinese,0,2,90,,injuryTime,,,,,,,,4,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,11,,card,N. Patterson,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,30,,card,Y. Mina,False,yellow,Off the ball foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,31,,goal,R. Mandragora,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,43,,substitution,,False,,,A. Romano,Y. Mina,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,45,,period,,,,,,,HT,,1,0
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,45,,injuryTime,,,,,,,,2,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,46,,substitution,,False,,,A. Fadera,Y. Sugawara,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,51,,substitution,,True,,,E. Cömert,A. Ismajli,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,57,,varDecision,G. Simeone,True,,,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,63,,substitution,,True,,,Z. Aboukhlal,G. Oristanio,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,63,,substitution,,True,,,A. Cacciamani,N. Patterson,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,66,,substitution,,False,,,Y. Massolin,H. Winks,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,76,,substitution,,True,,,P. Pellegri,C. Adams,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,77,,substitution,,True,,,N. Vlašić,D. Bragança,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,79,,substitution,,False,,,A. Sugamele,M. Nzola,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,79,,substitution,,False,,,J. Fazzini,M. Adopo,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,83,,card,C. Casadei,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,86,,card,I. Abate,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,88,,card,Z. Aboukhlal,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,90,,period,,,,,,,FT,,1,0
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,90,1,card,L. Perri,True,yellow,Time wasting,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Torino,Cagliari,1,0,90,,injuryTime,,,,,,,,5,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,21,,goal,A. Adams,True,,,,,,,1,0
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,27,,card,A. Hainaut,True,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,28,,goal,E. Akinsanmiro,False,,,,,,,1,1
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,35,,card,L. Colombo,False,yellow,Foul,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,45,,period,,,,,,,HT,,1,1
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,45,,card,A. Adams,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,45,,injuryTime,,,,,,,,1,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,52,,substitution,,True,,,A. Adorante,T. Fernández,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,53,,substitution,,False,,,D. Mota,E. Akinsanmiro,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,63,,card,F. Stanković,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,63,,card,G. Varela,False,yellow,,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,63,,goal,G. Varela,False,,,,,,,1,2
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,74,,substitution,,True,,,Þ. Helgason,M. Dagasso,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,74,,substitution,,True,,,P. Mazzocchi,A. Hainaut,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,74,,substitution,,False,,,M. Foe Ondoa,L. Colombo,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,74,,substitution,,False,,,E. Zeballos,J. Robinson,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,81,,card,J. Jesus,True,yellow,Argument,,,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,82,,substitution,,True,,,A. Rrahmani,G. Busio,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,82,,substitution,,True,,,T. Correia,M. Moreno,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,85,,substitution,,False,,,S. Goglichidze,A. Carboni,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,85,,substitution,,False,,,A. Bakoune,G. Varela,,,,
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,90,,period,,,,,,,FT,,1,2
+italia_serie_a_2026_2027,2026-12-20,16,Venezia,Monza,1,2,90,,injuryTime,,,,,,,,4,,

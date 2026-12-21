@@ -3069,10 +3069,10 @@ inglaterra_premier_league_2026_2027,2026-12-19,16,Bournemouth,Coventry City,1,1,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Bournemouth,Coventry City,1,1,90,,period,,,,,,,FT,,1,1
 inglaterra_premier_league_2026_2027,2026-12-19,16,Bournemouth,Coventry City,1,1,90,1,card,L. Cook,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Bournemouth,Coventry City,1,1,90,,injuryTime,,,,,,,,5,,
-inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,4,,goal,D. Ouattara,True,,,,,,,1,0
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,31,,card,C. Kelleher,True,red,Professional foul last man,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,33,,substitution,,True,,,H. R. Valdimarsson,M. Damsgaard,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,34,,goal,H. Barnes,False,,,,,,,1,1
+inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,4,,goal,D. Ouattara,True,,,,,,,1,0
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,42,,card,Joelinton,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,45,,period,,,,,,,HT,,1,1
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,45,,injuryTime,,,,,,,,5,,
@@ -3095,7 +3095,6 @@ inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,90,,period,,,,,,,FT,,1,4
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,90,7,substitution,,False,,,,S. Botman,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Brentford,Newcastle United,1,4,90,,injuryTime,,,,,,,,6,,
-inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,9,,card,N. Elvedi,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,32,,card,A. Robinson,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,45,,period,,,,,,,HT,,0,0
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,45,3,card,A. Robinson,False,yellowRed,Foul,,,,,,
@@ -3116,6 +3115,7 @@ inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,82,,su
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,82,,substitution,,False,,,M. Zepa,T. Castagne,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,86,,goal,D. James,True,,,,,,,2,0
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,88,,substitution,,True,,,L. Nmecha,H. Wilson,,,,
+inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,9,,card,N. Elvedi,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,90,,period,,,,,,,FT,,3,0
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,90,4,substitution,,True,,,J. Bahoya,D. Calvert-Lewin,,,,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Leeds United,Fulham,3,0,90,2,goal,D. Calvert-Lewin,True,,,,,,,3,0
@@ -3167,3 +3167,90 @@ inglaterra_premier_league_2026_2027,2026-12-19,16,Manchester City,Hull City,2,1,
 inglaterra_premier_league_2026_2027,2026-12-19,16,Manchester City,Hull City,2,1,86,,goal,I. Ansah,False,,,,,,,2,1
 inglaterra_premier_league_2026_2027,2026-12-19,16,Manchester City,Hull City,2,1,90,,period,,,,,,,FT,,2,1
 inglaterra_premier_league_2026_2027,2026-12-19,16,Manchester City,Hull City,2,1,90,,injuryTime,,,,,,,,5,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,7,,goal,C. Tzolis,True,,,,,,,1,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,32,,goal,P. Hincapié,True,,,,,,,2,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,35,,card,M. Mount,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,45,,period,,,,,,,HT,,2,1
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,45,4,goal,B. Fernandes,False,,,,,,,2,1
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,45,2,card,G. Magalhães,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,45,1,card,C. Tzolis,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,45,,injuryTime,,,,,,,,2,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,46,,substitution,,False,,,P. Dorgu,M. Mount,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,49,,goal,K. Havertz,True,,,,,,,3,1
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,52,,goal,B. Fernandes,False,,,,,,,3,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,64,,card,A. Santos,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,66,,substitution,,False,,,Y. Tielemans,A. Santos,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,74,,card,M. Rashford,False,yellow,Off the ball foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,75,,substitution,,True,,,E. Eze,N. Madueke,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,75,,substitution,,True,,,J. Timber,B. White,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,78,,substitution,,False,,,S. Lacey,B. Mbeumo,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,79,,substitution,,False,,,M. Cunha,K. Mainoo,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,83,,substitution,,True,,,M. Merino,M. Ødegaard,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,83,,substitution,,True,,,M. Zubimendi,B. Guimarães,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,83,,card,N. Mazraoui,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,89,,substitution,,False,,,J. Zirkzee,N. Mazraoui,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,90,,period,,,,,,,FT,,3,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Arsenal,Manchester United,3,2,90,,injuryTime,,,,,,,,4,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,7,,card,J. Greaves,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,20,,substitution,,False,,,A. F. Issahaku,L. Davis,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,36,,goal,D. Gómez,True,,,,,,,1,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,45,,period,,,,,,,HT,,1,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,45,,injuryTime,,,,,,,,3,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,49,,card,J. Hinshelwood,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,59,,goal,D. Gómez,True,,,,,,,2,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,62,,substitution,,False,,,J. Clarke,D. Maeda,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,63,,substitution,,False,,,C. Akpom,Z. Flemming,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,68,,goal,P. Groß,True,,,,,,,3,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,74,,substitution,,True,,,Y. Ayari,J. Hinshelwood,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,80,,substitution,,True,,,G. Rutter,C. Kostoulas,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,80,,substitution,,True,,,Y. Minteh,D. Gómez,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,80,,substitution,,False,,,M. Núñez,F. Luís,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,80,,substitution,,False,,,A. Mehmeti,J. Enciso,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,82,,goal,Y. Minteh,True,,,,,,,4,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,86,,card,C. Walton,False,yellow,Argument,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,87,,substitution,,True,,,I. Osman,M. De Cuyper,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,87,,substitution,,True,,,Costinha,F. Kadıoğlu,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,90,,period,,,,,,,FT,,4,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Brighton & Hove Albion,Ipswich Town,4,0,90,,injuryTime,,,,,,,,4,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,18,,varDecision,D. Ndoye,True,,,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,35,,card,J. Garner,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,36,,card,J. Pickford,False,yellow,Off the ball foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,42,,goal,D. Ndoye,True,,,,,,,1,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,45,,period,,,,,,,HT,,1,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,45,,injuryTime,,,,,,,,7,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,46,,substitution,,False,,,J. O'Brien,M. Röhl,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,46,,substitution,,False,,,H. Armstrong,H. Hackney,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,46,,substitution,,False,,,J. Grealish,T. Dibling,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,60,,goal,L. Delap,True,,,,,,,2,0
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,63,,card,H. Armstrong,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,68,,substitution,,True,,,I. Jesus,L. Delap,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,68,,card,O. Diomande,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,75,,goal,H. Armstrong,False,,,,,,,2,1
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,77,,substitution,,True,,,C. Hudson Odoi,D. Ndoye,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,78,,substitution,,True,,,R. Yates,X. Schlager,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,84,,substitution,,True,,,N. Williams,L. Netz,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,84,,substitution,,False,,,B. Johnson,V. Mykolenko,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,90,,period,,,,,,,FT,,2,1
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,90,2,card,C. Hudson Odoi,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Nottingham Forest,Everton,2,1,90,,injuryTime,,,,,,,,4,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,18,,goal,D. Osorio,False,,,,,,,0,1
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,39,,card,D. Osorio,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,41,,card,T. Frank,False,yellow,Argument,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,42,,varDecision,D. Osorio,False,,,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,45,,period,,,,,,,HT,,0,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,45,3,goal,D. Osorio,False,,,,,,,0,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,45,1,card,J. Ahoka,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,45,,injuryTime,,,,,,,,4,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,46,,substitution,,False,,,D. McNeil,D. Osorio,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,54,,goal,N. Mukiele,True,,,,,,,1,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,61,,card,N. Angulo,True,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,63,,substitution,,True,,,N. Sadiki,T. Tuterov,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,69,,card,D. Kamada,False,yellow,Foul,,,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,77,,substitution,,True,,,J. T. Bi,H. Diarra,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,80,,substitution,,False,,,A. Khalaili,B. Chilwell,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,80,,substitution,,False,,,E. Guessand,Y. Pino,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,90,,period,,,,,,,FT,,2,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,90,5,goal,K. Danso,True,,,,,,,2,2
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,90,3,substitution,,False,,,E. Nketiah,J. Mateta,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,90,,substitution,,True,,,J. Angulo,T. Meunier,,,,
+inglaterra_premier_league_2026_2027,2026-12-20,16,Sunderland,Crystal Palace,2,2,90,,injuryTime,,,,,,,,3,,

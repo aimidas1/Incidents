@@ -2929,7 +2929,6 @@ eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,3,car
 eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,substitution,,False,,,J. Baas,S. Mito,,,,
 eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,substitution,,False,,,D. Giersthove,R. van Cruijsen,,,,
 eredivisie_2026_2027,2026-12-19,17,Fortuna Sittard,Sparta Rotterdam,1,2,90,,injuryTime,,,,,,,,6,,
-eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,9,,goal,G. Zechiël,True,,,,,,,1,0
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,28,,card,G. Zechiël,True,yellow,Foul,,,,,,
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,30,,card,M. Rosiak,False,yellow,Foul,,,,,,
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,42,,card,S. v. Persie,True,yellow,Foul,,,,,,
@@ -2950,6 +2949,7 @@ eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,77,,goal,K. Hlynsson,
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,82,,substitution,,False,,,B. Nagel,S. Ørjasæter,,,,
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,82,,substitution,,False,,,J. Bawuah,Y. Taha,,,,
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,89,,substitution,,False,,,B. Titulaer,D. Weidmann,,,,
+eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,9,,goal,G. Zechiël,True,,,,,,,1,0
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,90,,period,,,,,,,FT,,1,4
 eredivisie_2026_2027,2026-12-20,17,Feyenoord,FC Twente,1,4,90,,injuryTime,,,,,,,,3,,
 eredivisie_2026_2027,2026-12-20,17,Go Ahead Eagles,AFC Ajax,0,0,45,,period,,,,,,,HT,,0,0
@@ -3005,7 +3005,6 @@ eredivisie_2026_2027,2026-12-20,17,PSV Eindhoven,PEC Zwolle,1,0,81,,card,K. Sano
 eredivisie_2026_2027,2026-12-20,17,PSV Eindhoven,PEC Zwolle,1,0,81,,card,Y. Namli,False,yellow,Argument,,,,,,
 eredivisie_2026_2027,2026-12-20,17,PSV Eindhoven,PEC Zwolle,1,0,90,,period,,,,,,,FT,,1,0
 eredivisie_2026_2027,2026-12-20,17,PSV Eindhoven,PEC Zwolle,1,0,90,,injuryTime,,,,,,,,3,,
-eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,7,,substitution,,False,,,A. Nordin,J. Ondrejka,,,,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,29,,card,M. Maertens,True,yellow,Foul,,,,,,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,45,,period,,,,,,,HT,,0,0
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,45,,injuryTime,,,,,,,,2,,
@@ -3016,6 +3015,7 @@ eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,60,,substitution,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,60,,substitution,,True,,,F. Kvam,J. Ceka,,,,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,64,,substitution,,False,,,T. Mercera,W. Prins,,,,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,64,,substitution,,False,,,R. Metu,A. Nordin,,,,
+eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,7,,substitution,,False,,,A. Nordin,J. Ondrejka,,,,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,71,,substitution,,True,,,W. Asselman,D. Visser,,,,
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,81,,goal,T. v. Bergen,False,,,,,,,1,2
 eredivisie_2026_2027,2026-12-20,17,SC Cambuur,FC Groningen,1,2,83,,substitution,,True,,,I. Henstra,D. E. Bouah,,,,

@@ -2718,8 +2718,8 @@ portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substit
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,85,,substitution,,True,,,F. Mayulu,I. Barbero,,,,
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,90,,period,,,,,,,FT,,1,1
 portugal_liga_betclic_2026_2027,2026-12-19,15,FC Arouca,Casa Pia,1,1,90,,injuryTime,,,,,,,,3,,
-portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,2,,goal,L. Vonić,False,,,,,,,0,1
 portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,19,,varDecision,M. Djaló,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,2,,goal,L. Vonić,False,,,,,,,0,1
 portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,37,,card,W. Kokolo,True,yellow,Foul,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,41,,card,Zé Vitor,True,yellow,Foul,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-20,15,CD Nacional,Moreirense,1,1,45,,period,,,,,,,HT,,0,1
@@ -2782,3 +2782,55 @@ portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,6,g
 portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,5,card,T. Borevković,False,yellow,Handball,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,3,varDecision,G. Romão,True,,,,,,,,
 portugal_liga_betclic_2026_2027,2026-12-20,15,Santa Clara,Vitória SC,1,1,90,,injuryTime,,,,,,,,6,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,15,,goal,S. Aghehowa,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,19,,card,Pepê,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,21,,card,T. Van De Looi,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,26,,goal,Ó. Aranda,True,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,30,,goal,S. Aghehowa,False,,,,,,,1,2
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,34,,card,J. Kiwior,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,39,,card,V. Froholdt,False,yellow,Off the ball foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,45,,period,,,,,,,HT,,1,3
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,45,2,goal,B. Sainz,False,,,,,,,1,3
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,45,,injuryTime,,,,,,,,2,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,50,,goal,Ó. Aranda,True,,,,,,,2,3
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,58,,card,A. Costa,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,60,,goal,Ó. Aranda,True,,,,,,,3,3
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,62,,substitution,,False,,,F. Moura,Z. Sanusi,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,64,,card,P. Santos,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,66,,goal,P. Rosario,False,,,,,,,3,4
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,69,,substitution,,False,,,O. Pietuszewski,B. Sainz,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,69,,substitution,,False,,,W. Gomes,Pepê,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,72,,substitution,,True,,,R. Beney,G. Dias,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,73,,substitution,,True,,,T. Szűcs,P. Santos,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,80,,card,W. Gomes,False,yellow,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,80,,card,P. Bondo,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,85,,substitution,,True,,,U. Abubakar,G. Koutsias,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,85,,substitution,,True,,,Sorriso,M. D. Amorim,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,85,,substitution,,False,,,A. Silva,S. Aghehowa,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,85,,substitution,,False,,,A. Varela,G. Veiga,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,87,,card,J. Bednarek,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,90,,period,,,,,,,FT,,3,4
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,90,4,card,T. Szűcs,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Famalicão,FC Porto,3,4,90,,injuryTime,,,,,,,,4,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,11,,goal,T. Monteiro,True,,,,,,,1,0
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,19,,goal,A. Bah,False,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,32,,goal,V. Pavlidis,False,,,,,,,1,2
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,45,,period,,,,,,,HT,,1,2
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,45,,injuryTime,,,,,,,,1,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,54,,varDecision,A. Schjelderup,False,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,58,,goal,V. Pavlidis,False,,,,,,,1,3
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,65,,goal,C. Echeverri,False,,,,,,,1,4
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,68,,substitution,,False,,,G. Sudakov,C. Echeverri,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,68,,substitution,,True,,,D. Špikić,D. Bezerra,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,68,,substitution,,True,,,M. Sellouki,S. Clemmensen,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,77,,substitution,,False,,,D. Lukebakio,A. Schjelderup,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,77,,substitution,,False,,,J. Kamiński,G. Prestianni,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,80,,substitution,,True,,,M. Patricío,N. Abbey,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,80,,substitution,,True,,,J. Blesa,T. Monteiro,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,84,,goal,M. Sellouki,True,,,,,,,2,4
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,85,,substitution,,True,,,S. Garcia,J. Tomé,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,85,,substitution,,False,,,E. Barrenechea,F. Aursnes,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,85,,substitution,,False,,,A. Cabral,V. Pavlidis,,,,
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,86,,goal,G. Sudakov,False,,,,,,,2,5
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,90,,period,,,,,,,FT,,2,5
+portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,90,,injuryTime,,,,,,,,2,,

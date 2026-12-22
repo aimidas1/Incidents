@@ -3004,3 +3004,20 @@ turquia_super_lig_2026_2027,2026-12-20,16,Samsunspor,Gaziantep FK,1,1,89,,goal,M
 turquia_super_lig_2026_2027,2026-12-20,16,Samsunspor,Gaziantep FK,1,1,90,,period,,,,,,,FT,,1,1
 turquia_super_lig_2026_2027,2026-12-20,16,Samsunspor,Gaziantep FK,1,1,90,2,card,A. Sylla,False,yellow,Time wasting,,,,,,
 turquia_super_lig_2026_2027,2026-12-20,16,Samsunspor,Gaziantep FK,1,1,90,,injuryTime,,,,,,,,4,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,36,,card,S. L. Cabral,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,45,,period,,,,,,,HT,,0,0
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,46,,substitution,,True,,,F. Djú,A. Habeşoğlu,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,46,,substitution,,True,,,M. Eskihellaç,S. L. Cabral,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,58,,card,T. Bingöl,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,60,,card,G. Sousa,False,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,62,,substitution,,True,,,N. Saviolo,A. Şimşir,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,62,,substitution,,True,,,R. Malinovskyi,O. Tufan,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,63,,substitution,,False,,,T. Gulliksen,T. Bingöl,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,77,,card,R. Malinovskyi,True,yellow,Foul,,,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,78,,substitution,,False,,,M. Altunbaş,F. Ayé,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,82,,substitution,,True,,,P. Onuachu,M. Kabasakal,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,82,,substitution,,False,,,E. Ortakaya,M. Maglica,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,82,,substitution,,False,,,T. Zoukrou,G. Sousa,,,,
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,90,,period,,,,,,,FT,,0,1
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,90,5,goal,T. Gulliksen,False,,,,,,,0,1
+turquia_super_lig_2026_2027,2026-12-21,16,Trabzonspor,Kocaelispor,0,1,90,,injuryTime,,,,,,,,4,,

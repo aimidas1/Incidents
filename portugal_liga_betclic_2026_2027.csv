@@ -2834,3 +2834,54 @@ portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,85,,substituti
 portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,86,,goal,G. Sudakov,False,,,,,,,2,5
 portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,90,,period,,,,,,,FT,,2,5
 portugal_liga_betclic_2026_2027,2026-12-21,15,Rio Ave,Benfica,2,5,90,,injuryTime,,,,,,,,2,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,44,,goal,Gabriel Silva,True,,,,,,,1,0
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,45,,period,,,,,,,HT,,1,0
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,45,,injuryTime,,,,,,,,1,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,51,,card,P. Víctor,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,56,,substitution,,False,,,N. Mortimer,Á. Zamora,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,69,,goal,N. Mortimer,False,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,71,,substitution,,True,,,G. Martínez,Gabriel Silva,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,72,,substitution,,False,,,V. Fernández,J. Guilherme,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,72,,substitution,,False,,,A. Mestanza,C. Kahraman,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,74,,card,Ewerton,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,76,,goal,P. Víctor,True,,,,,,,2,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,78,,substitution,,True,,,M. Dorgeles,P. Víctor,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,78,,substitution,,True,,,D. Rodrigues,J. Gorby,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,78,,substitution,,True,,,J. Milošević,F. Navarro,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,88,,substitution,,True,,,D. E. Tıknaz,J. Moutinho,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,88,,substitution,,False,,,Robinho,A. Correia,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,88,,substitution,,False,,,Paulinho,T. Domingos,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,90,,period,,,,,,,FT,,3,2
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,90,4,goal,R. Horta,True,,,,,,,3,2
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,90,,goal,A. Clóvis,False,,,,,,,2,2
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,90,,injuryTime,,,,,,,,4,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting Braga,Académico Viseu FC,3,2,90,,card,B. Pinheiro,False,red,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,10,,card,A. Tsoungui,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,12,,card,Ferro,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,17,,varDecision,S. Andersen,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,35,,card,P. Fonseca,True,yellow,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,36,,goal,Y. Begraoui,False,,,,,,,0,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,45,,period,,,,,,,HT,,0,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,45,3,varDecision,G. Inácio,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,45,2,card,R. Sánchez,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,45,1,card,S. Andersen,True,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,45,,injuryTime,,,,,,,,4,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,49,,goal,R. Zalazar,True,,,,,,,1,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,54,,card,A. Camblan,False,yellow,Foul,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,57,,varDecision,L. J. Suárez ,True,,,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,60,,substitution,,False,,,M. Robin,A. Camblan,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,60,,substitution,,False,,,F. Medrano,A. Tsoungui,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,62,,goal,L. Guilherme,True,,,,,,,2,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,64,,card,J. Holsgrove,False,yellow,Argument,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,64,,card,F. Gonçalves,True,yellow,Time wasting,,,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,71,,substitution,,True,,,F. Ioannidis,L. J. Suárez ,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,71,,substitution,,True,,,I. Doumbia,S. Andersen,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,75,,goal,F. Ioannidis,True,,,,,,,3,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,79,,substitution,,True,,,P. Lima,R. Zalazar,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,79,,substitution,,True,,,J. Simões,F. Gonçalves,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,79,,substitution,,False,,,P. Carvalho,R. Sánchez,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,79,,substitution,,False,,,Peixinho,R. Guitane,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,84,,substitution,,False,,,T. Brito,J. Holsgrove,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,90,,period,,,,,,,FT,,3,1
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,90,2,substitution,,True,,,G. Catamo,L. Guilherme,,,,
+portugal_liga_betclic_2026_2027,2026-12-22,15,Sporting CP,Estoril Praia,3,1,90,,injuryTime,,,,,,,,5,,

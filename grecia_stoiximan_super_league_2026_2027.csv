@@ -2264,3 +2264,29 @@ grecia_stoiximan_super_league_2026_2027,2026-12-20,15,Panathinaikos FC,POT Irakl
 grecia_stoiximan_super_league_2026_2027,2026-12-20,15,Panathinaikos FC,POT Iraklis,3,1,90,,period,,,,,,,FT,,3,1
 grecia_stoiximan_super_league_2026_2027,2026-12-20,15,Panathinaikos FC,POT Iraklis,3,1,90,2,goal,P. Marques,False,,,,,,,3,1
 grecia_stoiximan_super_league_2026_2027,2026-12-20,15,Panathinaikos FC,POT Iraklis,3,1,90,,injuryTime,,,,,,,,2,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,9,,card,N. Tiknizyan,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,11,,substitution,,True,,,J. Roca,K. Fortounis,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,20,,goal,J. Roca,True,,,,,,,1,0
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,45,,period,,,,,,,HT,,1,0
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,45,,injuryTime,,,,,,,,1,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,53,,card,S. Hezze,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,58,,card,F. Relvas,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,60,,card,M. Vitális,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,65,,substitution,,False,,,L. Majer,M. Gaćinović,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,66,,card,M. Saliakas,True,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,72,,substitution,,True,,,O. Bruno,N. Tiknizyan,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,73,,substitution,,True,,,A. González,R. Yaremchuk,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,74,,substitution,,False,,,B. Varga,M. Vitális,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,76,,card,S. Pilios,False,yellow,Foul,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,81,,substitution,,False,,,J. Mário,Zini,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,82,,substitution,,False,,,D. Kutesa,A. Koita,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,87,,substitution,,True,,,M. Pedersen,M. Saliakas,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,87,,substitution,,True,,,L. Bailey,J. Silva,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,,period,,,,,,,FT,,1,1
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,9,card,L. Rota,False,yellow,,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,8,varDecision,L. Rota,False,,,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,7,goal,L. Rota,False,,,,,,,1,1
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,4,varDecision,S. Pilios,False,,,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,2,card,J. Mário,False,yellow,Argument,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,1,card,G. Sá,True,yellow,Time wasting,,,,,,
+grecia_stoiximan_super_league_2026_2027,2026-12-23,13,Olympiacos FC,AEK Athens,1,1,90,,injuryTime,,,,,,,,3,,

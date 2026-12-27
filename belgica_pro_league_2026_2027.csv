@@ -2803,3 +2803,96 @@ belgica_pro_league_2026_2027,2026-12-20,15,Standard Liège,RSC Anderlecht,0,2,90
 belgica_pro_league_2026_2027,2026-12-20,15,Standard Liège,RSC Anderlecht,0,2,90,4,substitution,,False,,,D. Sikan,A. Bertaccini,,,,
 belgica_pro_league_2026_2027,2026-12-20,15,Standard Liège,RSC Anderlecht,0,2,90,4,card,H. Lawrence,True,yellow,Foul,,,,,,
 belgica_pro_league_2026_2027,2026-12-20,15,Standard Liège,RSC Anderlecht,0,2,90,,injuryTime,,,,,,,,5,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,15,,card,C. Tsawa,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,20,,card,F. Potts,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,41,,goal,N. Tresoldi,True,,,,,,,1,0
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,41,,card,A. Scheidler,False,yellow,Argument,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,44,,card,A. Boukamir,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,45,,period,,,,,,,HT,,1,0
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,45,,injuryTime,,,,,,,,2,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,51,,goal,J. Seys,True,,,,,,,2,0
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,66,,goal,A. Scheidler,False,,,,,,,2,1
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,69,,substitution,,False,,,A. Bernier,P. Pflücke,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,75,,substitution,,True,,,F. Lemaréchal,J. Virgili,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,75,,substitution,,True,,,H. Vetlesen,C. Tsawa,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,78,,substitution,,False,,,I. I. Cissé,A. Boukamir,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,78,,substitution,,False,,,A. Bojang,J. N. Romsaas,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,86,,goal,F. Mbemba,False,,,,,,,2,2
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,89,,substitution,,False,,,A. Colassin,A. Scheidler,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,90,,period,,,,,,,FT,,2,2
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,90,4,card,J. Seys,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,90,1,card,N. Tresoldi,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Club Brugge KV,RC Sporting Charleroi,2,2,90,,injuryTime,,,,,,,,5,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,20,,card,G. Kondo,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,27,,substitution,,False,,,L. Mondele,H. V. D. Bruggen,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,40,,card,M. Anderson,True,yellow,Argument,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,40,,card,G. Magnee,False,yellow,Argument,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,40,,card,D. Beichler,True,yellow,Argument,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,42,,varDecision,G. Magnee,False,,,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,45,,injuryTime,,,,,,,,4,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,54,,card,A. Drouhin,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,63,,goal,T. Akinsola,False,,,,,,,0,1
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,66,,substitution,,False,,,L. Michal,C. Herrmann,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,66,,substitution,,False,,,A. Manneh,A. Ouattara,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,69,,substitution,,True,,,G. Koyalipou,A. Philips,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,69,,substitution,,True,,,S. Campbell,L. D. Smet,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,79,,substitution,,True,,,B. Lambert,B. Dejaegere,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,81,,card,S. Ngoura,False,yellow,Time wasting,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,86,,substitution,,False,,,T. Adaramola,S. Ngoura,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,86,,substitution,,False,,,E. Nunes,G. Magnee,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,86,,substitution,,True,,,J. V. Landschoot,K. Masui,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,90,,period,,,,,,,FT,,0,1
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,90,2,card,S. Campbell,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,KV Kortrijk,Cercle Brugge,0,1,90,,injuryTime,,,,,,,,2,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,25,,card,B. Verstraete,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,45,,injuryTime,,,,,,,,1,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,57,,substitution,,True,,,K. Vaesen,S. Yamada,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,62,,substitution,,False,,,C. Sandra,D. Haspolat,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,72,,substitution,,True,,,B. Kayo,B. Verstraete,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,73,,substitution,,True,,,A. K. Traoré,E. Addai,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,85,,substitution,,False,,,P. Diongu,I. Sakamoto,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,85,,substitution,,False,,,D. Amegnaglo,S. Saito,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,85,,substitution,,True,,,E. Pletinckx,R. Nyakossi,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,85,,substitution,,True,,,H. Bulut,W. Balikwisha,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,87,,card,D. Opoku,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,89,,card,Ó. Gil,True,yellow,Argument,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,89,,card,B. Balogh,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,90,,period,,,,,,,FT,,0,0
+belgica_pro_league_2026_2027,2026-12-26,16,Oud-Heverlee Leuven,KVC Westerlo,0,0,90,,injuryTime,,,,,,,,2,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,21,,card,C. Lokesa,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,63,,substitution,,False,,,Y. Gomis,L. Jans,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,66,,goal,J. Margaritha,False,,,,,,,0,1
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,70,,substitution,,True,,,B. Soumaré,Z. Gruber,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,70,,substitution,,True,,,E. Filet,L. Rousseau,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,70,,substitution,,True,,,A. Tajaouart,I. Coulibaly,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,74,,card,N. Gillot,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,76,,substitution,,False,,,V. Olatunji,M. Kaboré,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,76,,substitution,,False,,,C. O. Condé,C. Brüls,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,78,,substitution,,True,,,T. Lutonda,N. Gillot,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,84,,substitution,,True,,,Q. Benaets,S. Delos,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,84,,substitution,,False,,,L. Kuavita,J. Margaritha,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,84,,substitution,,False,,,J. T. Robatsch,V. Boone,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,90,,period,,,,,,,FT,,0,1
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,90,3,card,D. Lamego,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,RAAL La Louvière,SK Beveren,0,1,90,,injuryTime,,,,,,,,4,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,65,,card,R. Touzghar,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,67,,card,R. Mofokeng,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,71,,substitution,,False,,,D. Aquino,G. Smith,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,71,,substitution,,False,,,R. Florucz,R. Mofokeng,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,76,,substitution,,True,,,M. Ilaimaharitra,C. Nielsen,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,79,,goal,M. Sylla,False,,,,,,,0,1
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,81,,substitution,,True,,,B. Nsimba,B. Nguene,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,81,,substitution,,True,,,D. Dierckx,H. Lawrence,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,82,,substitution,,False,,,I. Hurtevent,K. Rodríguez,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,82,,substitution,,False,,,R. Schoofs,B. Zeneli,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,85,,substitution,,True,,,S. Jasper,R. Fosso,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,85,,substitution,,True,,,T. Mohr,G. Mortensen,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,89,,goal,I. Hurtevent,False,,,,,,,0,2
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,,period,,,,,,,FT,,0,3
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,2,goal,D. Aquino,False,,,,,,,0,3
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,1,substitution,,False,,,N. Chibani,O. Kricfalusi,,,,
+belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,,injuryTime,,,,,,,,2,,

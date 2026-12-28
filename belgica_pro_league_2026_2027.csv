@@ -2896,3 +2896,77 @@ belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gi
 belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,2,goal,D. Aquino,False,,,,,,,0,3
 belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,1,substitution,,False,,,N. Chibani,O. Kricfalusi,,,,
 belgica_pro_league_2026_2027,2026-12-26,16,Standard Liège,Royale Union Saint-Gilloise,0,3,90,,injuryTime,,,,,,,,2,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,9,,goal,J. Vergara,True,,,,,,,1,0
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,45,,period,,,,,,,HT,,1,0
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,45,,injuryTime,,,,,,,,2,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,59,,card,C. Mejia,False,red,Violent conduct,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,59,,varDecision,C. Mejia,False,,,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,60,,substitution,,False,,,I. Salah,X. Dierckx,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,66,,substitution,,True,,,I. Cisse,J. Vergara,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,70,,goal,T. Araújo,True,,,,,,,2,0
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,70,,substitution,,False,,,M. Fofana,M. Benitez,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,70,,substitution,,False,,,L. V. Gelder,A. Ibrahim,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,70,,substitution,,False,,,S. Porozo,T. Somers,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,77,,substitution,,True,,,A. Kadri,M. Delorge,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,77,,substitution,,True,,,M. Volckaert,H. Goore,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,82,,card,L. Lopes,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,83,,substitution,,False,,,M. Frey,L. Narh,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,87,,goal,M. Volckaert,True,,,,,,,3,0
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,88,,substitution,,True,,,A. Ayinde,T. Araújo,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,88,,substitution,,True,,,G. D. Meyer,M. Samoise,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,90,,period,,,,,,,FT,,3,0
+belgica_pro_league_2026_2027,2026-12-27,16,KAA Gent,Royal Antwerp FC,3,0,90,,injuryTime,,,,,,,,4,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,22,,varDecision,A. Yokoyama,True,,,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,43,,card,J. N. Kongolo,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,45,,injuryTime,,,,,,,,4,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,46,,substitution,,False,,,T. Reyners,N. Rommens,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,59,,card,D. Heymans,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,66,,card,B. Heynen,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,70,,varDecision,D. Wouters,False,,,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,74,,goal,D. Konadu,False,,,,,,,0,1
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,75,,substitution,,True,,,N. Adedeji-Sternberg,A. Yokoyama,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,75,,substitution,,True,,,R. Durosinmi,D. Heymans,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,78,,substitution,,False,,,J. Tolinsson,T. Eyoma,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,83,,card,J. v. Duiven,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,86,,substitution,,True,,,Y. Medina,Kayembe,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,86,,substitution,,True,,,J. Erenbjerg,B. Tahirović,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,88,,substitution,,False,,,R. Seuntjens,S. Appuah,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,90,,period,,,,,,,FT,,0,1
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,90,4,card,T. Gooijer,False,yellow,Time wasting,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,90,2,substitution,,False,,,A. Reumers,D. Konadu,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KRC Genk,Lommel SK,0,1,90,,injuryTime,,,,,,,,5,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,20,,card,L. Lemoine,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,45,,period,,,,,,,HT,,0,0
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,51,,goal,S. Michez,True,,,,,,,1,0
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,59,,substitution,,False,,,I. Átrok,O. Niang,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,59,,substitution,,False,,,W. Paugain,Y. Cappelle,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,70,,substitution,,True,,,C. J. V. Meirvenne,D. Praet,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,74,,substitution,,False,,,S. Ujka,T. Claes,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,75,,goal,M. Lohunanu-Mbasi,True,,,,,,,2,0
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,78,,card,Y. Mbodji,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,80,,card,E. Lofolomo,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,82,,substitution,,False,,,N. Horvat,M. Aké,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,82,,substitution,,False,,,A. C. Hemsley,T. Hedl,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,89,,goal,A. C. Hemsley,False,,,,,,,2,1
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,90,,period,,,,,,,FT,,2,1
+belgica_pro_league_2026_2027,2026-12-27,16,KV Mechelen,SV Zulte Waregem,2,1,90,3,substitution,,True,,,M. Eerdhuijzen,M. Van Brederode,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,13,,goal,M. Cvetković,True,,,,,,,1,0
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,20,,card,J. Pupe,False,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,24,,goal,C. Coosemans,False,,,,,,,1,1
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,39,,goal,A. Bertaccini,True,,,,,,,2,1
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,45,,period,,,,,,,HT,,2,1
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,45,,injuryTime,,,,,,,,2,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,46,,substitution,,True,,,O. Antman,L. Ambros,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,57,,card,M. Winkler,True,yellow,Foul,,,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,62,,substitution,,False,,,R. Vanwesemael,T. Hata,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,67,,substitution,,False,,,R. Merlen,K. Matsuzawa,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,74,,substitution,,True,,,J. O. Seke,M. Winkler,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,80,,substitution,,True,,,E. Llansana,M. Cvetković,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,81,,substitution,,False,,,A. Muja,N. Mbuku,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,81,,substitution,,False,,,K. Takai,S. Taniguchi,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,83,,goal,V. Musliu,False,,,,,,,2,2
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,89,,substitution,,True,,,D. Sikan,A. Maamar,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,89,,substitution,,True,,,I. Koutsoupias,T. Aasgaard,,,,
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,90,,period,,,,,,,FT,,2,2
+belgica_pro_league_2026_2027,2026-12-27,16,RSC Anderlecht,Sint-Truidense VV,2,2,90,,injuryTime,,,,,,,,3,,

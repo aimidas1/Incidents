@@ -3405,7 +3405,6 @@ inglaterra_premier_league_2026_2027,2026-12-26,17,Tottenham Hotspur,Bournemouth,
 inglaterra_premier_league_2026_2027,2026-12-26,17,Tottenham Hotspur,Bournemouth,1,0,90,3,substitution,,True,,,A. Gray,P. Porro,,,,
 inglaterra_premier_league_2026_2027,2026-12-26,17,Tottenham Hotspur,Bournemouth,1,0,90,3,substitution,,True,,,C. Gallagher,S. Tonali,,,,
 inglaterra_premier_league_2026_2027,2026-12-26,17,Tottenham Hotspur,Bournemouth,1,0,90,,injuryTime,,,,,,,,5,,
-inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,7,,goal,J. Pedro,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,45,,period,,,,,,,HT,,0,1
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,45,,injuryTime,,,,,,,,1,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,50,,card,M. Gusto,False,yellow,Simulation,,,,,,
@@ -3413,6 +3412,7 @@ inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,56,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,57,,substitution,,True,,,B. Thomas-Asante,S. Cherif,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,62,,goal,J. Pedro,False,,,,,,,0,3
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,66,,substitution,,False,,,D. Welbeck,J. Pedro,,,,
+inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,7,,goal,J. Pedro,False,,,,,,,0,1
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,74,,substitution,,True,,,J. DaSilva,A. Amenda,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,74,,substitution,,True,,,C. Yirenkyi,V. Torp,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,75,,substitution,,False,,,R. Lavia,M. Caicedo,,,,
@@ -3428,7 +3428,6 @@ inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,90,3
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,90,3,substitution,,False,,,V. Barco,J. Henderson,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,90,1,card,R. Lavia,False,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Coventry City,Chelsea,1,3,90,,injuryTime,,,,,,,,7,,
-inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,9,,card,C. Richards,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,45,,period,,,,,,,HT,,0,0
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,45,,injuryTime,,,,,,,,1,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,48,,card,B. White,False,yellow,Foul,,,,,,
@@ -3445,6 +3444,7 @@ inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,80,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,86,,substitution,,False,,,V. Gyökeres,K. Havertz,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,87,,substitution,,True,,,J. Lerma,J. Canvot,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,87,,substitution,,True,,,Z. Gozo,D. Osorio,,,,
+inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,9,,card,C. Richards,True,yellow,Foul,,,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,90,,period,,,,,,,FT,,1,1
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,90,3,substitution,,True,,,E. Guessand,Y. Pino,,,,
 inglaterra_premier_league_2026_2027,2026-12-27,17,Crystal Palace,Arsenal,1,1,90,,injuryTime,,,,,,,,5,,
